@@ -552,12 +552,20 @@
     ],
     "type": "面经问题归纳",
     "temporal_scope": "检索范围内材料",
-    "last_curated": "2026-10-08",
+    "last_curated": "2026-11-23",
     "question_type": "design",
     "source_locators": {
       "S04": "八股第 4 项：工具参数与调用可靠性"
     },
-    "metadata_updated": "2026-10-11"
+    "metadata_updated": "2026-11-23",
+    "follow_ups": [
+      {
+        "question": "迁移到 Agent 后，相似 Skill 或工具被选错、该调用时漏调用、参数传错，分别怎样治理？",
+        "source_id": "S40",
+        "locator": "七、完整问题清单第9项。",
+        "origin": "来源支持的追问变体"
+      }
+    ]
   },
   {
     "id": "Q027",
@@ -1735,8 +1743,16 @@
     "type": "面经问题归纳",
     "question_type": "concept",
     "temporal_scope": "检索范围内材料",
-    "last_curated": "2026-10-11",
-    "metadata_updated": "2026-10-11"
+    "last_curated": "2026-11-23",
+    "metadata_updated": "2026-11-23",
+    "follow_ups": [
+      {
+        "question": "面对保险咨询、理赔、退保与条款解释，若不用自由规划的 Agent，你会怎样设计流程？",
+        "source_id": "S40",
+        "locator": "七、完整问题清单第6—7项；固定Workflow与动态Agent比较及保险场景设计。",
+        "origin": "来源支持的追问变体"
+      }
+    ]
   },
   {
     "id": "Q085",
@@ -2460,5 +2476,27 @@
     "temporal_scope": "检索范围内材料",
     "last_curated": "2026-11-21",
     "metadata_updated": "2026-11-21"
+  },
+  {
+    "id": "Q120",
+    "topic": "reliability",
+    "question": "面向 C 端用户，将意图识别、槽位提取和工具调用串成多阶段流程时，如何控制响应延迟？",
+    "roles": [
+      "Agent 工程师",
+      "Agent Infra",
+      "AI 全栈",
+      "LLM 应用开发"
+    ],
+    "source_ids": [
+      "S40"
+    ],
+    "source_locators": {
+      "S40": "七、完整问题清单第8项：多阶段流程的To C延迟。"
+    },
+    "type": "面经问题归纳",
+    "question_type": "design",
+    "temporal_scope": "检索范围内材料",
+    "last_curated": "2026-11-23",
+    "metadata_updated": "2026-11-23"
   }
 ]

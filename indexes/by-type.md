@@ -100,6 +100,7 @@
 | [Q114](../questions/05-reliability.md#q114) | 大模型服务怎样弹性扩容并跨分片迁移请求？KV Cache 为什么会影响迁移？ | 可靠性与运行恢复 | 方案设计 |
 | [Q117](../questions/02-memory-context.md#q117) | Agent 在什么情况下需要记忆？如何判断项目现有的记忆架构是否合理？ | 记忆与上下文 | 方案设计 |
 | [Q118](../questions/03-tools-permissions.md#q118) | 涉及全局上下文和 Skill 的工具提取流程，如何避免密钥泄露？ | 工具、MCP 与权限 | 方案设计 |
+| [Q120](../questions/05-reliability.md#q120) | 面向 C 端用户，将意图识别、槽位提取和工具调用串成多阶段流程时，如何控制响应延迟？ | 可靠性与运行恢复 | 方案设计 |
 
 ## 故障定位
 
