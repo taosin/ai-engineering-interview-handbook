@@ -509,17 +509,23 @@
     ],
     "type": "面经问题归纳",
     "temporal_scope": "检索范围内材料",
-    "last_curated": "2026-11-26",
+    "last_curated": "2026-11-27",
     "question_type": "evaluation",
     "source_locators": {
       "S08": "医疗智能问答 RAG：检索指标与合成样本可信度"
     },
-    "metadata_updated": "2026-11-26",
+    "metadata_updated": "2026-11-27",
     "follow_ups": [
       {
         "question": "项目中报告的命中率，是引用准确率还是答案准确率？重排后怎样验证证据和知识库出处？",
         "source_id": "S41",
         "locator": "一面第12—13项：重排结果证据核验与命中率口径。",
+        "origin": "来源支持的追问变体"
+      },
+      {
+        "question": "加入查询改写和重排后，怎样通过消融分别衡量两者的贡献，区分召回和排序问题？",
+        "source_id": "S42",
+        "locator": "正文第3项：查询改写、重排的独立贡献及消融。",
         "origin": "来源支持的追问变体"
       }
     ]
@@ -1166,8 +1172,16 @@
     "type": "面经问题归纳",
     "question_type": "design",
     "temporal_scope": "检索范围内材料",
-    "last_curated": "2026-10-11",
-    "metadata_updated": "2026-10-11"
+    "last_curated": "2026-11-27",
+    "metadata_updated": "2026-11-27",
+    "follow_ups": [
+      {
+        "question": "统一模型接口的降级触发、重试次数和超时阈值怎样确定？如何验证降级生效并衡量答复质量损失？",
+        "source_id": "S42",
+        "locator": "正文第4—5项：模型接口降级条件及效果验证；未声称原帖涉及全部模型故障或恢复回切。",
+        "origin": "来源支持的追问变体"
+      }
+    ]
   },
   {
     "id": "Q055",
@@ -1382,8 +1396,16 @@
     "type": "面经问题归纳",
     "question_type": "design",
     "temporal_scope": "检索范围内材料",
-    "last_curated": "2026-10-11",
-    "metadata_updated": "2026-10-11"
+    "last_curated": "2026-11-27",
+    "metadata_updated": "2026-11-27",
+    "follow_ups": [
+      {
+        "question": "SSE 响应输出一半后客户端断连，已生成的部分结果如何处理，刷新后能否继续查看？",
+        "source_id": "S42",
+        "locator": "正文第6项：断连后部分输出的处理与刷新可见性。",
+        "origin": "来源支持的追问变体"
+      }
+    ]
   },
   {
     "id": "Q066",
@@ -1500,8 +1522,16 @@
     "type": "面经问题归纳",
     "question_type": "evaluation",
     "temporal_scope": "检索范围内材料",
-    "last_curated": "2026-10-11",
-    "metadata_updated": "2026-10-11"
+    "last_curated": "2026-11-27",
+    "metadata_updated": "2026-11-27",
+    "follow_ups": [
+      {
+        "question": "路由 Agent 把应转人工的请求误判为自动处理时，如何发现错误、评估后果并兜底？",
+        "source_id": "S42",
+        "locator": "正文第2项：意图误分类导致错误自动处理。",
+        "origin": "来源支持的追问变体"
+      }
+    ]
   },
   {
     "id": "Q072",
@@ -1827,8 +1857,16 @@
     "type": "面经问题归纳",
     "question_type": "design",
     "temporal_scope": "检索范围内材料",
-    "last_curated": "2026-10-11",
-    "metadata_updated": "2026-10-11"
+    "last_curated": "2026-11-27",
+    "metadata_updated": "2026-11-27",
+    "follow_ups": [
+      {
+        "question": "进程重启后如何续跑未完成的长任务？恢复粒度应是整个会话还是单个 Agent 节点？",
+        "source_id": "S42",
+        "locator": "正文第7项：长任务持久化与恢复粒度。",
+        "origin": "来源支持的追问变体"
+      }
+    ]
   },
   {
     "id": "Q088",

@@ -2,7 +2,7 @@
 
 # 来源档案
 
-41 个来源条目。来源条目数不是公司数、作者数或独立面试场次数。
+42 个来源条目。来源条目数不是公司数、作者数或独立面试场次数。
 
 核实状态区分原帖正文、平台展示、搜索索引和首版历史记录。原帖真实性未获企业独立确认；日期始终按标注口径读取。
 
@@ -567,6 +567,20 @@
 - 说明：同一原帖包含两轮面试，按一条来源计数。仅取一面第8—9、12—13、18项；不收录评论中的解法。
 - 原帖岗位／招聘信息：27-AI 全栈工程师-实习生（含转正）；文末录用岗位称web后端工程师；实习转正；两轮面试
 - 对应题目：[Q024](questions/04-rag-knowledge.md#q024) · [Q027](questions/05-reliability.md#q027) · [Q121](questions/06-fullstack.md#q121)
+
+## S42
+
+**[大疆 AI全栈开发一面](https://www.nowcoder.com/feed/main/detail/3f358c64eb5a4daaab07071e14a91bf1)**
+
+- 发布平台：牛客
+- 时间记录：2026-11-26（原帖公开SSR创建时间）
+- 原始时间显示：主帖createdAt=1795675571000，editTime=1795675571000；正文11月24一面
+- 年份依据：主帖Unix毫秒时间按Asia/Shanghai换算为2026-11-26T14:46:11+08:00；面试年份结合发布时间推定。
+- 核实状态：本轮原帖正文；检查日期 2026-11-27
+- 阅读位置：[公开链接](https://www.nowcoder.com/feed/main/detail/3f358c64eb5a4daaab07071e14a91bf1)；带sourceSSR参数页面未返回正文；普通HTTPS读取无参数原帖正文及主帖createdAt=1795675571000、editTime=1795675571000。
+- 说明：作者明确称凭记忆并借助AI整理，视为个人复盘而非逐字转录；仅取正文第2—7项，反问和评论不计题。
+- 原帖岗位／招聘信息：AI全栈开发；一面；招聘批次未明示
+- 对应题目：[Q024](questions/04-rag-knowledge.md#q024) · [Q054](questions/05-reliability.md#q054) · [Q065](questions/06-fullstack.md#q065) · [Q071](questions/10-evaluation.md#q071) · [Q087](questions/05-reliability.md#q087)
 
 ## 平台覆盖与访问限制
 

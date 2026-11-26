@@ -1083,5 +1083,33 @@
     "edited_at": "2026-11-23T18:48:29+08:00",
     "reported_role": "27-AI 全栈工程师-实习生（含转正）；文末录用岗位称web后端工程师",
     "recruitment_type": "实习转正；两轮面试"
+  },
+  {
+    "id": "S42",
+    "title": "大疆 AI全栈开发一面",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/feed/main/detail/3f358c64eb5a4daaab07071e14a91bf1",
+    "date_label": "2026-11-26",
+    "date_kind": "原帖公开SSR创建时间",
+    "notes": "作者明确称凭记忆并借助AI整理，视为个人复盘而非逐字转录；仅取正文第2—7项，反问和评论不计题。",
+    "last_checked": "2026-11-27",
+    "evidence": "候选人公开复盘，未经企业独立确认。",
+    "date_caveat": "正文写11月24日一面，年份结合主帖发布时间推定，并非原文明示；不使用搜索索引中的今天/昨天推定日期。",
+    "verification": {
+      "status": "original",
+      "checked_on": "2026-11-27",
+      "evidence_url": "https://www.nowcoder.com/feed/main/detail/3f358c64eb5a4daaab07071e14a91bf1",
+      "note": "带sourceSSR参数页面未返回正文；普通HTTPS读取无参数原帖正文及主帖createdAt=1795675571000、editTime=1795675571000。"
+    },
+    "date_evidence": {
+      "raw_label": "主帖createdAt=1795675571000，editTime=1795675571000；正文11月24一面",
+      "year_basis": "主帖Unix毫秒时间按Asia/Shanghai换算为2026-11-26T14:46:11+08:00；面试年份结合发布时间推定。",
+      "precision": "day"
+    },
+    "interview_date": "2026-11-24",
+    "published_at": "2026-11-26T14:46:11+08:00",
+    "edited_at": "2026-11-26T14:46:11+08:00",
+    "reported_role": "AI全栈开发",
+    "recruitment_type": "一面；招聘批次未明示"
   }
 ]
