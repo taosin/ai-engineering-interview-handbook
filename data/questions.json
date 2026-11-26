@@ -509,12 +509,20 @@
     ],
     "type": "面经问题归纳",
     "temporal_scope": "检索范围内材料",
-    "last_curated": "2026-10-08",
+    "last_curated": "2026-11-26",
     "question_type": "evaluation",
     "source_locators": {
       "S08": "医疗智能问答 RAG：检索指标与合成样本可信度"
     },
-    "metadata_updated": "2026-10-11"
+    "metadata_updated": "2026-11-26",
+    "follow_ups": [
+      {
+        "question": "项目中报告的命中率，是引用准确率还是答案准确率？重排后怎样验证证据和知识库出处？",
+        "source_id": "S41",
+        "locator": "一面第12—13项：重排结果证据核验与命中率口径。",
+        "origin": "来源支持的追问变体"
+      }
+    ]
   },
   {
     "id": "Q025",
@@ -581,13 +589,21 @@
     ],
     "type": "面经问题归纳",
     "temporal_scope": "检索范围内材料",
-    "last_curated": "2026-10-08",
+    "last_curated": "2026-11-26",
     "question_type": "design",
     "source_locators": {
       "S09": "第 4 项：外部任务成功、checkpoint 前宕机",
       "S33": "一、技术问题第3项：工具调用成功后、结果未保存到检查点之前进程崩溃；如何恢复并避免重复副作用。"
     },
-    "metadata_updated": "2026-11-18"
+    "metadata_updated": "2026-11-26",
+    "follow_ups": [
+      {
+        "question": "为什么选择 Outbox？如何处理重复发送、重复消费，以及后续失败的补偿？",
+        "source_id": "S41",
+        "locator": "一面第8—9项：Outbox选型、防重复、幂等和补偿；原帖“只发一次”的说法是提问，未证明该模式能保证端到端恰好一次。",
+        "origin": "来源支持的追问变体"
+      }
+    ]
   },
   {
     "id": "Q028",
@@ -2498,5 +2514,27 @@
     "temporal_scope": "检索范围内材料",
     "last_curated": "2026-11-23",
     "metadata_updated": "2026-11-23"
+  },
+  {
+    "id": "Q121",
+    "topic": "fullstack",
+    "question": "实时对话中，用户插话打断当前响应时，如何清空被打断的内容？",
+    "roles": [
+      "AI 全栈",
+      "Agent 工程师",
+      "LLM 应用开发",
+      "Agent Infra"
+    ],
+    "source_ids": [
+      "S41"
+    ],
+    "source_locators": {
+      "S41": "一面第18项：可打断的实时对话，用户插话时如何清空。"
+    },
+    "type": "面经问题归纳",
+    "question_type": "design",
+    "temporal_scope": "检索范围内材料",
+    "last_curated": "2026-11-26",
+    "metadata_updated": "2026-11-26"
   }
 ]
