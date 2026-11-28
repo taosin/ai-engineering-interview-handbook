@@ -1610,8 +1610,16 @@
     "type": "面经问题归纳",
     "question_type": "design",
     "temporal_scope": "检索范围内材料",
-    "last_curated": "2026-10-11",
-    "metadata_updated": "2026-10-11"
+    "last_curated": "2026-11-29",
+    "metadata_updated": "2026-11-29",
+    "follow_ups": [
+      {
+        "question": "首页需调用二三十个下游 RPC 时，如何组织依赖与并行，并用隔离、限流、熔断和降级避免慢下游拖垮整体？",
+        "source_id": "S45",
+        "locator": "十、完整问题清单第19—20项：首页多下游RPC编排与稳定性。",
+        "origin": "来源支持的追问变体"
+      }
+    ]
   },
   {
     "id": "Q076",
@@ -1965,8 +1973,16 @@
     "type": "面经问题归纳",
     "question_type": "design",
     "temporal_scope": "检索范围内材料",
-    "last_curated": "2026-10-11",
-    "metadata_updated": "2026-10-11"
+    "last_curated": "2026-11-29",
+    "metadata_updated": "2026-11-29",
+    "follow_ups": [
+      {
+        "question": "确定性规则与 LLM 给出的标签冲突时，如何处理并校准？",
+        "source_id": "S45",
+        "locator": "十、完整问题清单第9项：规则标签与LLM标签冲突。",
+        "origin": "来源支持的追问变体"
+      }
+    ]
   },
   {
     "id": "Q093",
@@ -2442,8 +2458,16 @@
     "type": "面经问题归纳",
     "question_type": "evaluation",
     "temporal_scope": "检索范围内材料",
-    "last_curated": "2026-11-18",
-    "metadata_updated": "2026-11-18"
+    "last_curated": "2026-11-29",
+    "metadata_updated": "2026-11-29",
+    "follow_ups": [
+      {
+        "question": "离线评测集由谁构建，规模多大，为什么选择这个数量？",
+        "source_id": "S45",
+        "locator": "十、完整问题清单第14项：评测集规模、构建者及数量依据。",
+        "origin": "来源支持的追问变体"
+      }
+    ]
   },
   {
     "id": "Q116",
