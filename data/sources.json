@@ -1783,5 +1783,63 @@
     "edited_at": "2026-11-26T14:58:25+08:00",
     "reported_role": "AI应用开发",
     "recruitment_type": "招聘类型未明确；一二三面合帖"
+  },
+  {
+    "id": "S65",
+    "title": "字节AI应用开发一面",
+    "company": "字节跳动",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/feed/main/detail/69d8aa465048412e9d16d2765aecbcba",
+    "date_label": "2026-12-02",
+    "date_kind": "原帖公开SSR创建时间",
+    "notes": "候选人公开回忆；只提取主帖提问，不收录评论、推荐或第三方答案。",
+    "last_checked": "2026-12-04",
+    "evidence": "个人面经，未经企业独立确认。",
+    "date_caveat": "正文12.2面试；年份根据主帖创建时间推定。",
+    "verification": {
+      "status": "original",
+      "checked_on": "2026-12-04",
+      "evidence_url": "https://www.nowcoder.com/feed/main/detail/69d8aa465048412e9d16d2765aecbcba",
+      "note": "普通HTTPS读取主帖正文；创建时间=1796203509000，editTime=1796203509000。"
+    },
+    "date_evidence": {
+      "raw_label": "主帖创建时间=1796203509000，editTime=1796203509000",
+      "year_basis": "主帖时间按Asia/Shanghai换算为2026-12-02T17:25:09+08:00，不用抓取时间或毕业届别推定。",
+      "precision": "day"
+    },
+    "interview_date": "2026-12-02",
+    "published_at": "2026-12-02T17:25:09+08:00",
+    "edited_at": "2026-12-02T17:25:09+08:00",
+    "reported_role": "AI应用开发",
+    "recruitment_type": "招聘类型未明确；一面"
+  },
+  {
+    "id": "S66",
+    "title": "大疆二面",
+    "company": "大疆",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/feed/main/detail/98f6b58cd38d4f5dbc21a4550b5ec072",
+    "date_label": "2026-12-02",
+    "date_kind": "原帖公开SSR创建时间",
+    "notes": "候选人公开回忆；只提取主帖提问，不收录评论、推荐或第三方答案。",
+    "last_checked": "2026-12-04",
+    "evidence": "个人面经，未经企业独立确认。",
+    "date_caveat": "正文12.2面试；年份根据主帖创建时间推定。",
+    "verification": {
+      "status": "original",
+      "checked_on": "2026-12-04",
+      "evidence_url": "https://www.nowcoder.com/feed/main/detail/98f6b58cd38d4f5dbc21a4550b5ec072",
+      "note": "普通HTTPS读取主帖正文；创建时间=1796179509000，editTime=1796179509000。"
+    },
+    "date_evidence": {
+      "raw_label": "主帖创建时间=1796179509000，editTime=1796179509000",
+      "year_basis": "主帖时间按Asia/Shanghai换算为2026-12-02T10:45:09+08:00，不用抓取时间或毕业届别推定。",
+      "precision": "day"
+    },
+    "interview_date": "2026-12-02",
+    "published_at": "2026-12-02T10:45:09+08:00",
+    "edited_at": "2026-12-02T10:45:09+08:00",
+    "reported_role": "后端开发；Agent项目深挖",
+    "recruitment_type": "招聘类型未明确；二面"
   }
 ]

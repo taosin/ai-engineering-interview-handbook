@@ -937,17 +937,23 @@
     ],
     "type": "面经问题归纳",
     "temporal_scope": "检索范围内材料",
-    "last_curated": "2026-12-02",
+    "last_curated": "2026-12-04",
     "question_type": "project",
     "source_locators": {
       "S11": "美团 2026/08/31 段：人与 AI 的角色分工"
     },
-    "metadata_updated": "2026-12-02",
+    "metadata_updated": "2026-12-04",
     "follow_ups": [
       {
         "question": "AI生成代码很多时，人实际审查哪些内容，怎样控制实现边界并确认正确性？",
         "source_id": "S53",
         "locator": "正文第32—33题",
+        "origin": "来源支持的追问变体"
+      },
+      {
+        "question": "使用过哪些AI Coding工具、编写过哪些Skill？如何结合使用习惯和Token消耗，保证代码符合需求？",
+        "source_id": "S65",
+        "locator": "第3—5题",
         "origin": "来源支持的追问变体"
       }
     ]
@@ -1049,17 +1055,23 @@
     ],
     "type": "面经问题归纳",
     "temporal_scope": "检索范围内材料",
-    "last_curated": "2026-12-02",
+    "last_curated": "2026-12-04",
     "question_type": "coding",
     "source_locators": {
       "S11": "二面（一个小时 8 分钟）段：LRU、过期与并发追问"
     },
-    "metadata_updated": "2026-12-02",
+    "metadata_updated": "2026-12-04",
     "follow_ups": [
       {
         "question": "LRU示例输出与预期不一致时如何定位并复测？自己的Code Review工具能否识别现场代码中的错误？",
         "source_id": "S53",
         "locator": "正文第29—30题",
+        "origin": "来源支持的追问变体"
+      },
+      {
+        "question": "现场实现LRU的一个变体；本来源未披露变体条件，不能认定与本题的过期和并发要求相同。",
+        "source_id": "S65",
+        "locator": "第10题；原帖只披露LRU的变体，未披露具体变更",
         "origin": "来源支持的追问变体"
       }
     ]
@@ -1240,8 +1252,8 @@
     "type": "面经问题归纳",
     "question_type": "design",
     "temporal_scope": "检索范围内材料",
-    "last_curated": "2026-12-02",
-    "metadata_updated": "2026-12-02",
+    "last_curated": "2026-12-04",
+    "metadata_updated": "2026-12-04",
     "follow_ups": [
       {
         "question": "上传一段35分钟视频时，项目怎样处理？为什么不直接交给多模态大模型，视频解析缓存会影响这个选择吗？",
@@ -1253,6 +1265,12 @@
         "question": "视频剪辑中，纯视觉与视觉加文案的效果怎样比较，如何提高剪辑点准确率？",
         "source_id": "S48",
         "locator": "正文第7题",
+        "origin": "来源支持的追问变体"
+      },
+      {
+        "question": "Agent模型选型考虑哪些维度？如何比较候选模型，并说明最近半个月的模型更新及能力变化？",
+        "source_id": "S66",
+        "locator": "第8—11题",
         "origin": "来源支持的追问变体"
       }
     ]
@@ -2656,13 +2674,19 @@
     "type": "面经问题归纳",
     "question_type": "evaluation",
     "temporal_scope": "检索范围内材料",
-    "last_curated": "2026-11-29",
-    "metadata_updated": "2026-11-29",
+    "last_curated": "2026-12-04",
+    "metadata_updated": "2026-12-04",
     "follow_ups": [
       {
         "question": "离线评测集由谁构建，规模多大，为什么选择这个数量？",
         "source_id": "S45",
         "locator": "十、完整问题清单第14项：评测集规模、构建者及数量依据。",
+        "origin": "来源支持的追问变体"
+      },
+      {
+        "question": "项目任务准确率怎样评价，实际效果怎样？",
+        "source_id": "S66",
+        "locator": "第7题",
         "origin": "来源支持的追问变体"
       }
     ]
@@ -2685,13 +2709,19 @@
     "type": "面经问题归纳",
     "question_type": "concept",
     "temporal_scope": "检索范围内材料",
-    "last_curated": "2026-12-03",
-    "metadata_updated": "2026-12-03",
+    "last_curated": "2026-12-04",
+    "metadata_updated": "2026-12-04",
     "follow_ups": [
       {
         "question": "模型能力增强以后，Harness具体通过哪些软约束和硬约束补足模型能力？",
         "source_id": "S62",
         "locator": "第4节",
+        "origin": "来源支持的追问变体"
+      },
+      {
+        "question": "怎样解释Harness是什么？",
+        "source_id": "S65",
+        "locator": "第6题",
         "origin": "来源支持的追问变体"
       }
     ]
@@ -3532,13 +3562,19 @@
     "type": "面经问题归纳",
     "question_type": "design",
     "temporal_scope": "检索范围内材料",
-    "last_curated": "2026-12-02",
-    "metadata_updated": "2026-12-02",
+    "last_curated": "2026-12-04",
+    "metadata_updated": "2026-12-04",
     "follow_ups": [
       {
         "question": "核心线程、队列和最大线程数都满后，新任务如何处理，默认拒绝策略是什么？",
         "source_id": "S61",
         "locator": "公开区一、答崩的四道中第三组提问",
+        "origin": "来源支持的追问变体"
+      },
+      {
+        "question": "解释Java线程池，并说明如果重新设计一个线程池，会怎样组织它。",
+        "source_id": "S65",
+        "locator": "第7—8题",
         "origin": "来源支持的追问变体"
       }
     ]
@@ -3772,5 +3808,69 @@
     "temporal_scope": "检索范围内材料",
     "last_curated": "2026-12-03",
     "metadata_updated": "2026-12-03"
+  },
+  {
+    "id": "Q168",
+    "topic": "fullstack",
+    "question": "设计春晚扫码摇一摇领红包活动，怎样提高并发处理能力？奖金池只剩1元、仍有1000名用户排队时怎样处理？",
+    "roles": [
+      "AI 全栈",
+      "Agent Infra"
+    ],
+    "source_ids": [
+      "S65"
+    ],
+    "source_locators": {
+      "S65": "第9题；未披露红包分配规则"
+    },
+    "type": "面经问题归纳",
+    "question_type": "design",
+    "temporal_scope": "检索范围内材料",
+    "last_curated": "2026-12-04",
+    "metadata_updated": "2026-12-04"
+  },
+  {
+    "id": "Q169",
+    "topic": "evaluation",
+    "question": "排障项目为什么先提出假设？已有Trace和日志时，怎样判断人工沉淀的分类经验是否可靠，以及模型是否适合按排除法推理？",
+    "roles": [
+      "AI 全栈",
+      "Agent 工程师",
+      "LLM 应用开发",
+      "Agent Infra"
+    ],
+    "source_ids": [
+      "S66"
+    ],
+    "source_locators": {
+      "S66": "第2—3题"
+    },
+    "type": "面经问题归纳",
+    "question_type": "project",
+    "temporal_scope": "检索范围内材料",
+    "last_curated": "2026-12-04",
+    "metadata_updated": "2026-12-04"
+  },
+  {
+    "id": "Q170",
+    "topic": "reliability",
+    "question": "任务跨越多个微服务与业务域时，怎样实现全局可观测、Trace关联与归因分析？",
+    "roles": [
+      "AI 全栈",
+      "Agent 工程师",
+      "LLM 应用开发",
+      "Agent Infra"
+    ],
+    "source_ids": [
+      "S66"
+    ],
+    "source_locators": {
+      "S66": "第6题"
+    },
+    "type": "面经问题归纳",
+    "question_type": "design",
+    "temporal_scope": "检索范围内材料",
+    "last_curated": "2026-12-04",
+    "metadata_updated": "2026-12-04"
   }
 ]

@@ -2,7 +2,7 @@
 
 # 按公司查面经与题目
 
-整理日期：2026-12-03。先列重点检索公司，再列其他已收录公司。此列表是编辑维护范围，不是热度排名。
+整理日期：2026-12-04。先列重点检索公司，再列其他已收录公司。此列表是编辑维护范围，不是热度排名。
 
 同一考点跨公司复用稳定题号；“追问”只表示该来源支持题目下的追问，不表示整道主问题都在该公司出现。日期与阅读状态沿用各来源记录，历史来源不会因进入索引而变成本轮复核。
 
@@ -10,7 +10,7 @@
 
 | 公司 | 来源条目 | 关联练习单元 | 状态 |
 | --- | --- | --- | --- |
-| 字节跳动 | 10 | 30 | 已收录，详见下方来源 |
+| 字节跳动 | 11 | 34 | 已收录，详见下方来源 |
 | 阿里巴巴 | 3 | 8 | 已收录，详见下方来源 |
 | 蚂蚁集团 | 2 | 6 | 已收录，详见下方来源 |
 | 腾讯 | 4 | 12 | 已收录，详见下方来源 |
@@ -28,7 +28,7 @@
 | 月之暗面 | 1 | 6 | 已收录，详见下方来源 |
 | 智谱 | 0 | 0 | 待核实，不计入题库 |
 | DeepSeek | 0 | 0 | 待核实，不计入题库 |
-| 大疆 | 1 | 5 | 已收录，详见下方来源 |
+| 大疆 | 2 | 9 | 已收录，详见下方来源 |
 | 科大讯飞 | 1 | 1 | 已收录，详见下方来源 |
 | 深信服 | 1 | 4 | 已收录，详见下方来源 |
 | 名创优品 | 1 | 4 | 已收录，详见下方来源 |
@@ -64,6 +64,8 @@
   - 关联：[Q123](../questions/08-coding.md#q123)
 - [S62 · 1123抖音agent实习凉经](../SOURCES.md#s62)：2026-11-30（原帖公开SSR创建时间）；核实于 2026-12-03。
   - 关联：[Q026](../questions/05-reliability.md#q026)（追问） · [Q086](../questions/03-tools-permissions.md#q086)（追问） · [Q116](../questions/01-agent-architecture.md#q116)（追问） · [Q163](../questions/08-coding.md#q163)
+- [S65 · 字节AI应用开发一面](../SOURCES.md#s65)：2026-12-02（原帖公开SSR创建时间）；核实于 2026-12-04。
+  - 关联：[Q039](../questions/07-ai-coding-evaluation.md#q039)（追问） · [Q044](../questions/08-coding.md#q044)（追问） · [Q116](../questions/01-agent-architecture.md#q116)（追问） · [Q156](../questions/06-fullstack.md#q156)（追问） · [Q168](../questions/06-fullstack.md#q168)
 
 ## 阿里巴巴
 
@@ -186,6 +188,8 @@
 
 - [S42 · 大疆 AI全栈开发一面](../SOURCES.md#s42)：2026-11-26（原帖公开SSR创建时间）；核实于 2026-11-27。
   - 关联：[Q024](../questions/04-rag-knowledge.md#q024)（追问） · [Q054](../questions/05-reliability.md#q054)（追问） · [Q065](../questions/06-fullstack.md#q065)（追问） · [Q071](../questions/10-evaluation.md#q071)（追问） · [Q087](../questions/05-reliability.md#q087)（追问）
+- [S66 · 大疆二面](../SOURCES.md#s66)：2026-12-02（原帖公开SSR创建时间）；核实于 2026-12-04。
+  - 关联：[Q053](../questions/01-agent-architecture.md#q053)（追问） · [Q115](../questions/10-evaluation.md#q115)（追问） · [Q169](../questions/10-evaluation.md#q169) · [Q170](../questions/05-reliability.md#q170)
 
 ## 科大讯飞
 
@@ -262,4 +266,4 @@
 - [S33 · 小厂 AI 应用开发面试](../SOURCES.md#s33)
 - [S37 · 27届 AI Agent 面经：被上下文压缩和记忆机制问穿了](../SOURCES.md#s37)
 
-[本轮筛选与缺口](../docs/source-review-2026-12-03.md) · [全部题目](../questions/README.md) · [返回首页](../README.md)
+[本轮筛选与缺口](../docs/source-review-2026-12-04.md) · [全部题目](../questions/README.md) · [返回首页](../README.md)

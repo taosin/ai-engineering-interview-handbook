@@ -2,7 +2,7 @@
 
 # 来源档案
 
-64 个来源条目。来源条目数不是公司数、作者数或独立面试场次数。
+66 个来源条目。来源条目数不是公司数、作者数或独立面试场次数。
 
 核实状态区分原帖正文、平台展示、搜索索引和首版历史记录。原帖真实性未获企业独立确认；日期始终按标注口径读取。
 
@@ -1009,6 +1009,38 @@
 - 应聘公司（原帖自述）：快手
 - 日期边界：三轮只记一个来源；实际面试日期未披露。
 - 对应题目：[Q059](questions/07-ai-coding-evaluation.md#q059) · [Q166](questions/08-coding.md#q166) · [Q167](questions/08-coding.md#q167)
+
+## S65
+
+**[字节AI应用开发一面](https://www.nowcoder.com/feed/main/detail/69d8aa465048412e9d16d2765aecbcba)**
+
+- 发布平台：牛客
+- 时间记录：2026-12-02（原帖公开SSR创建时间）
+- 原始时间显示：主帖创建时间=1796203509000，editTime=1796203509000
+- 年份依据：主帖时间按Asia/Shanghai换算为2026-12-02T17:25:09+08:00，不用抓取时间或毕业届别推定。
+- 核实状态：本轮原帖正文；检查日期 2026-12-04
+- 阅读位置：[公开链接](https://www.nowcoder.com/feed/main/detail/69d8aa465048412e9d16d2765aecbcba)；普通HTTPS读取主帖正文；创建时间=1796203509000，editTime=1796203509000。
+- 说明：候选人公开回忆；只提取主帖提问，不收录评论、推荐或第三方答案。
+- 原帖岗位／招聘信息：AI应用开发；招聘类型未明确；一面
+- 应聘公司（原帖自述）：字节跳动
+- 日期边界：正文12.2面试；年份根据主帖创建时间推定。
+- 对应题目：[Q039](questions/07-ai-coding-evaluation.md#q039) · [Q044](questions/08-coding.md#q044) · [Q116](questions/01-agent-architecture.md#q116) · [Q156](questions/06-fullstack.md#q156) · [Q168](questions/06-fullstack.md#q168)
+
+## S66
+
+**[大疆二面](https://www.nowcoder.com/feed/main/detail/98f6b58cd38d4f5dbc21a4550b5ec072)**
+
+- 发布平台：牛客
+- 时间记录：2026-12-02（原帖公开SSR创建时间）
+- 原始时间显示：主帖创建时间=1796179509000，editTime=1796179509000
+- 年份依据：主帖时间按Asia/Shanghai换算为2026-12-02T10:45:09+08:00，不用抓取时间或毕业届别推定。
+- 核实状态：本轮原帖正文；检查日期 2026-12-04
+- 阅读位置：[公开链接](https://www.nowcoder.com/feed/main/detail/98f6b58cd38d4f5dbc21a4550b5ec072)；普通HTTPS读取主帖正文；创建时间=1796179509000，editTime=1796179509000。
+- 说明：候选人公开回忆；只提取主帖提问，不收录评论、推荐或第三方答案。
+- 原帖岗位／招聘信息：后端开发；Agent项目深挖；招聘类型未明确；二面
+- 应聘公司（原帖自述）：大疆
+- 日期边界：正文12.2面试；年份根据主帖创建时间推定。
+- 对应题目：[Q053](questions/01-agent-architecture.md#q053) · [Q115](questions/10-evaluation.md#q115) · [Q169](questions/10-evaluation.md#q169) · [Q170](questions/05-reliability.md#q170)
 
 ## 平台覆盖与访问限制
 
