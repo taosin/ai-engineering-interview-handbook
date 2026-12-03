@@ -600,12 +600,12 @@
     ],
     "type": "面经问题归纳",
     "temporal_scope": "检索范围内材料",
-    "last_curated": "2026-12-02",
+    "last_curated": "2026-12-03",
     "question_type": "design",
     "source_locators": {
       "S04": "八股第 4 项：工具参数与调用可靠性"
     },
-    "metadata_updated": "2026-12-02",
+    "metadata_updated": "2026-12-03",
     "follow_ups": [
       {
         "question": "迁移到 Agent 后，相似 Skill 或工具被选错、该调用时漏调用、参数传错，分别怎样治理？",
@@ -617,6 +617,12 @@
         "question": "选错工具或参数不合法时，如何把错误反馈给模型并让它纠正，而不是直接结束请求？",
         "source_id": "S46",
         "locator": "三、第9—10题",
+        "origin": "来源支持的追问变体"
+      },
+      {
+        "question": "除了工具参数错误，每轮模型返回内容或模型API调用本身出错时，分别怎样处理？",
+        "source_id": "S62",
+        "locator": "第5—6节",
         "origin": "来源支持的追问变体"
       }
     ]
@@ -851,12 +857,12 @@
     ],
     "type": "面经问题归纳",
     "temporal_scope": "检索范围内材料",
-    "last_curated": "2026-12-02",
+    "last_curated": "2026-12-03",
     "question_type": "design",
     "source_locators": {
       "S11": "同一二面段：异步落库、重复消费与最终一致性"
     },
-    "metadata_updated": "2026-12-02",
+    "metadata_updated": "2026-12-03",
     "follow_ups": [
       {
         "question": "消息由多台机器消费，且同时写数据库和Redis时，如何处理重复与部分失败？",
@@ -868,6 +874,12 @@
         "question": "优惠券库存如何预热，Redis与MySQL怎样保持一致，消息重试如何做到幂等？",
         "source_id": "S47",
         "locator": "第25—29题",
+        "origin": "来源支持的追问变体"
+      },
+      {
+        "question": "项目使用MQ时，怎样讨论并实现消息端到端exactly-once语义？",
+        "source_id": "S63",
+        "locator": "第12题",
         "origin": "来源支持的追问变体"
       }
     ]
@@ -1375,8 +1387,16 @@
     "type": "面经问题归纳",
     "question_type": "project",
     "temporal_scope": "检索范围内材料",
-    "last_curated": "2026-10-11",
-    "metadata_updated": "2026-10-11"
+    "last_curated": "2026-12-03",
+    "metadata_updated": "2026-12-03",
+    "follow_ups": [
+      {
+        "question": "Data Agent应具备哪些功能，AI生成技术方案后重点审查哪些部分？",
+        "source_id": "S64",
+        "locator": "二面第3.1—3.2题",
+        "origin": "来源支持的追问变体"
+      }
+    ]
   },
   {
     "id": "Q060",
@@ -1600,13 +1620,19 @@
     "type": "面经问题归纳",
     "question_type": "project",
     "temporal_scope": "检索范围内材料",
-    "last_curated": "2026-12-02",
-    "metadata_updated": "2026-12-02",
+    "last_curated": "2026-12-03",
+    "metadata_updated": "2026-12-03",
     "follow_ups": [
       {
         "question": "怎样说明实习项目的完整研发过程、自己负责的部分和跨团队配合？",
         "source_id": "S60",
         "locator": "二面研发过程；主管面项目职责与团队配合",
+        "origin": "来源支持的追问变体"
+      },
+      {
+        "question": "现场共享屏幕运行项目，并解释各模块的设计理由与技术选型。",
+        "source_id": "S63",
+        "locator": "第4、7—9题",
         "origin": "来源支持的追问变体"
       }
     ]
@@ -1985,8 +2011,16 @@
     "type": "面经问题归纳",
     "question_type": "design",
     "temporal_scope": "检索范围内材料",
-    "last_curated": "2026-10-11",
-    "metadata_updated": "2026-10-11"
+    "last_curated": "2026-12-03",
+    "metadata_updated": "2026-12-03",
+    "follow_ups": [
+      {
+        "question": "Skill的说明、脚本与参考资料怎样组织？如果流水线每次都要读取几份reference，仍要与SKILL.md分开吗？",
+        "source_id": "S62",
+        "locator": "第7—8节",
+        "origin": "来源支持的追问变体"
+      }
+    ]
   },
   {
     "id": "Q087",
@@ -2651,8 +2685,16 @@
     "type": "面经问题归纳",
     "question_type": "concept",
     "temporal_scope": "检索范围内材料",
-    "last_curated": "2026-11-18",
-    "metadata_updated": "2026-11-18"
+    "last_curated": "2026-12-03",
+    "metadata_updated": "2026-12-03",
+    "follow_ups": [
+      {
+        "question": "模型能力增强以后，Harness具体通过哪些软约束和硬约束补足模型能力？",
+        "source_id": "S62",
+        "locator": "第4节",
+        "origin": "来源支持的追问变体"
+      }
+    ]
   },
   {
     "id": "Q117",
@@ -3622,5 +3664,113 @@
     "temporal_scope": "检索范围内材料",
     "last_curated": "2026-12-02",
     "metadata_updated": "2026-12-02"
+  },
+  {
+    "id": "Q163",
+    "topic": "coding",
+    "question": "把给定数字分为元素个数相同的两组，使两组的和尽量接近。",
+    "roles": [
+      "AI 全栈",
+      "Agent 工程师",
+      "LLM 应用开发",
+      "Agent Infra"
+    ],
+    "source_ids": [
+      "S62"
+    ],
+    "source_locators": {
+      "S62": "第10节算法题；未披露输入规模、数值范围及奇数长度的处理"
+    },
+    "type": "面经问题归纳",
+    "question_type": "coding",
+    "temporal_scope": "检索范围内材料",
+    "last_curated": "2026-12-03",
+    "metadata_updated": "2026-12-03"
+  },
+  {
+    "id": "Q164",
+    "topic": "coding",
+    "question": "求滑动窗口中的最大值；如果改为求第二大值，应怎样实现？",
+    "roles": [
+      "AI 全栈",
+      "Agent 工程师",
+      "LLM 应用开发",
+      "Agent Infra"
+    ],
+    "source_ids": [
+      "S63"
+    ],
+    "source_locators": {
+      "S63": "第2—3题；未披露相同元素的排名口径"
+    },
+    "type": "面经问题归纳",
+    "question_type": "coding",
+    "temporal_scope": "检索范围内材料",
+    "last_curated": "2026-12-03",
+    "metadata_updated": "2026-12-03"
+  },
+  {
+    "id": "Q165",
+    "topic": "fullstack",
+    "question": "MySQL 的 Buffer Pool 也在内存中读写时，怎样解释它与 Redis 的性能差异？",
+    "roles": [
+      "AI 全栈",
+      "Agent Infra"
+    ],
+    "source_ids": [
+      "S63"
+    ],
+    "source_locators": {
+      "S63": "第10—11题"
+    },
+    "type": "面经问题归纳",
+    "question_type": "concept",
+    "temporal_scope": "检索范围内材料",
+    "last_curated": "2026-12-03",
+    "metadata_updated": "2026-12-03"
+  },
+  {
+    "id": "Q166",
+    "topic": "coding",
+    "question": "使用 AI 开发年会抽奖程序，支持载入员工、设置奖品和抽奖概率。",
+    "roles": [
+      "AI 全栈",
+      "Agent 工程师",
+      "LLM 应用开发",
+      "Agent Infra"
+    ],
+    "source_ids": [
+      "S64"
+    ],
+    "source_locators": {
+      "S64": "一面第4题"
+    },
+    "type": "面经问题归纳",
+    "question_type": "coding",
+    "temporal_scope": "检索范围内材料",
+    "last_curated": "2026-12-03",
+    "metadata_updated": "2026-12-03"
+  },
+  {
+    "id": "Q167",
+    "topic": "coding",
+    "question": "使用 AI 实现一个 Data Agent，支持多数据源查询、分析和报告生成。",
+    "roles": [
+      "AI 全栈",
+      "Agent 工程师",
+      "LLM 应用开发",
+      "Agent Infra"
+    ],
+    "source_ids": [
+      "S64"
+    ],
+    "source_locators": {
+      "S64": "二面第3题"
+    },
+    "type": "面经问题归纳",
+    "question_type": "coding",
+    "temporal_scope": "检索范围内材料",
+    "last_curated": "2026-12-03",
+    "metadata_updated": "2026-12-03"
   }
 ]

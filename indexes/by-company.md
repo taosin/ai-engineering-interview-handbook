@@ -2,7 +2,7 @@
 
 # 按公司查面经与题目
 
-整理日期：2026-12-02。先列重点检索公司，再列其他已收录公司。此列表是编辑维护范围，不是热度排名。
+整理日期：2026-12-03。先列重点检索公司，再列其他已收录公司。此列表是编辑维护范围，不是热度排名。
 
 同一考点跨公司复用稳定题号；“追问”只表示该来源支持题目下的追问，不表示整道主问题都在该公司出现。日期与阅读状态沿用各来源记录，历史来源不会因进入索引而变成本轮复核。
 
@@ -10,13 +10,13 @@
 
 | 公司 | 来源条目 | 关联练习单元 | 状态 |
 | --- | --- | --- | --- |
-| 字节跳动 | 9 | 27 | 已收录，详见下方来源 |
+| 字节跳动 | 10 | 30 | 已收录，详见下方来源 |
 | 阿里巴巴 | 3 | 8 | 已收录，详见下方来源 |
 | 蚂蚁集团 | 2 | 6 | 已收录，详见下方来源 |
-| 腾讯 | 3 | 8 | 已收录，详见下方来源 |
+| 腾讯 | 4 | 12 | 已收录，详见下方来源 |
 | 百度 | 3 | 11 | 已收录，详见下方来源 |
 | 美团 | 2 | 6 | 已收录，详见下方来源 |
-| 快手 | 2 | 6 | 已收录，详见下方来源 |
+| 快手 | 3 | 9 | 已收录，详见下方来源 |
 | 小红书 | 6 | 20 | 已收录，详见下方来源 |
 | 京东 | 1 | 2 | 已收录，详见下方来源 |
 | 网易 | 1 | 14 | 已收录，详见下方来源 |
@@ -62,6 +62,8 @@
   - 关联：[Q053](../questions/01-agent-architecture.md#q053)（追问） · [Q119](../questions/09-llm-foundations.md#q119)
 - [S44 · 秋招-字节ai算力infra-后端-一面](../SOURCES.md#s44)：2026-11-27（原帖公开SSR创建时间）；核实于 2026-11-28。
   - 关联：[Q123](../questions/08-coding.md#q123)
+- [S62 · 1123抖音agent实习凉经](../SOURCES.md#s62)：2026-11-30（原帖公开SSR创建时间）；核实于 2026-12-03。
+  - 关联：[Q026](../questions/05-reliability.md#q026)（追问） · [Q086](../questions/03-tools-permissions.md#q086)（追问） · [Q116](../questions/01-agent-architecture.md#q116)（追问） · [Q163](../questions/08-coding.md#q163)
 
 ## 阿里巴巴
 
@@ -87,6 +89,8 @@
   - 关联：[Q087](../questions/05-reliability.md#q087) · [Q088](../questions/02-memory-context.md#q088)
 - [S57 · 腾讯agent开发一面面试题](../SOURCES.md#s57)：2026-11-07（原帖公开SSR创建／编辑时间）；核实于 2026-12-02。
   - 关联：[Q100](../questions/10-evaluation.md#q100)（追问） · [Q126](../questions/05-reliability.md#q126)（追问） · [Q160](../questions/10-evaluation.md#q160)
+- [S63 · 腾讯wxg一面](../SOURCES.md#s63)：2026-12-01（原帖公开SSR创建时间）；核实于 2026-12-03。
+  - 关联：[Q036](../questions/06-fullstack.md#q036)（追问） · [Q069](../questions/07-ai-coding-evaluation.md#q069)（追问） · [Q164](../questions/08-coding.md#q164) · [Q165](../questions/06-fullstack.md#q165)
 
 ## 百度
 
@@ -110,6 +114,8 @@
   - 关联：[Q068](../questions/06-fullstack.md#q068)（追问） · [Q070](../questions/07-ai-coding-evaluation.md#q070)（追问） · [Q156](../questions/06-fullstack.md#q156) · [Q157](../questions/06-fullstack.md#q157)
 - [S56 · 快手AI全栈一面，八股是一点都不问啊](../SOURCES.md#s56)：2026-08-25发布；2026-08-26编辑（原帖公开SSR创建／编辑时间）；核实于 2026-12-02。
   - 关联：[Q158](../questions/08-coding.md#q158) · [Q159](../questions/08-coding.md#q159)
+- [S64 · 快手 AI应用开发 一二三面](../SOURCES.md#s64)：2026-11-26（原帖公开SSR创建时间）；核实于 2026-12-03。
+  - 关联：[Q059](../questions/07-ai-coding-evaluation.md#q059)（追问） · [Q166](../questions/08-coding.md#q166) · [Q167](../questions/08-coding.md#q167)
 
 ## 小红书
 
@@ -256,4 +262,4 @@
 - [S33 · 小厂 AI 应用开发面试](../SOURCES.md#s33)
 - [S37 · 27届 AI Agent 面经：被上下文压缩和记忆机制问穿了](../SOURCES.md#s37)
 
-[本轮筛选与缺口](../docs/source-review-2026-12-02.md) · [全部题目](../questions/README.md) · [返回首页](../README.md)
+[本轮筛选与缺口](../docs/source-review-2026-12-03.md) · [全部题目](../questions/README.md) · [返回首页](../README.md)
