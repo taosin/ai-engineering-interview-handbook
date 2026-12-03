@@ -29,6 +29,9 @@
 | [Q102](../questions/09-llm-foundations.md#q102) | Prompt Caching 与 KV Cache 分别指什么？ | 模型基础与推理性能 | 原理与比较 |
 | [Q116](../questions/01-agent-architecture.md#q116) | 模型能力持续增强时，Agent Harness 还承担什么职责，与模型是什么关系，未来会怎样演进？ | Agent 架构与编排 | 原理与比较 |
 | [Q119](../questions/09-llm-foundations.md#q119) | 项目里的 OCR、ASR 是否消耗 Token？怎样说明整个 Agent 项目的 Token 消耗？ | 模型基础与推理性能 | 原理与比较 |
+| [Q124](../questions/01-agent-architecture.md#q124) | 项目用 Neo4j 表达关系并驱动工具调用时，它承担什么职责？为什么没有选择 LangGraph？ | Agent 架构与编排 | 原理与比较 |
+| [Q126](../questions/05-reliability.md#q126) | Agent 框架内置 Trace 插件与独立可观测平台有什么区别？ | 可靠性与运行恢复 | 原理与比较 |
+| [Q145](../questions/03-tools-permissions.md#q145) | 容器与虚拟机的隔离有什么区别？容器内程序可能污染宿主机配置时，怎样加强隔离？ | 工具、MCP 与权限 | 原理与比较 |
 
 ## 方案设计
 
@@ -102,6 +105,29 @@
 | [Q118](../questions/03-tools-permissions.md#q118) | 涉及全局上下文和 Skill 的工具提取流程，如何避免密钥泄露？ | 工具、MCP 与权限 | 方案设计 |
 | [Q120](../questions/05-reliability.md#q120) | 面向 C 端用户，将意图识别、槽位提取和工具调用串成多阶段流程时，如何控制响应延迟？ | 可靠性与运行恢复 | 方案设计 |
 | [Q121](../questions/06-fullstack.md#q121) | 实时对话中，用户插话打断当前响应时，如何清空被打断的内容？ | 全栈交互与后端工程 | 方案设计 |
+| [Q125](../questions/04-rag-knowledge.md#q125) | 知识图谱的实体与关系怎样建立？领域专家、模型草稿和语义消歧各处于什么环节？ | RAG 与知识质量 | 方案设计 |
+| [Q127](../questions/06-fullstack.md#q127) | AI 生成 Vue 工程后，怎样提供编译与预览，并处理用户缺少 npm、多项目端口和并发构建资源问题？ | 全栈交互与后端工程 | 方案设计 |
+| [Q128](../questions/05-reliability.md#q128) | 多 Agent 是独立服务还是同一服务内的组件？Agent 间通信失败时怎样处理？ | 可靠性与运行恢复 | 方案设计 |
+| [Q129](../questions/09-llm-foundations.md#q129) | 视频剪辑中如何区分镜头切换与画面抖动，关键帧阈值、分辨率和采样频率怎样调优？ | 模型基础与推理性能 | 方案设计 |
+| [Q130](../questions/09-llm-foundations.md#q130) | 长音频按段做 ASR 时，怎样避免识别结果时序错乱和断句错误？ | 模型基础与推理性能 | 方案设计 |
+| [Q131](../questions/06-fullstack.md#q131) | RabbitMQ 与 Celery 怎样组织剪辑任务队列，并支持任务优先级与紧急任务插队？ | 全栈交互与后端工程 | 方案设计 |
+| [Q132](../questions/05-reliability.md#q132) | 指数退避重试的参数与次数上限怎样确定？频繁重试进一步压垮服务时怎么办？ | 可靠性与运行恢复 | 方案设计 |
+| [Q133](../questions/06-fullstack.md#q133) | 大量生成视频怎样存储，如何做内容去重、冷热分层和访问加速？ | 全栈交互与后端工程 | 方案设计 |
+| [Q134](../questions/05-reliability.md#q134) | 视频剪辑服务部署到多个地区后，怎样调度任务、同步数据并保持输出效果一致？ | 可靠性与运行恢复 | 方案设计 |
+| [Q135](../questions/06-fullstack.md#q135) | Access Token 与 Refresh Token 怎样存放和刷新？如何处理并发刷新、双令牌过期、重放与注销失效？ | 全栈交互与后端工程 | 方案设计 |
+| [Q136](../questions/06-fullstack.md#q136) | 前端埋点改造怎样灰度上线、比对新旧数据，并处理上报性能、组件销毁和敏感信息？ | 全栈交互与后端工程 | 方案设计 |
+| [Q137](../questions/04-rag-knowledge.md#q137) | 向量数据库在十万到千万级数据量下，怎样比较检索性能、部署成本和选型？ | RAG 与知识质量 | 方案设计 |
+| [Q138](../questions/06-fullstack.md#q138) | 接入多家模型厂商时，怎样设计统一调用网关以屏蔽接口差异？ | 全栈交互与后端工程 | 方案设计 |
+| [Q139](../questions/06-fullstack.md#q139) | 桌面 Agent 的任务中心和产物面板怎样组织页面状态、任务状态、长任务通知与继续执行？ | 全栈交互与后端工程 | 方案设计 |
+| [Q140](../questions/02-memory-context.md#q140) | 桌面 Agent 同时接收网页、文档和本地截图时，怎样管理上下文并尽早发现用户选错文件？ | 记忆与上下文 | 方案设计 |
+| [Q141](../questions/06-fullstack.md#q141) | 桌面 AI 产品支持多个窗口协作时，怎样避免窗口之间的任务状态冲突？ | 全栈交互与后端工程 | 方案设计 |
+| [Q142](../questions/06-fullstack.md#q142) | AI 生成产物的差异视图怎样同时服务新手和熟练用户？ | 全栈交互与后端工程 | 方案设计 |
+| [Q143](../questions/06-fullstack.md#q143) | 桌面 AI 产品如何回放执行结果，支持问题复盘与用户学习？ | 全栈交互与后端工程 | 方案设计 |
+| [Q146](../questions/03-tools-permissions.md#q146) | 由 DaemonSet 中的系统代理安装容器运行时，怎样保证执行可靠，并控制常驻特权容器的攻击风险？ | 工具、MCP 与权限 | 方案设计 |
+| [Q149](../questions/07-ai-coding-evaluation.md#q149) | AI Code Review 怎样区分新增问题与历史噪声？同一 MR 多次提交时，如何保留必要上下文而不重复报问题？ | AI Coding 与研发交付 | 方案设计 |
+| [Q153](../questions/01-agent-architecture.md#q153) | Agent Harness 的插件之间存在依赖时，怎样组织加载并保持可插拔？ | Agent 架构与编排 | 方案设计 |
+| [Q156](../questions/06-fullstack.md#q156) | 怎样依据 QPS，以及 I/O 密集或 CPU 密集的工作负载，设计异步线程池参数？ | 全栈交互与后端工程 | 方案设计 |
+| [Q157](../questions/06-fullstack.md#q157) | 异步线程池怎样透传请求上下文，执行完后怎样清理以防上下文串用？ | 全栈交互与后端工程 | 方案设计 |
 
 ## 故障定位
 
@@ -110,6 +136,9 @@
 | [Q025](../questions/05-reliability.md#q025) | 一个通常几分钟完成的任务突然慢了数倍，如何定位原因？ | 可靠性与运行恢复 | 故障定位 |
 | [Q067](../questions/06-fullstack.md#q067) | 线上 JVM 出现高 CPU 或内存泄漏时如何排查？高 CPU 场景下，怎样从进程进一步定位问题线程？ | 全栈交互与后端工程 | 故障定位 |
 | [Q107](../questions/10-evaluation.md#q107) | RAGAS 评测结果出现 NaN 时，你会怎样排查？ | 评测与效果验证 | 故障定位 |
+| [Q147](../questions/03-tools-permissions.md#q147) | 把命令重定向到虚拟机沙箱后，怎样验证与本机执行语义一致，并排查重定向错误？ | 工具、MCP 与权限 | 故障定位 |
+| [Q148](../questions/09-llm-foundations.md#q148) | 数千 GPU 训练被某个慢节点拖累时，怎样定位异常节点并设计硬件指标采集架构？ | 模型基础与推理性能 | 故障定位 |
+| [Q160](../questions/10-evaluation.md#q160) | 折叠或移除 Skill 正文后，输入变短但缓存失效、费用反而增加，怎样定位并验证原因？ | 评测与效果验证 | 故障定位 |
 
 ## 项目与实践复盘
 
@@ -126,6 +155,8 @@
 | [Q090](../questions/01-agent-architecture.md#q090) | 考察一个新的 Agent Harness 时，你会怎样判断它能否融入现有系统，以及是否值得替换现有方案？ | Agent 架构与编排 | 项目与实践复盘 |
 | [Q093](../questions/02-memory-context.md#q093) | 你的 Agent 提示词由哪些内容组成，实际输入规模大约有多大？ | 记忆与上下文 | 项目与实践复盘 |
 | [Q109](../questions/06-fullstack.md#q109) | React Native Web 页面适配遇到过什么问题？怎样支持从站外页面拉起客户端？ | 全栈交互与后端工程 | 项目与实践复盘 |
+| [Q144](../questions/05-reliability.md#q144) | 把 Argo 工作流告警改为指标上报时，怎样定义失败计数、采集指标并验证告警准确率？ | 可靠性与运行恢复 | 项目与实践复盘 |
+| [Q162](../questions/07-ai-coding-evaluation.md#q162) | AI 设计数据库表字段和索引后，你会怎样审核其合理性？ | AI Coding 与研发交付 | 项目与实践复盘 |
 
 ## 验证与评测
 
@@ -142,6 +173,9 @@
 | [Q110](../questions/07-ai-coding-evaluation.md#q110) | AI 生成页面后，怎样验收设计稿还原度？图层是怎样还原的？ | AI Coding 与研发交付 | 验证与评测 |
 | [Q112](../questions/10-evaluation.md#q112) | 怎样定义和评测提示注入防护的攻击成功率？是否同时统计了正常任务的通过率和误拒率，结果如何？ | 评测与效果验证 | 验证与评测 |
 | [Q115](../questions/10-evaluation.md#q115) | 项目评测如何选择 Benchmark、自建评测集，并判断评测集质量？ | 评测与效果验证 | 验证与评测 |
+| [Q150](../questions/10-evaluation.md#q150) | AI 生成的审查评测集可能漏题或错标，新发现 Issue 也可能不在标签集中。怎样补齐基准并确定准确率、召回率和 F1 的统计口径？ | 评测与效果验证 | 验证与评测 |
+| [Q151](../questions/10-evaluation.md#q151) | 用户随意把审查结果标为误报或暂不解决时，怎样防止这些反馈污染评测集和迭代指标？ | 评测与效果验证 | 验证与评测 |
+| [Q152](../questions/10-evaluation.md#q152) | 自研 Code Review Agent 相比直接使用通用 Coding Agent，怎样用跨仓库表现、用户采纳和对照结果证明价值？ | 评测与效果验证 | 验证与评测 |
 
 ## 现场编码
 
@@ -156,5 +190,10 @@
 | [Q111](../questions/08-coding.md#q111) | 在给定的 Python 工程中实现一个最小 Agent：接收问题，并调用另一个文件中提供的 LLM 函数；该 LLM 可使用工具。 | 现场编码与数据结构 | 现场编码 |
 | [Q122](../questions/08-coding.md#q122) | 根据二叉树的前序和中序遍历重建树，并返回这棵树的右视图。 | 现场编码与数据结构 | 现场编码 |
 | [Q123](../questions/08-coding.md#q123) | 一个数组包含 10^5 个带颜色编号的球，每次可消除三个同色球，并可补充任意颜色的球参与后续消除。要消除全部球，最少需要补充多少个球？ | 现场编码与数据结构 | 现场编码 |
+| [Q154](../questions/08-coding.md#q154) | 使用 AI 编写一个缓存热点数据一致性验证的模拟程序；需求较模糊时，怎样澄清并交付最小可运行版本？ | 现场编码与数据结构 | 现场编码 |
+| [Q155](../questions/08-coding.md#q155) | 用三个线程按顺序循环输出 A、B、C。 | 现场编码与数据结构 | 现场编码 |
+| [Q158](../questions/08-coding.md#q158) | 查找数组中的第 K 大元素，要求使用 O(N) 时间的解法。 | 现场编码与数据结构 | 现场编码 |
+| [Q159](../questions/08-coding.md#q159) | 用 AI 实现一个达到指定消费金额即可获得赠品的页面。 | 现场编码与数据结构 | 现场编码 |
+| [Q161](../questions/08-coding.md#q161) | 实现并查集的基本操作。 | 现场编码与数据结构 | 现场编码 |
 
 [返回首页](../README.md)

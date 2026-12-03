@@ -21,7 +21,8 @@
       "year_basis": "页面或帖子上下文；首版未逐条保存完整时间元数据",
       "precision": "historical-label"
     },
-    "interview_date": null
+    "interview_date": null,
+    "company": "字节跳动"
   },
   {
     "id": "S02",
@@ -45,7 +46,8 @@
       "year_basis": "页面或帖子上下文；首版未逐条保存完整时间元数据",
       "precision": "historical-label"
     },
-    "interview_date": null
+    "interview_date": null,
+    "company": "小红书"
   },
   {
     "id": "S03",
@@ -93,7 +95,8 @@
       "year_basis": "页面或帖子上下文；首版未逐条保存完整时间元数据",
       "precision": "historical-label"
     },
-    "interview_date": null
+    "interview_date": null,
+    "company": "字节跳动"
   },
   {
     "id": "S05",
@@ -117,7 +120,8 @@
       "year_basis": "页面或帖子上下文；首版未逐条保存完整时间元数据",
       "precision": "historical-label"
     },
-    "interview_date": null
+    "interview_date": null,
+    "company": "深信服"
   },
   {
     "id": "S06",
@@ -141,7 +145,8 @@
       "year_basis": "页面或帖子上下文；首版未逐条保存完整时间元数据",
       "precision": "historical-label"
     },
-    "interview_date": null
+    "interview_date": null,
+    "company": "小红书"
   },
   {
     "id": "S07",
@@ -189,7 +194,8 @@
       "year_basis": "页面或帖子上下文；首版未逐条保存完整时间元数据",
       "precision": "historical-label"
     },
-    "interview_date": null
+    "interview_date": null,
+    "company": "小红书"
   },
   {
     "id": "S09",
@@ -213,7 +219,8 @@
       "year_basis": "页面或帖子上下文；首版未逐条保存完整时间元数据",
       "precision": "historical-label"
     },
-    "interview_date": null
+    "interview_date": null,
+    "company": "名创优品"
   },
   {
     "id": "S10",
@@ -237,7 +244,8 @@
       "year_basis": "页面或帖子上下文；首版未逐条保存完整时间元数据",
       "precision": "historical-label"
     },
-    "interview_date": null
+    "interview_date": null,
+    "company": "字节跳动"
   },
   {
     "id": "S11",
@@ -285,7 +293,8 @@
       "year_basis": "页面或帖子上下文；首版未逐条保存完整时间元数据",
       "precision": "historical-label"
     },
-    "interview_date": null
+    "interview_date": null,
+    "company": "字节跳动"
   },
   {
     "id": "S13",
@@ -311,7 +320,8 @@
     },
     "interview_date": null,
     "reported_role": "大模型算法应用",
-    "recruitment_type": "实习"
+    "recruitment_type": "实习",
+    "company": "商汤"
   },
   {
     "id": "S14",
@@ -337,7 +347,8 @@
     },
     "interview_date": null,
     "reported_role": "后台 AI 开发",
-    "recruitment_type": "实习"
+    "recruitment_type": "实习",
+    "company": "腾讯"
   },
   {
     "id": "S15",
@@ -363,7 +374,8 @@
     },
     "interview_date": "2026-10-09",
     "reported_role": "全栈开发",
-    "recruitment_type": "校招（正文提及校招生与秋招）"
+    "recruitment_type": "校招（正文提及校招生与秋招）",
+    "company": "卓望"
   },
   {
     "id": "S16",
@@ -389,7 +401,8 @@
     },
     "interview_date": null,
     "reported_role": "AI全栈",
-    "recruitment_type": "校招（秋招面试记录标签）"
+    "recruitment_type": "校招（秋招面试记录标签）",
+    "company": "满帮"
   },
   {
     "id": "S17",
@@ -415,7 +428,8 @@
     },
     "interview_date": null,
     "reported_role": "AI全栈工程师",
-    "recruitment_type": "2027届秋招（原帖标签）"
+    "recruitment_type": "2027届秋招（原帖标签）",
+    "company": "去哪儿"
   },
   {
     "id": "S18",
@@ -441,7 +455,8 @@
     },
     "interview_date": null,
     "reported_role": "Agent开发",
-    "recruitment_type": "未明确"
+    "recruitment_type": "未明确",
+    "company": "迅雷"
   },
   {
     "id": "S19",
@@ -471,7 +486,8 @@
     "interview_dates": [
       "2026-09-14",
       "2026-09-20"
-    ]
+    ],
+    "company": "老虎国际"
   },
   {
     "id": "S20",
@@ -497,7 +513,8 @@
     },
     "interview_date": "2026-09-20",
     "reported_role": "原帖未给正式岗位名称（围绕Data Agent与全栈能力）",
-    "recruitment_type": "转正实习"
+    "recruitment_type": "转正实习",
+    "company": "汇川技术"
   },
   {
     "id": "S21",
@@ -525,7 +542,8 @@
     "published_at": "2026-09-29T15:34:01+08:00",
     "edited_at": "2026-09-29T15:34:01+08:00",
     "reported_role": "百度 AIGC 多模态智能体算法工程师二面",
-    "recruitment_type": "实习（原帖话题及到岗问题）；二面"
+    "recruitment_type": "实习（原帖话题及到岗问题）；二面",
+    "company": "百度"
   },
   {
     "id": "S22",
@@ -553,7 +571,8 @@
     "published_at": "2026-08-21T17:17:13+08:00",
     "edited_at": "2026-08-24T22:55:58+08:00",
     "reported_role": "原帖标题披露部门，正式岗位名称未单列",
-    "recruitment_type": "2027届秋招；一面（电话面）"
+    "recruitment_type": "2027届秋招；一面（电话面）",
+    "company": "蚂蚁集团"
   },
   {
     "id": "S23",
@@ -581,7 +600,8 @@
     "published_at": "2026-08-24T23:04:25+08:00",
     "edited_at": "2026-08-24T23:04:25+08:00",
     "reported_role": "原帖标题披露部门，正式岗位名称未单列",
-    "recruitment_type": "2027届秋招；一面"
+    "recruitment_type": "2027届秋招；一面",
+    "company": "腾讯"
   },
   {
     "id": "S24",
@@ -609,7 +629,8 @@
     "published_at": "2026-09-16T13:40:59+08:00",
     "edited_at": "2026-09-16T15:09:17+08:00",
     "reported_role": "Agent 开发",
-    "recruitment_type": "秋招；一面"
+    "recruitment_type": "秋招；一面",
+    "company": "字节跳动"
   },
   {
     "id": "S25",
@@ -665,7 +686,8 @@
     "published_at": "2026-10-07T11:53:54+08:00",
     "edited_at": null,
     "reported_role": "Agent 开发",
-    "recruitment_type": "秋招；一面、二面、三面"
+    "recruitment_type": "秋招；一面、二面、三面",
+    "company": "字节跳动"
   },
   {
     "id": "S27",
@@ -691,7 +713,8 @@
     },
     "interview_date": null,
     "reported_role": "AI 全栈",
-    "recruitment_type": "原帖未明确"
+    "recruitment_type": "原帖未明确",
+    "company": "顺丰"
   },
   {
     "id": "S28",
@@ -719,7 +742,8 @@
     "published_at": "2026-11-14T23:04:19+08:00",
     "edited_at": "2026-11-14T23:04:19+08:00",
     "reported_role": "后端开发／Agent开发（标题）；正文称与一面方向相同",
-    "recruitment_type": "秋招；三面"
+    "recruitment_type": "秋招；三面",
+    "company": "字节跳动"
   },
   {
     "id": "S29",
@@ -747,7 +771,8 @@
     "published_at": "2026-11-02T20:03:38+08:00",
     "edited_at": "2026-11-03T12:34:05+08:00",
     "reported_role": "后端开发实习",
-    "recruitment_type": "实习；二面"
+    "recruitment_type": "实习；二面",
+    "company": "百度"
   },
   {
     "id": "S30",
@@ -803,7 +828,8 @@
     "published_at": "2026-10-18T11:21:59+08:00",
     "edited_at": "2026-10-18T11:21:59+08:00",
     "reported_role": "AI 全栈开发；美团Keeta",
-    "recruitment_type": "秋招；一面"
+    "recruitment_type": "秋招；一面",
+    "company": "美团"
   },
   {
     "id": "S32",
@@ -886,7 +912,8 @@
     "published_at": "2026-11-12T00:00:21+08:00",
     "edited_at": "2026-11-12T00:00:21+08:00",
     "reported_role": "后端开发／Agent 开发；阿里云",
-    "recruitment_type": "秋招；一面"
+    "recruitment_type": "秋招；一面",
+    "company": "阿里巴巴"
   },
   {
     "id": "S35",
@@ -914,7 +941,8 @@
     "published_at": "2026-11-12T20:41:49+08:00",
     "edited_at": "2026-11-12T20:41:49+08:00",
     "reported_role": "AI 评测工程师；MaaS 评测",
-    "recruitment_type": "二面；招聘类型未明确"
+    "recruitment_type": "二面；招聘类型未明确",
+    "company": "阿里巴巴"
   },
   {
     "id": "S36",
@@ -942,7 +970,8 @@
     "published_at": "2026-11-16T01:30:35+08:00",
     "edited_at": "2026-11-16T01:30:35+08:00",
     "reported_role": "后端开发／Agent 开发",
-    "recruitment_type": "秋招；二面"
+    "recruitment_type": "秋招；二面",
+    "company": "科大讯飞"
   },
   {
     "id": "S37",
@@ -998,7 +1027,8 @@
     "published_at": "2026-11-18T17:24:10+08:00",
     "edited_at": "2026-11-18T17:24:10+08:00",
     "reported_role": "AI 应用工程师",
-    "recruitment_type": "二面；秋招话题"
+    "recruitment_type": "二面；秋招话题",
+    "company": "启云方"
   },
   {
     "id": "S39",
@@ -1026,7 +1056,8 @@
     "published_at": "2026-11-19T20:33:42+08:00",
     "edited_at": "2026-11-19T20:33:42+08:00",
     "reported_role": "AI 全栈；中国交易与广告",
-    "recruitment_type": "日常实习；一面"
+    "recruitment_type": "日常实习；一面",
+    "company": "字节跳动"
   },
   {
     "id": "S40",
@@ -1054,7 +1085,8 @@
     "published_at": "2026-11-21T23:22:55+08:00",
     "edited_at": "2026-11-21T23:22:55+08:00",
     "reported_role": "Agent 应用方向；保险相关 Agent 团队",
-    "recruitment_type": "秋招；一面"
+    "recruitment_type": "秋招；一面",
+    "company": "蚂蚁集团"
   },
   {
     "id": "S41",
@@ -1082,7 +1114,8 @@
     "published_at": "2026-11-23T18:48:29+08:00",
     "edited_at": "2026-11-23T18:48:29+08:00",
     "reported_role": "27-AI 全栈工程师-实习生（含转正）；文末录用岗位称web后端工程师",
-    "recruitment_type": "实习转正；两轮面试"
+    "recruitment_type": "实习转正；两轮面试",
+    "company": "汇川技术"
   },
   {
     "id": "S42",
@@ -1110,7 +1143,8 @@
     "published_at": "2026-11-26T14:46:11+08:00",
     "edited_at": "2026-11-26T14:46:11+08:00",
     "reported_role": "AI全栈开发",
-    "recruitment_type": "一面；招聘批次未明示"
+    "recruitment_type": "一面；招聘批次未明示",
+    "company": "大疆"
   },
   {
     "id": "S43",
@@ -1138,7 +1172,8 @@
     "published_at": "2026-11-27T22:54:35+08:00",
     "edited_at": "2026-11-27T22:54:35+08:00",
     "reported_role": "AI全栈；国内电商",
-    "recruitment_type": "秋招；一面"
+    "recruitment_type": "秋招；一面",
+    "company": "小红书"
   },
   {
     "id": "S44",
@@ -1166,7 +1201,8 @@
     "published_at": "2026-11-27T22:43:37+08:00",
     "edited_at": "2026-11-27T22:43:37+08:00",
     "reported_role": "AI算力Infra；后端",
-    "recruitment_type": "秋招；一面"
+    "recruitment_type": "秋招；一面",
+    "company": "字节跳动"
   },
   {
     "id": "S45",
@@ -1194,6 +1230,471 @@
     "published_at": "2026-11-22T23:31:15+08:00",
     "edited_at": "2026-11-22T23:31:15+08:00",
     "reported_role": "社区工程Agent方向；平台消费团队",
-    "recruitment_type": "秋招；一面"
+    "recruitment_type": "秋招；一面",
+    "company": "小红书"
+  },
+  {
+    "id": "S46",
+    "title": "千问agent社招一面面经",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/feed/main/detail/25f0445d66b947bf9f979c6acdbf9fef",
+    "date_label": "2026-11-02",
+    "date_kind": "原帖公开SSR创建／编辑时间",
+    "notes": "作者吾乃韩跑跑；仅归纳提问，不把 Neo4j 与 LangGraph 视为同层产品。",
+    "last_checked": "2026-12-02",
+    "evidence": "公开个人面经；未经企业独立确认。",
+    "date_caveat": "实际面试日期未明确；发布和编辑日期不能代替面试日期。",
+    "verification": {
+      "status": "original",
+      "checked_on": "2026-12-02",
+      "evidence_url": "https://www.nowcoder.com/feed/main/detail/25f0445d66b947bf9f979c6acdbf9fef",
+      "note": "读取原帖主帖正文与对应创建时间=1793629205000、editTime=1793629205000；排除评论、推荐与作者事后答案。"
+    },
+    "date_evidence": {
+      "raw_label": "主帖创建时间=1793629205000，editTime=1793629205000",
+      "year_basis": "主帖Unix毫秒时间按Asia/Shanghai换算：发布2026-11-02T22:20:05+08:00，编辑2026-11-02T22:20:05+08:00。",
+      "precision": "day"
+    },
+    "interview_date": null,
+    "published_at": "2026-11-02T22:20:05+08:00",
+    "edited_at": "2026-11-02T22:20:05+08:00",
+    "reported_role": "千问 Agent；作者自述社招",
+    "recruitment_type": "社招；一面",
+    "company": "阿里巴巴"
+  },
+  {
+    "id": "S47",
+    "title": "百度agent一面",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/feed/main/detail/3903a12df0d342619ce1a550b7b65e1c",
+    "date_label": "2026-11-04发布；2026-11-04编辑",
+    "date_kind": "原帖公开SSR创建／编辑时间",
+    "notes": "正文写11.4、约45分钟；第6项末尾的静态文件方案是回答，不作为题目限制。",
+    "last_checked": "2026-12-02",
+    "evidence": "公开个人面经；未经企业独立确认。",
+    "date_caveat": "正文只写面试月日，2026年根据主帖发布时间与叙述先后推定，不是原帖显式年份。",
+    "verification": {
+      "status": "original",
+      "checked_on": "2026-12-02",
+      "evidence_url": "https://www.nowcoder.com/feed/main/detail/3903a12df0d342619ce1a550b7b65e1c",
+      "note": "读取原帖主帖正文与对应创建时间=1793794678000、editTime=1793795037000；排除评论、推荐与作者事后答案。"
+    },
+    "date_evidence": {
+      "raw_label": "主帖创建时间=1793794678000，editTime=1793795037000",
+      "year_basis": "主帖Unix毫秒时间按Asia/Shanghai换算：发布2026-11-04T20:17:58+08:00，编辑2026-11-04T20:23:57+08:00。",
+      "precision": "day"
+    },
+    "interview_date": "2026-11-04",
+    "published_at": "2026-11-04T20:17:58+08:00",
+    "edited_at": "2026-11-04T20:23:57+08:00",
+    "reported_role": "Agent；标签为实习面试记录",
+    "recruitment_type": "实习；一面",
+    "company": "百度"
+  },
+  {
+    "id": "S48",
+    "title": "网易互娱-AI技术面经",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/feed/main/detail/e6137fa316b741c8a1541d790bccfbfa",
+    "date_label": "2026-06-11",
+    "date_kind": "原帖公开SSR创建／编辑时间",
+    "notes": "作者Recall_15的个人复盘；只取正文编号提问。6月材料属于半年补漏，不能写为11月新题。",
+    "last_checked": "2026-12-02",
+    "evidence": "公开个人面经；未经企业独立确认。",
+    "date_caveat": "实际面试日期未明确；发布和编辑日期不能代替面试日期。",
+    "verification": {
+      "status": "original",
+      "checked_on": "2026-12-02",
+      "evidence_url": "https://www.nowcoder.com/feed/main/detail/e6137fa316b741c8a1541d790bccfbfa?sourceSSR=post",
+      "note": "读取原帖主帖正文与对应创建时间=1781161897000、editTime=1781161897000；排除评论、推荐与作者事后答案。"
+    },
+    "date_evidence": {
+      "raw_label": "主帖创建时间=1781161897000，editTime=1781161897000",
+      "year_basis": "主帖Unix毫秒时间按Asia/Shanghai换算：发布2026-06-11T15:11:37+08:00，编辑2026-06-11T15:11:37+08:00。",
+      "precision": "day"
+    },
+    "interview_date": null,
+    "published_at": "2026-06-11T15:11:37+08:00",
+    "edited_at": "2026-06-11T15:11:37+08:00",
+    "reported_role": "AI技术；团队业务为MuMu模拟器，精确职位名未披露",
+    "recruitment_type": "未明确；技术面",
+    "company": "网易"
+  },
+  {
+    "id": "S49",
+    "title": "月之暗面 Desktop 研发工程师面经",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/feed/main/detail/09158c1da13b420bbe00ba1751177efb",
+    "date_label": "2026-07-30",
+    "date_kind": "原帖公开SSR创建／编辑时间",
+    "notes": "正文给出7月23号，但未分别说明三轮日期；不把同帖三轮计算为三个来源。",
+    "last_checked": "2026-12-02",
+    "evidence": "公开个人面经；未经企业独立确认。",
+    "date_caveat": "实际面试日期未明确；发布和编辑日期不能代替面试日期。正文7月23号结合发布日期可推定为2026年，但不能确定适用于哪一轮，interview_date保留空值。",
+    "verification": {
+      "status": "original",
+      "checked_on": "2026-12-02",
+      "evidence_url": "https://www.nowcoder.com/feed/main/detail/09158c1da13b420bbe00ba1751177efb",
+      "note": "读取原帖主帖正文与对应创建时间=1785395186000、editTime=1785395186000；排除评论、推荐与作者事后答案。"
+    },
+    "date_evidence": {
+      "raw_label": "主帖创建时间=1785395186000，editTime=1785395186000",
+      "year_basis": "主帖Unix毫秒时间按Asia/Shanghai换算：发布2026-07-30T15:06:26+08:00，编辑2026-07-30T15:06:26+08:00。",
+      "precision": "day"
+    },
+    "interview_date": null,
+    "published_at": "2026-07-30T15:06:26+08:00",
+    "edited_at": "2026-07-30T15:06:26+08:00",
+    "reported_role": "研发工程师（AI-Native方向）",
+    "recruitment_type": "招聘类型未明确；一至三面合帖",
+    "company": "月之暗面"
+  },
+  {
+    "id": "S50",
+    "title": "京东后端一面",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/discuss/921407941951922176",
+    "date_label": "2026-08-24",
+    "date_kind": "原帖公开SSR创建／编辑时间",
+    "notes": "正文写约20分钟、无八股与手撕；只补已有执行终止题的来源及WebSocket场景。",
+    "last_checked": "2026-12-02",
+    "evidence": "公开个人面经；未经企业独立确认。",
+    "date_caveat": "实际面试日期未明确；发布和编辑日期不能代替面试日期。",
+    "verification": {
+      "status": "original",
+      "checked_on": "2026-12-02",
+      "evidence_url": "https://www.nowcoder.com/discuss/921407941951922176",
+      "note": "读取原帖主帖正文与对应创建时间=1787552772000、editTime=1787552772000；排除评论、推荐与作者事后答案。"
+    },
+    "date_evidence": {
+      "raw_label": "主帖创建时间=1787552772000，editTime=1787552772000",
+      "year_basis": "主帖Unix毫秒时间按Asia/Shanghai换算：发布2026-08-24T14:26:12+08:00，编辑2026-08-24T14:26:12+08:00。",
+      "precision": "day"
+    },
+    "interview_date": null,
+    "published_at": "2026-08-24T14:26:12+08:00",
+    "edited_at": "2026-08-24T14:26:12+08:00",
+    "reported_role": "后端；有Agent项目追问，不能据此改写成Agent专岗",
+    "recruitment_type": "未明确；一面",
+    "company": "京东"
+  },
+  {
+    "id": "S51",
+    "title": "minimax ai infra平台研发 一面",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/feed/main/detail/3d1ba60026c740eea61128f3b7dcfb58",
+    "date_label": "2026-11-18",
+    "date_kind": "原帖公开SSR创建／编辑时间",
+    "notes": "作者雷古曼666；与S52为同作者的两轮原帖，不能当作两个独立候选人。文中安装agent指系统代理，不默认等同LLM Agent。",
+    "last_checked": "2026-12-02",
+    "evidence": "公开个人面经；未经企业独立确认。",
+    "date_caveat": "实际面试日期未明确；发布和编辑日期不能代替面试日期。",
+    "verification": {
+      "status": "original",
+      "checked_on": "2026-12-02",
+      "evidence_url": "https://www.nowcoder.com/feed/main/detail/3d1ba60026c740eea61128f3b7dcfb58",
+      "note": "读取原帖主帖正文与对应创建时间=1794939819000、editTime=1794939819000；排除评论、推荐与作者事后答案。"
+    },
+    "date_evidence": {
+      "raw_label": "主帖创建时间=1794939819000，editTime=1794939819000",
+      "year_basis": "主帖Unix毫秒时间按Asia/Shanghai换算：发布2026-11-18T02:23:39+08:00，编辑2026-11-18T02:23:39+08:00。",
+      "precision": "day"
+    },
+    "interview_date": null,
+    "published_at": "2026-11-18T02:23:39+08:00",
+    "edited_at": "2026-11-18T02:23:39+08:00",
+    "reported_role": "AI Infra平台研发",
+    "recruitment_type": "未明确；一面",
+    "company": "MiniMax"
+  },
+  {
+    "id": "S52",
+    "title": "minimax ai infra平台研发二面",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/feed/main/detail/2435bd0ffe464e008a3b9501e29ccc24",
+    "date_label": "2026-11-18",
+    "date_kind": "原帖公开SSR创建／编辑时间",
+    "notes": "与S51同作者。拓扑排序仅有题型名、没有完整变种条件，暂不另建算法真题。",
+    "last_checked": "2026-12-02",
+    "evidence": "公开个人面经；未经企业独立确认。",
+    "date_caveat": "实际面试日期未明确；发布和编辑日期不能代替面试日期。",
+    "verification": {
+      "status": "original",
+      "checked_on": "2026-12-02",
+      "evidence_url": "https://www.nowcoder.com/feed/main/detail/2435bd0ffe464e008a3b9501e29ccc24?sourceSSR=enterprise",
+      "note": "读取原帖主帖正文与对应创建时间=1794939869000、editTime=1794939869000；排除评论、推荐与作者事后答案。"
+    },
+    "date_evidence": {
+      "raw_label": "主帖创建时间=1794939869000，editTime=1794939869000",
+      "year_basis": "主帖Unix毫秒时间按Asia/Shanghai换算：发布2026-11-18T02:24:29+08:00，编辑2026-11-18T02:24:29+08:00。",
+      "precision": "day"
+    },
+    "interview_date": null,
+    "published_at": "2026-11-18T02:24:29+08:00",
+    "edited_at": "2026-11-18T02:24:29+08:00",
+    "reported_role": "AI Infra平台研发",
+    "recruitment_type": "未明确；二面",
+    "company": "MiniMax"
+  },
+  {
+    "id": "S53",
+    "title": "小红书一面",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/feed/main/detail/ac7f568525c349e29b308af571744332",
+    "date_label": "2026-11-16",
+    "date_kind": "原帖公开SSR创建／编辑时间",
+    "notes": "作者Bk7；不沿用第三方推测的AI研发工具岗位名。只取原帖34个编号提问；第三方显示的11月18日不替代本次主帖时间。",
+    "last_checked": "2026-12-02",
+    "evidence": "公开个人面经；未经企业独立确认。",
+    "date_caveat": "实际面试日期未明确；发布和编辑日期不能代替面试日期。",
+    "verification": {
+      "status": "original",
+      "checked_on": "2026-12-02",
+      "evidence_url": "https://www.nowcoder.com/feed/main/detail/ac7f568525c349e29b308af571744332?sourceSSR=post",
+      "note": "读取原帖主帖正文与对应创建时间=1794814506000、editTime=1794814506000；排除评论、推荐与作者事后答案。"
+    },
+    "date_evidence": {
+      "raw_label": "主帖创建时间=1794814506000，editTime=1794814506000",
+      "year_basis": "主帖Unix毫秒时间按Asia/Shanghai换算：发布2026-11-16T15:35:06+08:00，编辑2026-11-16T15:35:06+08:00。",
+      "precision": "day"
+    },
+    "interview_date": null,
+    "published_at": "2026-11-16T15:35:06+08:00",
+    "edited_at": "2026-11-16T15:35:06+08:00",
+    "reported_role": "精确岗位未披露；正文围绕AI Code Review项目",
+    "recruitment_type": "未明确；一面",
+    "company": "小红书"
+  },
+  {
+    "id": "S54",
+    "title": "秋招 美团 业务后台 一面面经",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/feed/main/detail/9fdac36b1fab433ea71fdafaf0bcfceb",
+    "date_label": "2026-11-09发布；2026-11-27编辑",
+    "date_kind": "原帖公开SSR创建／编辑时间",
+    "notes": "作者雾已散声宜慢，与S28、S34、S36、S40、S45及S59同作者；正文存在汇总重复，只算一次。",
+    "last_checked": "2026-12-02",
+    "evidence": "公开个人面经；未经企业独立确认。",
+    "date_caveat": "实际面试日期未明确；发布和编辑日期不能代替面试日期。正文只称不便透露、10天之内，不反推精确面试日期。",
+    "verification": {
+      "status": "original",
+      "checked_on": "2026-12-02",
+      "evidence_url": "https://www.nowcoder.com/feed/main/detail/9fdac36b1fab433ea71fdafaf0bcfceb?sourceSSR=post",
+      "note": "读取原帖主帖正文与对应创建时间=1794155804000、editTime=1795772532000；排除评论、推荐与作者事后答案。"
+    },
+    "date_evidence": {
+      "raw_label": "主帖创建时间=1794155804000，editTime=1795772532000",
+      "year_basis": "主帖Unix毫秒时间按Asia/Shanghai换算：发布2026-11-09T00:36:44+08:00，编辑2026-11-27T17:42:12+08:00。",
+      "precision": "day"
+    },
+    "interview_date": null,
+    "published_at": "2026-11-09T00:36:44+08:00",
+    "edited_at": "2026-11-27T17:42:12+08:00",
+    "reported_role": "To B业务后台研发／AI Agent相关方向",
+    "recruitment_type": "秋招；一面",
+    "company": "美团"
+  },
+  {
+    "id": "S55",
+    "title": "快手AI全栈研发秋招一面",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/feed/main/detail/8c3452c453d04eeeb79529183599d606",
+    "date_label": "2026-11-08",
+    "date_kind": "原帖公开SSR创建／编辑时间",
+    "notes": "作者DylanTheReal；只取实习提问，评论中的fencing token不算面试原问；先序建树题缺少编码约定，暂不另建题。",
+    "last_checked": "2026-12-02",
+    "evidence": "公开个人面经；未经企业独立确认。",
+    "date_caveat": "实际面试日期未明确；发布和编辑日期不能代替面试日期。",
+    "verification": {
+      "status": "original",
+      "checked_on": "2026-12-02",
+      "evidence_url": "https://www.nowcoder.com/feed/main/detail/8c3452c453d04eeeb79529183599d606",
+      "note": "读取原帖主帖正文与对应创建时间=1794105684000、editTime=1794105684000；排除评论、推荐与作者事后答案。"
+    },
+    "date_evidence": {
+      "raw_label": "主帖创建时间=1794105684000，editTime=1794105684000",
+      "year_basis": "主帖Unix毫秒时间按Asia/Shanghai换算：发布2026-11-08T10:41:24+08:00，编辑2026-11-08T10:41:24+08:00。",
+      "precision": "day"
+    },
+    "interview_date": null,
+    "published_at": "2026-11-08T10:41:24+08:00",
+    "edited_at": "2026-11-08T10:41:24+08:00",
+    "reported_role": "AI全栈研发",
+    "recruitment_type": "秋招；一面",
+    "company": "快手"
+  },
+  {
+    "id": "S56",
+    "title": "快手AI全栈一面，八股是一点都不问啊",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/discuss/921807075905130496",
+    "date_label": "2026-08-25发布；2026-08-26编辑",
+    "date_kind": "原帖公开SSR创建／编辑时间",
+    "notes": "作者小妞脂；正文8.25为面试月日。保留第K大题O(N)要求，不把作者解法当作标准答案。",
+    "last_checked": "2026-12-02",
+    "evidence": "公开个人面经；未经企业独立确认。",
+    "date_caveat": "正文只写面试月日，2026年根据主帖发布时间与叙述先后推定，不是原帖显式年份。",
+    "verification": {
+      "status": "original",
+      "checked_on": "2026-12-02",
+      "evidence_url": "https://www.nowcoder.com/discuss/921807075905130496?sourceSSR=enterprise",
+      "note": "读取原帖主帖正文与对应创建时间=1787647933000、editTime=1787726192000；排除评论、推荐与作者事后答案。"
+    },
+    "date_evidence": {
+      "raw_label": "主帖创建时间=1787647933000，editTime=1787726192000",
+      "year_basis": "主帖Unix毫秒时间按Asia/Shanghai换算：发布2026-08-25T16:52:13+08:00，编辑2026-08-26T14:36:32+08:00。",
+      "precision": "day"
+    },
+    "interview_date": "2026-08-25",
+    "published_at": "2026-08-25T16:52:13+08:00",
+    "edited_at": "2026-08-26T14:36:32+08:00",
+    "reported_role": "AI全栈开发工程师",
+    "recruitment_type": "秋招；一面",
+    "company": "快手"
+  },
+  {
+    "id": "S57",
+    "title": "腾讯agent开发一面面试题",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/feed/main/detail/3df8a071701941d484e5a01a1b358655",
+    "date_label": "2026-11-07",
+    "date_kind": "原帖公开SSR创建／编辑时间",
+    "notes": "与S46同作者吾乃韩跑跑；公司名来自标题。缓存问题只保留原帖问法，不据此断言具体模型计费策略。",
+    "last_checked": "2026-12-02",
+    "evidence": "公开个人面经；未经企业独立确认。",
+    "date_caveat": "实际面试日期未明确；发布和编辑日期不能代替面试日期。",
+    "verification": {
+      "status": "original",
+      "checked_on": "2026-12-02",
+      "evidence_url": "https://www.nowcoder.com/feed/main/detail/3df8a071701941d484e5a01a1b358655",
+      "note": "读取原帖主帖正文与对应创建时间=1794026514000、editTime=1794026514000；排除评论、推荐与作者事后答案。"
+    },
+    "date_evidence": {
+      "raw_label": "主帖创建时间=1794026514000，editTime=1794026514000",
+      "year_basis": "主帖Unix毫秒时间按Asia/Shanghai换算：发布2026-11-07T12:41:54+08:00，编辑2026-11-07T12:41:54+08:00。",
+      "precision": "day"
+    },
+    "interview_date": null,
+    "published_at": "2026-11-07T12:41:54+08:00",
+    "edited_at": "2026-11-07T12:41:54+08:00",
+    "reported_role": "Agent开发",
+    "recruitment_type": "未明确；一面",
+    "company": "腾讯"
+  },
+  {
+    "id": "S58",
+    "title": "拼多多提前批线下面试凉经",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/feed/main/detail/45f6e73f8e9d4888b9c066a160f89f60",
+    "date_label": "2026-07-25",
+    "date_kind": "原帖公开SSR创建／编辑时间",
+    "notes": "作者自述未录音、细节有遗忘。只保留明确提问；两道动态规划缺乏输入与限制，不补写题干。",
+    "last_checked": "2026-12-02",
+    "evidence": "公开个人面经；未经企业独立确认。",
+    "date_caveat": "实际面试日期未明确；发布和编辑日期不能代替面试日期。",
+    "verification": {
+      "status": "original",
+      "checked_on": "2026-12-02",
+      "evidence_url": "https://www.nowcoder.com/feed/main/detail/45f6e73f8e9d4888b9c066a160f89f60?sourceSSR=users",
+      "note": "读取原帖主帖正文与对应创建时间=1784957269000、editTime=1784957269000；排除评论、推荐与作者事后答案。"
+    },
+    "date_evidence": {
+      "raw_label": "主帖创建时间=1784957269000，editTime=1784957269000",
+      "year_basis": "主帖Unix毫秒时间按Asia/Shanghai换算：发布2026-07-25T13:27:49+08:00，编辑2026-07-25T13:27:49+08:00。",
+      "precision": "day"
+    },
+    "interview_date": null,
+    "published_at": "2026-07-25T13:27:49+08:00",
+    "edited_at": "2026-07-25T13:27:49+08:00",
+    "reported_role": "AI Agent岗",
+    "recruitment_type": "提前批；一、二面合帖",
+    "company": "拼多多"
+  },
+  {
+    "id": "S59",
+    "title": "秋招 滴滴｜AI 应用 / Java 后端方向 二面 面经",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/feed/main/detail/68dd246542734742bceccc8f771dba3f",
+    "date_label": "2026-11-16",
+    "date_kind": "原帖公开SSR创建／编辑时间",
+    "notes": "作者雾已散声宜慢，与S54等同作者；正文与末尾清单重复，按同一组提问处理。",
+    "last_checked": "2026-12-02",
+    "evidence": "公开个人面经；未经企业独立确认。",
+    "date_caveat": "实际面试日期未明确；发布和编辑日期不能代替面试日期。正文只称不便透露、10天之内，不反推精确面试日期。",
+    "verification": {
+      "status": "original",
+      "checked_on": "2026-12-02",
+      "evidence_url": "https://www.nowcoder.com/feed/main/detail/68dd246542734742bceccc8f771dba3f?sourceSSR=enterprise",
+      "note": "读取原帖主帖正文与对应创建时间=1794813956000、editTime=1794813956000；排除评论、推荐与作者事后答案。"
+    },
+    "date_evidence": {
+      "raw_label": "主帖创建时间=1794813956000，editTime=1794813956000",
+      "year_basis": "主帖Unix毫秒时间按Asia/Shanghai换算：发布2026-11-16T15:25:56+08:00，编辑2026-11-16T15:25:56+08:00。",
+      "precision": "day"
+    },
+    "interview_date": null,
+    "published_at": "2026-11-16T15:25:56+08:00",
+    "edited_at": "2026-11-16T15:25:56+08:00",
+    "reported_role": "AI应用／Java后端",
+    "recruitment_type": "秋招；二面",
+    "company": "滴滴"
+  },
+  {
+    "id": "S60",
+    "title": "华为AI应用 11.20面经--攒人品",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/feed/main/detail/a7dc754c8dda42c6baba7b9d30b4c38c",
+    "date_label": "2026-11-21发布；2026-12-01编辑",
+    "date_kind": "原帖公开SSR创建／编辑时间",
+    "notes": "作者注明凭印象回忆，只有主题概述；只关联整体架构题并补项目复盘追问，不扩写未给出的手撕题。",
+    "last_checked": "2026-12-02",
+    "evidence": "公开个人面经；未经企业独立确认。",
+    "date_caveat": "实际面试日期未明确；发布和编辑日期不能代替面试日期。标题11.20未区分三轮；最新编辑为12月1日，不等于12月1日发生面试。",
+    "verification": {
+      "status": "original",
+      "checked_on": "2026-12-02",
+      "evidence_url": "https://www.nowcoder.com/feed/main/detail/a7dc754c8dda42c6baba7b9d30b4c38c",
+      "note": "读取原帖主帖正文与对应创建时间=1795250331000、editTime=1796108231000；排除评论、推荐与作者事后答案。"
+    },
+    "date_evidence": {
+      "raw_label": "主帖创建时间=1795250331000，editTime=1796108231000",
+      "year_basis": "主帖Unix毫秒时间按Asia/Shanghai换算：发布2026-11-21T16:38:51+08:00，编辑2026-12-01T14:57:11+08:00。",
+      "precision": "day"
+    },
+    "interview_date": null,
+    "published_at": "2026-11-21T16:38:51+08:00",
+    "edited_at": "2026-12-01T14:57:11+08:00",
+    "reported_role": "AI应用",
+    "recruitment_type": "未明确；一面、二面、主管面合帖",
+    "company": "华为"
+  },
+  {
+    "id": "S61",
+    "title": "小米 AI 全栈一面，挂在我自己写的代码上",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/discuss/948589725877559296",
+    "date_label": "2026-11-07",
+    "date_kind": "原帖公开SSR创建／编辑时间",
+    "notes": "作者AIGC小白入门记；仅阅读付费截断前的三组公开提问，不访问付费内容或借转载补齐。作者事后给出的锁与幂等解答未作为答案收录。",
+    "last_checked": "2026-12-02",
+    "evidence": "公开个人面经；未经企业独立确认。",
+    "date_caveat": "正文只写面试月日，2026年根据主帖发布时间与叙述先后推定，不是原帖显式年份。",
+    "verification": {
+      "status": "original",
+      "checked_on": "2026-12-02",
+      "evidence_url": "https://www.nowcoder.com/discuss/948589725877559296",
+      "note": "读取原帖主帖正文与对应创建时间=1794033415000、editTime=1794033415000；排除评论、推荐与作者事后答案。"
+    },
+    "date_evidence": {
+      "raw_label": "主帖创建时间=1794033415000，editTime=1794033415000",
+      "year_basis": "主帖Unix毫秒时间按Asia/Shanghai换算：发布2026-11-07T14:36:55+08:00，编辑2026-11-07T14:36:55+08:00。",
+      "precision": "day"
+    },
+    "interview_date": "2026-10-29",
+    "published_at": "2026-11-07T14:36:55+08:00",
+    "edited_at": "2026-11-07T14:36:55+08:00",
+    "reported_role": "AI全栈",
+    "recruitment_type": "未明确；一面",
+    "company": "小米"
   }
 ]

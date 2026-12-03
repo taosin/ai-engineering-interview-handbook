@@ -2,7 +2,7 @@
 
 # 来源档案
 
-45 个来源条目。来源条目数不是公司数、作者数或独立面试场次数。
+61 个来源条目。来源条目数不是公司数、作者数或独立面试场次数。
 
 核实状态区分原帖正文、平台展示、搜索索引和首版历史记录。原帖真实性未获企业独立确认；日期始终按标注口径读取。
 
@@ -17,6 +17,8 @@
 - 核实状态：沿用首版核实记录；检查日期 2026-10-08
 - 阅读位置：[公开链接](https://www.nowcoder.com/discuss/917561494512861184)；保留首版核实记录；本轮未逐页重新确认正文。
 - 说明：个人复盘；含题库推广链接。
+- 应聘公司（原帖自述）：字节跳动
+- 日期边界：部分页面只显示月日，年份依据本次检索及帖子上下文归入 2026 年。
 - 对应题目：[Q001](questions/01-agent-architecture.md#q001) · [Q002](questions/01-agent-architecture.md#q002) · [Q003](questions/01-agent-architecture.md#q003) · [Q041](questions/10-evaluation.md#q041) · [Q042](questions/10-evaluation.md#q042) · [Q046](questions/08-coding.md#q046)
 
 ## S02
@@ -30,6 +32,8 @@
 - 核实状态：沿用首版核实记录；检查日期 2026-10-08
 - 阅读位置：[公开链接](https://www.nowcoder.com/feed/main/detail/f1ed02bfdae04730837753b62e0d58b9)；保留首版核实记录；本轮未逐页重新确认正文。
 - 说明：应聘公司为小红书，发布平台为牛客。
+- 应聘公司（原帖自述）：小红书
+- 日期边界：部分页面只显示月日，年份依据本次检索及帖子上下文归入 2026 年。
 - 对应题目：[Q004](questions/01-agent-architecture.md#q004) · [Q005](questions/01-agent-architecture.md#q005) · [Q006](questions/01-agent-architecture.md#q006)
 
 ## S03
@@ -43,6 +47,7 @@
 - 核实状态：沿用首版核实记录；检查日期 2026-10-08
 - 阅读位置：[公开链接](https://linux.do/t/topic/2416951)；保留首版核实记录；本轮未逐页重新确认正文。
 - 说明：标题称 4—5 月面试，单场日期未细分；不能确认所有 4 月场次均晚于 4 月 8 日（首版窗口）。仅作边界补充。
+- 日期边界：部分页面只显示月日，年份依据本次检索及帖子上下文归入 2026 年。
 - 对应题目：[Q007](questions/02-memory-context.md#q007) · [Q008](questions/02-memory-context.md#q008) · [Q009](questions/02-memory-context.md#q009) · [Q010](questions/02-memory-context.md#q010) · [Q012](questions/02-memory-context.md#q012)
 
 ## S04
@@ -56,6 +61,8 @@
 - 核实状态：沿用首版核实记录；检查日期 2026-10-08
 - 阅读位置：[公开链接](https://www.nowcoder.com/discuss/925342611194286080?sourceSSR=dynamic)；保留首版核实记录；本轮未逐页重新确认正文。
 - 说明：原页面可能显示相对发布时间；不以“今天”等相对时间判断面试日期。
+- 应聘公司（原帖自述）：字节跳动
+- 日期边界：部分页面只显示月日，年份依据本次检索及帖子上下文归入 2026 年。
 - 对应题目：[Q011](questions/02-memory-context.md#q011) · [Q012](questions/02-memory-context.md#q012) · [Q025](questions/05-reliability.md#q025) · [Q026](questions/05-reliability.md#q026) · [Q048](questions/08-coding.md#q048)
 
 ## S05
@@ -69,6 +76,8 @@
 - 核实状态：沿用首版核实记录；检查日期 2026-10-08
 - 阅读位置：[公开链接](https://www.nowcoder.com/feed/main/detail/45b40914f438434b88b60a21e3d5ec1e)；保留首版核实记录；本轮未逐页重新确认正文。
 - 说明：评论可能早于编辑时间；编辑日期不是面试日期。
+- 应聘公司（原帖自述）：深信服
+- 日期边界：部分页面只显示月日，年份依据本次检索及帖子上下文归入 2026 年。
 - 对应题目：[Q013](questions/03-tools-permissions.md#q013) · [Q014](questions/03-tools-permissions.md#q014) · [Q015](questions/03-tools-permissions.md#q015) · [Q018](questions/03-tools-permissions.md#q018)
 
 ## S06
@@ -82,6 +91,8 @@
 - 核实状态：沿用首版核实记录；检查日期 2026-10-08
 - 阅读位置：[公开链接](https://www.nowcoder.com/discuss/926917172448759808)；保留首版核实记录；本轮未逐页重新确认正文。
 - 说明：应聘公司为小红书，发布平台为牛客。
+- 应聘公司（原帖自述）：小红书
+- 日期边界：部分页面只显示月日，年份依据本次检索及帖子上下文归入 2026 年。
 - 对应题目：[Q016](questions/03-tools-permissions.md#q016) · [Q017](questions/03-tools-permissions.md#q017) · [Q032](questions/06-fullstack.md#q032) · [Q045](questions/08-coding.md#q045)
 
 ## S07
@@ -95,6 +106,7 @@
 - 核实状态：沿用首版核实记录；检查日期 2026-10-08
 - 阅读位置：[公开链接](https://www.nowcoder.com/discuss/926232883432296448)；保留首版核实记录；本轮未逐页重新确认正文。
 - 说明：帖内称 9 月初面试；包含作者面后补充的参考回答，本仓库仅整理问题。
+- 日期边界：部分页面只显示月日，年份依据本次检索及帖子上下文归入 2026 年。
 - 对应题目：[Q019](questions/04-rag-knowledge.md#q019) · [Q020](questions/04-rag-knowledge.md#q020) · [Q021](questions/04-rag-knowledge.md#q021) · [Q033](questions/06-fullstack.md#q033)
 
 ## S08
@@ -108,6 +120,8 @@
 - 核实状态：沿用首版核实记录；检查日期 2026-10-08
 - 阅读位置：[公开链接](https://www.nowcoder.com/feed/main/detail/7d354aa6146d467a92bf1132dd33438f)；保留首版核实记录；本轮未逐页重新确认正文。
 - 说明：该岗位偏端侧与模型优化；仅选取与应用工程相关的问题。
+- 应聘公司（原帖自述）：小红书
+- 日期边界：部分页面只显示月日，年份依据本次检索及帖子上下文归入 2026 年。
 - 对应题目：[Q022](questions/04-rag-knowledge.md#q022) · [Q023](questions/04-rag-knowledge.md#q023) · [Q024](questions/04-rag-knowledge.md#q024)
 
 ## S09
@@ -121,6 +135,8 @@
 - 核实状态：沿用首版核实记录；检查日期 2026-10-08
 - 阅读位置：[公开链接](https://www.nowcoder.com/feed/main/detail/f844a4ac20be44bc9b3f756bd0ebb84c)；保留首版核实记录；本轮未逐页重新确认正文。
 - 说明：个人面试复盘。
+- 应聘公司（原帖自述）：名创优品
+- 日期边界：部分页面只显示月日，年份依据本次检索及帖子上下文归入 2026 年。
 - 对应题目：[Q027](questions/05-reliability.md#q027) · [Q028](questions/05-reliability.md#q028) · [Q029](questions/05-reliability.md#q029) · [Q030](questions/05-reliability.md#q030)
 
 ## S10
@@ -134,6 +150,8 @@
 - 核实状态：沿用首版核实记录；检查日期 2026-10-08
 - 阅读位置：[公开链接](https://www.nowcoder.com/discuss/921444774287003648)；保留首版核实记录；本轮未逐页重新确认正文。
 - 说明：页面于 8 月 24 日编辑。
+- 应聘公司（原帖自述）：字节跳动
+- 日期边界：部分页面只显示月日，年份依据本次检索及帖子上下文归入 2026 年。
 - 对应题目：[Q031](questions/06-fullstack.md#q031) · [Q034](questions/06-fullstack.md#q034) · [Q043](questions/08-coding.md#q043)
 
 ## S11
@@ -147,6 +165,7 @@
 - 核实状态：沿用首版核实记录；检查日期 2026-10-08
 - 阅读位置：[公开链接](https://www.nowcoder.com/discuss/932058602422956032)；保留首版核实记录；本轮未逐页重新确认正文。
 - 说明：多场个人面试合集；其中美团全栈面试明确为 2026-08-31。不可把一篇合集计为多个独立作者。
+- 日期边界：美团场次正文明确写 2026/08/31；同篇其他场次按各自记录读取，不共用这一日期。
 - 对应题目：[Q035](questions/06-fullstack.md#q035) · [Q036](questions/06-fullstack.md#q036) · [Q037](questions/07-ai-coding-evaluation.md#q037) · [Q038](questions/07-ai-coding-evaluation.md#q038) · [Q039](questions/07-ai-coding-evaluation.md#q039) · [Q040](questions/07-ai-coding-evaluation.md#q040) · [Q044](questions/08-coding.md#q044)
 
 ## S12
@@ -160,6 +179,8 @@
 - 核实状态：沿用首版核实记录；检查日期 2026-10-08
 - 阅读位置：[公开链接](https://www.nowcoder.com/feed/main/detail/d2cf5165d1184b59879eff5793b7b453)；保留首版核实记录；本轮未逐页重新确认正文。
 - 说明：原帖通过牛客话题页公开展示；独立链接抓取不稳定。
+- 应聘公司（原帖自述）：字节跳动
+- 日期边界：部分页面只显示月日，年份依据本次检索及帖子上下文归入 2026 年。
 - 对应题目：[Q047](questions/08-coding.md#q047)
 
 ## S13
@@ -174,6 +195,8 @@
 - 阅读位置：[公开链接](https://www.nowcoder.com/feed/main/detail/2762070c2c52472da06bf9ee59518d79?sourceSSR=enterprise)；本轮读取正文中的问题区；没有将个人参考回答作为面试问题。
 - 说明：偏大模型算法应用岗位，纳入模型基础与多模型应用的相邻考点。
 - 原帖岗位／招聘信息：大模型算法应用；实习
+- 应聘公司（原帖自述）：商汤
+- 日期边界：公开正文对应记录的 createdAt 按 Asia/Shanghai 换算为 2026-07-18；面试具体日期未写。
 - 对应题目：[Q049](questions/09-llm-foundations.md#q049) · [Q050](questions/09-llm-foundations.md#q050) · [Q051](questions/09-llm-foundations.md#q051) · [Q052](questions/01-agent-architecture.md#q052) · [Q053](questions/01-agent-architecture.md#q053) · [Q054](questions/05-reliability.md#q054)
 
 ## S14
@@ -188,6 +211,8 @@
 - 阅读位置：[公开链接](https://www.nowcoder.com/feed/main/detail/0a54c327f4084c56be3727f204d0132a?sourceSSR=dynamic)；本轮读取正文中的问题区；没有将个人参考回答作为面试问题。
 - 说明：帖子中的个人回答未采入。
 - 原帖岗位／招聘信息：后台 AI 开发；实习
+- 应聘公司（原帖自述）：腾讯
+- 日期边界：对应正文记录的公开时间元数据按 Asia/Shanghai 换算；面试日未明确。
 - 对应题目：[Q055](questions/09-llm-foundations.md#q055) · [Q056](questions/04-rag-knowledge.md#q056) · [Q057](questions/07-ai-coding-evaluation.md#q057)
 
 ## S15
@@ -202,6 +227,8 @@
 - 阅读位置：[公开链接](https://ac.nowcoder.com/discuss/1705823)；web读取原帖第21—91行；提问与反问、个人感受分区可辨。 仅采问题区。
 - 说明：个人回忆，非企业官方题库；不把相对编辑日期换算为绝对日期。
 - 原帖岗位／招聘信息：全栈开发；校招（正文提及校招生与秋招）
+- 应聘公司（原帖自述）：卓望
+- 日期边界：面试日期由正文明确给出，精确到日
 - 对应题目：[Q058](questions/10-evaluation.md#q058) · [Q059](questions/07-ai-coding-evaluation.md#q059) · [Q060](questions/06-fullstack.md#q060) · [Q061](questions/06-fullstack.md#q061) · [Q062](questions/06-fullstack.md#q062)
 
 ## S16
@@ -216,6 +243,8 @@
 - 阅读位置：[公开链接](https://www.nowcoder.com/feed/main/detail/0dfa45a987bb4c19b6963af6bbeb5815)；web读取原帖第46—81行；评论另问面试时间，不能把10月8日直接当面试日。 仅采问题区。
 - 说明：年份为上下文推定；归入近期材料，勿声称该日面试。
 - 原帖岗位／招聘信息：AI全栈；校招（秋招面试记录标签）
+- 应聘公司（原帖自述）：满帮
+- 日期边界：编辑月日明确；年份根据2026年检索及2027秋招上下文推定，面试日未写
 - 对应题目：[Q036](questions/06-fullstack.md#q036) · [Q063](questions/07-ai-coding-evaluation.md#q063) · [Q064](questions/07-ai-coding-evaluation.md#q064) · [Q065](questions/06-fullstack.md#q065) · [Q066](questions/06-fullstack.md#q066)
 
 ## S17
@@ -230,6 +259,8 @@
 - 阅读位置：[公开链接](https://www.nowcoder.com/feed/main/detail/3a2bb6126e714ff3814b81ce092b5fbd)；web读取原帖第46—78行；岗位及秋招标签在正文可核对。 仅采问题区。
 - 说明：AI面指自动面试形式，同时岗位确为AI全栈；省略号表示未记录追问，不自行补题。
 - 原帖岗位／招聘信息：AI全栈工程师；2027届秋招（原帖标签）
+- 应聘公司（原帖自述）：去哪儿
+- 日期边界：编辑月日明确；结合27秋招标签推定年份，面试日未写
 - 对应题目：[Q012](questions/02-memory-context.md#q012) · [Q067](questions/06-fullstack.md#q067) · [Q068](questions/06-fullstack.md#q068) · [Q069](questions/07-ai-coding-evaluation.md#q069)
 
 ## S18
@@ -244,6 +275,8 @@
 - 阅读位置：[公开链接](https://api-cdn.nowcoder.com/discuss/932392798559432704?sourceSSR=dynamic)；原帖正文与对应公开页面的创建、编辑时间元数据；仅采正文问句，未采用括号中的个人回答。
 - 说明：只取问句；括号内个人回答不视为事实或标准答案。
 - 原帖岗位／招聘信息：Agent开发；未明确
+- 应聘公司（原帖自述）：迅雷
+- 日期边界：原帖同路径公开CDN页面createTime=1790171766000、editTime=1790177133000，按Asia/Shanghai换算；面试日未写
 - 对应题目：[Q070](questions/07-ai-coding-evaluation.md#q070) · [Q071](questions/10-evaluation.md#q071)
 
 ## S19
@@ -258,6 +291,8 @@
 - 阅读位置：[公开链接](https://www.nowcoder.com/discuss/933053709867577344)；web读取原帖第53—136行，清楚分为一面与二面。 仅采问题区。
 - 说明：职位是后端实习，因有Coding Agent和人机协作场景纳入相邻岗位；非专门Agent招聘。
 - 原帖岗位／招聘信息：后端开发实习；实习
+- 应聘公司（原帖自述）：老虎国际
+- 日期边界：面试月日由正文给出，年份根据2026年检索上下文推定
 - 对应题目：[Q072](questions/07-ai-coding-evaluation.md#q072) · [Q073](questions/06-fullstack.md#q073) · [Q074](questions/06-fullstack.md#q074) · [Q075](questions/06-fullstack.md#q075) · [Q076](questions/07-ai-coding-evaluation.md#q076)
 
 ## S20
@@ -272,6 +307,8 @@
 - 阅读位置：[公开链接](https://www.yukibloom.app/post/hui-chuan-ji-shu-zhuan-zheng-shi-xi-er-mian)；仅使用面试内容第6—9项；后面的复盘总结、参考实现不作为真题。 仅采问题区。
 - 说明：作者可编辑博客，未获企业确认；不推定岗位正式名称。
 - 原帖岗位／招聘信息：原帖未给正式岗位名称（围绕Data Agent与全栈能力）；转正实习
+- 应聘公司（原帖自述）：汇川技术
+- 日期边界：正文及页面均明确年份、月日
 - 对应题目：[Q077](questions/01-agent-architecture.md#q077) · [Q078](questions/04-rag-knowledge.md#q078) · [Q079](questions/01-agent-architecture.md#q079)
 
 ## S21
@@ -286,6 +323,8 @@
 - 阅读位置：[公开链接](https://www.nowcoder.com/feed/main/detail/2d033fd6daa04e2aaad2282b75531bbc?sourceSSR=dynamic)；web正文可见第3.2、4.1-4.2、5.1-5.2问；正文首行明确2026-09-24。公开SSR按uuid精准匹配对象，createdAt/editTime均1790667241000。
 - 说明：个人记录，未获企业独立确认；没有采用推荐区或评论内容。
 - 原帖岗位／招聘信息：百度 AIGC 多模态智能体算法工程师二面；实习（原帖话题及到岗问题）；二面
+- 应聘公司（原帖自述）：百度
+- 日期边界：面试日期来自作者自报；发布时间不是面试时间。
 - 对应题目：[Q080](questions/01-agent-architecture.md#q080) · [Q081](questions/03-tools-permissions.md#q081) · [Q082](questions/03-tools-permissions.md#q082)
 
 ## S22
@@ -300,6 +339,8 @@
 - 阅读位置：[公开链接](https://api-cdn.nowcoder.com/feed/main/detail/02718e9f48ff436f96d6ee8c6f11a47e?sourceSSR=dynamic)；牛客Agent面经话题页展示原帖；公开SSR匹配uuid得到完整题目及createdAt=1787303833000、editTime=1787583358000。选择原帖第3、6-8、10、27题。
 - 说明：与S23同一作者，不应统计成两个独立作者。
 - 原帖岗位／招聘信息：原帖标题披露部门，正式岗位名称未单列；2027届秋招；一面（电话面）
+- 应聘公司（原帖自述）：蚂蚁集团
+- 日期边界：页面展示8月24日为编辑日期；未独立给出面试日，不能写为8月24日面试。
 - 对应题目：[Q083](questions/02-memory-context.md#q083) · [Q084](questions/01-agent-architecture.md#q084) · [Q085](questions/10-evaluation.md#q085) · [Q086](questions/03-tools-permissions.md#q086)
 
 ## S23
@@ -314,6 +355,8 @@
 - 阅读位置：[公开链接](https://api-cdn.nowcoder.com/feed/main/detail/3ffc762437274543b6a8f5e2ea6fb535?sourceSSR=dynamic)；web正文实习相关第4小问与agent & LLM第2小问；SSR匹配uuid，createdAt/editTime=1787583865000。
 - 说明：与S22同一作者；容器恢复问题是面试官跨模块追问，作者明确该模块由同事负责。
 - 原帖岗位／招聘信息：原帖标题披露部门，正式岗位名称未单列；2027届秋招；一面
+- 应聘公司（原帖自述）：腾讯
+- 日期边界：仅发布时间明确，面试日未单列。
 - 对应题目：[Q087](questions/05-reliability.md#q087) · [Q088](questions/02-memory-context.md#q088)
 
 ## S24
@@ -328,6 +371,8 @@
 - 阅读位置：[公开链接](https://api-cdn.nowcoder.com/discuss/929731481189044224?sourceSSR=dynamic)；web原帖项目第3、4、6题。公开SSR精准匹配id=929731481189044224，createTime=1789537259000、editTime=1789542557000。
 - 说明：仅归纳工具/运行时选型，不沿用原帖有关具体框架能力的未核实说法。
 - 原帖岗位／招聘信息：Agent 开发；秋招；一面
+- 应聘公司（原帖自述）：字节跳动
+- 日期边界：正文说当天下午约二面，但未单列面试年月日；只采用可确认的发布日。
 - 对应题目：[Q089](questions/04-rag-knowledge.md#q089) · [Q090](questions/01-agent-architecture.md#q090) · [Q091](questions/03-tools-permissions.md#q091)
 
 ## S25
@@ -342,6 +387,7 @@
 - 阅读位置：[公开链接](https://api-cdn.nowcoder.com/discuss/930572525178748928?sourceSSR=dynamic)；原帖编号问题与后续作者回答可区分；只选一面第4、6、7、8-9、10、11题。SSR精准匹配id，createTime=1789737779000、editTime=1791540239000。
 - 说明：作者主动隐去公司/岗位与项目隐私；题目后方含参考回答，本研究没有把这些回答再扩写为面试问题。
 - 原帖岗位／招聘信息：Agent 开发方向；正式岗位名称未披露；未披露；一面、二面
+- 日期边界：具体面试日和公司未披露；10月9日是编辑时间。
 - 对应题目：[Q092](questions/01-agent-architecture.md#q092) · [Q093](questions/02-memory-context.md#q093) · [Q094](questions/03-tools-permissions.md#q094) · [Q095](questions/01-agent-architecture.md#q095) · [Q096](questions/01-agent-architecture.md#q096)
 
 ## S26
@@ -356,6 +402,8 @@
 - 阅读位置：[公开链接](https://ac.nowcoder.com/discuss/1702162?channel=-1&source_id=discuss_tag_discuss_hot_nctrack&type=0)；ac牛客原帖正文含三轮Timeline及二面分节；页面createTime=1791345234000且canonical链接指向discuss/937314680270311424。仅取二面C、E、F、G中明确题目，跳过作者标注按对话推断的问法。
 - 说明：同一候选人多轮复盘；不能视为3个独立样本。未采用作者标明推断的MCP/CLI/Skill问法，只采用明确的性能追问。
 - 原帖岗位／招聘信息：Agent 开发；秋招；一面、二面、三面
+- 应聘公司（原帖自述）：字节跳动
+- 日期边界：正文Timeline只写09.02/09.08/09.15，2026年通过10月7日创建时间和当年秋招上下文确定；页面updateTime可能为活跃更新时间，未当作编辑时间。
 - 对应题目：[Q097](questions/05-reliability.md#q097) · [Q098](questions/02-memory-context.md#q098) · [Q099](questions/02-memory-context.md#q099) · [Q100](questions/10-evaluation.md#q100) · [Q101](questions/03-tools-permissions.md#q101)
 
 ## S27
@@ -370,6 +418,8 @@
 - 阅读位置：[公开链接](https://ac.nowcoder.com/discuss/1703637)；web已读取原帖：第18—28行包含标题和缓存、推理提问；第15行显示编辑月日。只采用正文问句，排除推荐区和AI牛可乐评论中的解释。
 - 说明：原始面经可以直接阅读，但年份仍为推定；不能宣称面试官措辞是协议准确性的权威依据。
 - 原帖岗位／招聘信息：AI 全栈；原帖未明确
+- 应聘公司（原帖自述）：顺丰
+- 日期边界：面试月日由标题给出；编辑月日来自页面；2026年根据检索时点及当期页面上下文推定，正文未写年份
 - 对应题目：[Q102](questions/09-llm-foundations.md#q102)
 
 ## S28
@@ -384,6 +434,8 @@
 - 阅读位置：[公开链接](https://www.nowcoder.com/feed/main/detail/2f9a0b6dc0d34384b6c7f1719b6ed462)；2026-11-17用web读取原帖正文：页面日期与面试说明在第44—61行；“十一、完整问题清单”第14—18题在第112—116行。普通HTTPS curl读取同一规范URL的公开SSR，本文createdAt=1794668659000、editTime=1794668659000；按Asia/Shanghai换算。
 - 说明：候选人按项目复盘并列出完整问题清单；只归纳清单中明确问题，不采用评论、推荐区或作者解释作为新增题。
 - 原帖岗位／招聘信息：后端开发／Agent开发（标题）；正文称与一面方向相同；秋招；三面
+- 应聘公司（原帖自述）：字节跳动
+- 日期边界：11月14日是发布日期。作者只称面试在10天之内且不便透露具体日期，无法确定准确面试日；interview_date保留为空。
 - 对应题目：[Q103](questions/01-agent-architecture.md#q103)
 
 ## S29
@@ -398,6 +450,8 @@
 - 阅读位置：[公开链接](https://www.nowcoder.com/feed/main/detail/0266edb5c1864353a22807cd44219244)；2026-11-17用web读取原帖正文：第44—52行显示作者、编辑月日、岗位标题；原编号第11—12、15—18题在第59—66行。普通HTTPS curl读取同一规范URL的公开SSR，本文createdAt=1793621018000、editTime=1793680445000；按Asia/Shanghai换算。
 - 说明：岗位是后端实习；本次只选其中Agent项目与审批机制的明确追问，不将岗位改称Agent工程师，不采用评论中的解答。
 - 原帖岗位／招聘信息：后端开发实习；实习；二面
+- 应聘公司（原帖自述）：百度
+- 日期边界：原帖未给出面试日期。页面显示11月3日为编辑时间；公开SSR创建时间为11月2日，不能把编辑日或发布日期写为面试日。
 - 对应题目：[Q104](questions/01-agent-architecture.md#q104) · [Q105](questions/04-rag-knowledge.md#q105) · [Q106](questions/03-tools-permissions.md#q106)
 
 ## S30
@@ -412,6 +466,7 @@
 - 阅读位置：[公开链接](https://www.nowcoder.com/discuss/939580601693229056)；2026-11-17通过普通HTTPS读取原帖SSR，正文第5项为RAGAS评测NaN问题，第6项为两段冲突chunk的选择问题。主帖createTime和editTime均对应2026-10-13T17:57:52+08:00；未采用相关推荐的时间或题目。
 - 说明：作者自述当天上午参加一面，并提醒回忆可能有出入；公司和正式岗位名称未披露。只归纳正文第5、6项提问，不采用第11项中有争议的哈希名称，也不采用评论区补充内容。
 - 原帖岗位／招聘信息：Agent / RAG相关开发方向（按提问内容归类）；正式岗位名称未披露；招聘类型未披露；一面
+- 日期边界：页面显示10-13 17:57，公开SSR创建和编辑时间均对应2026-10-13。正文只说当天上午一面，未单列面试年月日，interview_date保留为空。
 - 对应题目：[Q107](questions/10-evaluation.md#q107) · [Q108](questions/04-rag-knowledge.md#q108)
 
 ## S31
@@ -426,6 +481,8 @@
 - 阅读位置：[公开链接](https://www.nowcoder.com/discuss/941292912061521920?sourceSSR=home)；2026-11-17通过普通HTTPS读取原帖SSR。正文Time标明2026-10-14；项目提问列表第2—4项涉及React Native Web、适配及端外拉起客户端，第7—9项涉及设计还原验收和图层还原。主帖createTime、editTime均对应2026-10-18T11:21:59+08:00。
 - 说明：候选人自述美团Keeta AI全栈秋招一面，约一小时，项目追问偏前端；本文只提取跨端适配、站外拉起客户端、AI页面设计还原与图层追问。未把作者未写明条件的AI Coding现场题补成完整题目。
 - 原帖岗位／招聘信息：AI 全栈开发；美团Keeta；秋招；一面
+- 应聘公司（原帖自述）：美团
+- 日期边界：10月18日是发帖日；正文明确记载面试时间为2026-10-14，二者分别记录。
 - 对应题目：[Q109](questions/06-fullstack.md#q109) · [Q110](questions/07-ai-coding-evaluation.md#q110)
 
 ## S32
@@ -440,6 +497,7 @@
 - 阅读位置：[公开链接](https://www.reddit.com/r/PlacementsPrep/comments/1wtyguu.json)；已核对原帖正文及公开 JSON 中帖子 t3_1wtyguu：created=1790752845.0。仅归纳 Coding 段第一项；作者未提供原始代码、函数签名、测试要求或输出契约，未自行补写。Debugging 段未披露具体缺陷，不作为独立题目。
 - 说明：r/PlacementsPrep 候选人以第一人称复盘某跨国公司 AI Engineering Intern+PPO 校招；未披露公司，未采用评论中的公司猜测。作者说明 mini Agent 编码获提示后完成。此帖是本轮补漏，不是11月新发布的面经。
 - 原帖岗位／招聘信息：AI Engineering Intern+PPO；校园招聘；实习及转正机会
+- 日期边界：精确发布日期来自公开帖子 JSON；具体面试日期未披露。
 - 对应题目：[Q111](questions/08-coding.md#q111)
 
 ## S33
@@ -454,6 +512,7 @@
 - 阅读位置：[公开链接](https://www.nowcoder.com/feed/main/detail/c9dd06bab88247348a5c42fd89646f3b?sourceSSR=enterprise)；已读取牛客原帖技术与非技术问题分节及公开 SSR，帖子 createdAt=1794018207000；技术第10项询问攻击成功率的定义和评测，第11项询问正常任务通过率与误拒率。未采用推荐区或评论内容。 第3项支持恢复题，第6—7项支持上下文压缩追问。
 - 说明：作者「不失业」的候选人复盘，公司未披露。正文标注面试月日为11月5号。新增题归纳技术问题第10、11项；第3项补充Q027来源，第6—7项补充Q011追问；简历中声称的306条攻击任务、0%攻击成功率不是本仓库核实过的实验结果。
 - 原帖岗位／招聘信息：AI 应用开发；正文未明确
+- 日期边界：发布日期和面试日期分开记录；面试年份由2026年11月的帖子创建时间及正文上下文推定，正文仅写11月5号。后续编辑时间未当作初次发表日期。
 - 对应题目：[Q011](questions/02-memory-context.md#q011) · [Q027](questions/05-reliability.md#q027) · [Q112](questions/10-evaluation.md#q112)
 
 ## S34
@@ -468,6 +527,8 @@
 - 阅读位置：[公开链接](https://www.nowcoder.com/feed/main/detail/e2d7d87cab1c41c6a70d9eef166ec1c1)；通过普通HTTPS读取原帖SSR正文及主帖createdAt=1794412821000、editTime=1794412821000；时间按Asia/Shanghai换算，不采用推荐区时间。第三方索引仅用于发现原帖链接。
 - 说明：作者雾已散声宜慢与S28相同，不视为独立候选人样本；本次只取十一、完整问题清单第31—39项，未采六节中假设的继续追问。
 - 原帖岗位／招聘信息：后端开发／Agent 开发；阿里云；秋招；一面
+- 应聘公司（原帖自述）：阿里巴巴
+- 日期边界：作者只称面试在发帖前十天内，具体日期未披露。
 - 对应题目：[Q113](questions/06-fullstack.md#q113) · [Q114](questions/05-reliability.md#q114)
 
 ## S35
@@ -482,6 +543,8 @@
 - 阅读位置：[公开链接](https://www.nowcoder.com/feed/main/detail/2cce296790c846ef8ddf4a1e657045fc)；通过普通HTTPS读取原帖SSR正文及主帖createdAt=1794487309000、editTime=1794487309000；时间按Asia/Shanghai换算，不采用推荐区时间。第三方索引仅用于发现原帖链接。
 - 说明：原帖混排提问与作答，本次仅取第4—6项的提问部分；baseline、引用量、领域分布及n-gram等为作者回答，不转写为面试官要求。
 - 原帖岗位／招聘信息：AI 评测工程师；MaaS 评测；二面；招聘类型未明确
+- 应聘公司（原帖自述）：阿里巴巴
+- 日期边界：未披露具体面试日期；发布日期不能替代面试日。
 - 对应题目：[Q115](questions/10-evaluation.md#q115)
 
 ## S36
@@ -496,6 +559,8 @@
 - 阅读位置：[公开链接](https://www.nowcoder.com/feed/main/detail/745d905b852a4e6a9a236e533fa62995?sourceSSR=users)；已读取原帖正文八节第3题及十节完整清单第21题；普通HTTPS读取公开SSR主帖createdAt=1794763835000、editTime=1794763835000，并换算Asia/Shanghai时间。
 - 说明：作者雾已散声宜慢与S28、S34相同，不计为独立候选人样本。本次只取Harness职责与演进的明确追问，未将作者回答或反问扩成新题。
 - 原帖岗位／招聘信息：后端开发／Agent 开发；秋招；二面
+- 应聘公司（原帖自述）：科大讯飞
+- 日期边界：面试仅称在发帖前十天内，具体面试日期未知。部分搜索展示使用今天或昨天等相对日期，采用原帖创建时间核定发帖日。
 - 对应题目：[Q116](questions/01-agent-architecture.md#q116)
 
 ## S37
@@ -510,6 +575,7 @@
 - 阅读位置：[公开链接](https://www.nowcoder.com/discuss/952128712667901952?sourceSSR=home)；普通HTTPS读取主帖正文及createTime=1794877175000、editTime=1794877175000；排除推荐帖子和评论时间。
 - 说明：作者说明根据会后纪要整理，问题不是逐字还原。只取明确提问，不将现场调研时的猜测或个人复盘扩成事实。
 - 原帖岗位／招聘信息：AI 相关岗位；半导体公司 Agent 助手；正文未明确
+- 日期边界：具体面试日期未披露；发布日期不替代面试日期。
 - 对应题目：[Q011](questions/02-memory-context.md#q011) · [Q117](questions/02-memory-context.md#q117)
 
 ## S38
@@ -524,6 +590,8 @@
 - 阅读位置：[公开链接](https://www.nowcoder.com/feed/main/detail/a46abe372e4445bc8c16c3b6def34e56?sourceSSR=post)；普通HTTPS读取主帖正文及createdAt=1794993850000、editTime=1794993850000；排除推荐帖子和评论时间。
 - 说明：只取正文第3项，不将评论区关于日志脱敏的建议作为面试官问题。标题面试月日与主帖发布年份结合定位。
 - 原帖岗位／招聘信息：AI 应用工程师；二面；秋招话题
+- 应聘公司（原帖自述）：启云方
+- 日期边界：标题写11.18，年份依据主帖2026年创建时间与同日复盘语境；不是标题显式标注的完整年份。
 - 对应题目：[Q118](questions/03-tools-permissions.md#q118)
 
 ## S39
@@ -538,6 +606,8 @@
 - 阅读位置：[公开链接](https://www.nowcoder.com/feed/main/detail/406c2c0d878f4e2fb354b63d9a701bb8)；普通HTTPS读取主帖正文及createdAt=1795091622000、editTime=1795091622000；排除推荐记录的时间。
 - 说明：仅采主帖第3—7项的明确提问；作者关于面试官意图的括号内猜测不作为题目要求。评论、推荐帖不作为本场问题。
 - 原帖岗位／招聘信息：AI 全栈；中国交易与广告；日常实习；一面
+- 应聘公司（原帖自述）：字节跳动
+- 日期边界：正文写11/19一面，年份结合主帖2026年发布时间推定；未披露模型、OCR/ASR供应商和计费规则，不能据此断言是否收取Token费用。
 - 对应题目：[Q053](questions/01-agent-architecture.md#q053) · [Q119](questions/09-llm-foundations.md#q119)
 
 ## S40
@@ -552,6 +622,8 @@
 - 阅读位置：[公开链接](https://www.nowcoder.com/feed/main/detail/94b9da3ece204c8396942853fd5b9a33?sourceSSR=post)；普通HTTPS读取主帖正文及createdAt=1795274575000、editTime=1795274575000，排除推荐和评论记录。
 - 说明：作者雾已散声宜慢与S28、S34、S36相同，不视为独立候选人样本。仅取七、完整问题清单第6—9项，反问介绍不另扩成题目。
 - 原帖岗位／招聘信息：Agent 应用方向；保险相关 Agent 团队；秋招；一面
+- 应聘公司（原帖自述）：蚂蚁集团
+- 日期边界：具体面试日期未披露；发布日期不能替代面试日。
 - 对应题目：[Q026](questions/05-reliability.md#q026) · [Q084](questions/01-agent-architecture.md#q084) · [Q120](questions/05-reliability.md#q120)
 
 ## S41
@@ -566,6 +638,8 @@
 - 阅读位置：[公开链接](https://www.nowcoder.com/discuss/954451244314042368?sourceSSR=users)；读取原帖正文及主帖createTime=1795430909000、editTime=1795430909000，排除标签及推荐记录。
 - 说明：同一原帖包含两轮面试，按一条来源计数。仅取一面第8—9、12—13、18项；不收录评论中的解法。
 - 原帖岗位／招聘信息：27-AI 全栈工程师-实习生（含转正）；文末录用岗位称web后端工程师；实习转正；两轮面试
+- 应聘公司（原帖自述）：汇川技术
+- 日期边界：正文一面11月11日、二面11月17日；年份结合主帖发布时间推定，并非原文明示。多轮不压成单一面试日期。原帖称AI全栈实习，文末称收到的岗位名称为web后端工程师。
 - 对应题目：[Q024](questions/04-rag-knowledge.md#q024) · [Q027](questions/05-reliability.md#q027) · [Q121](questions/06-fullstack.md#q121)
 
 ## S42
@@ -580,6 +654,8 @@
 - 阅读位置：[公开链接](https://www.nowcoder.com/feed/main/detail/3f358c64eb5a4daaab07071e14a91bf1)；带sourceSSR参数页面未返回正文；普通HTTPS读取无参数原帖正文及主帖createdAt=1795675571000、editTime=1795675571000。
 - 说明：作者明确称凭记忆并借助AI整理，视为个人复盘而非逐字转录；仅取正文第2—7项，反问和评论不计题。
 - 原帖岗位／招聘信息：AI全栈开发；一面；招聘批次未明示
+- 应聘公司（原帖自述）：大疆
+- 日期边界：正文写11月24日一面，年份结合主帖发布时间推定，并非原文明示；不使用搜索索引中的今天/昨天推定日期。
 - 对应题目：[Q024](questions/04-rag-knowledge.md#q024) · [Q054](questions/05-reliability.md#q054) · [Q065](questions/06-fullstack.md#q065) · [Q071](questions/10-evaluation.md#q071) · [Q087](questions/05-reliability.md#q087)
 
 ## S43
@@ -594,6 +670,8 @@
 - 阅读位置：[公开链接](https://www.nowcoder.com/discuss/955962726310780928)；普通HTTPS读取主帖正文及createTime=1795791275000、editTime=1795791275000；排除推荐区与标签时间。
 - 说明：作者uuuuu1111，与本轮另一来源为同一作者，不视为独立候选人样本。只提取算法条目；其他项目/实习问答不扩写成新题。
 - 原帖岗位／招聘信息：AI全栈；国内电商；秋招；一面
+- 应聘公司（原帖自述）：小红书
+- 日期边界：实际面试日期未披露，发布日期不替代面试日期。
 - 对应题目：[Q122](questions/08-coding.md#q122)
 
 ## S44
@@ -608,6 +686,8 @@
 - 阅读位置：[公开链接](https://www.nowcoder.com/discuss/955959964890058752)；普通HTTPS读取主帖正文及createTime=1795790617000、editTime=1795790617000；排除推荐区与标签时间。
 - 说明：作者uuuuu1111，与本轮另一来源为同一作者，不视为独立候选人样本。只提取算法条目；其他项目/实习问答不扩写成新题。
 - 原帖岗位／招聘信息：AI算力Infra；后端；秋招；一面
+- 应聘公司（原帖自述）：字节跳动
+- 日期边界：实际面试日期未披露，发布日期不替代面试日期。
 - 对应题目：[Q123](questions/08-coding.md#q123)
 
 ## S45
@@ -622,7 +702,265 @@
 - 阅读位置：[公开链接](https://www.nowcoder.com/feed/main/detail/ffa23b02ce2048c4a8db2cb2e3fd28ce)；普通HTTPS读取无参数原帖正文及主帖createdAt=1795361475000、editTime=1795361475000，排除推荐与评论。
 - 说明：作者雾已散声宜慢与S28、S34、S36、S40相同，不视为独立候选人样本；只取十、完整问题清单第9、14、19—20项。小红书是应聘公司，发布平台为牛客。
 - 原帖岗位／招聘信息：社区工程Agent方向；平台消费团队；秋招；一面
+- 应聘公司（原帖自述）：小红书
+- 日期边界：实际面试日期未披露，发布日期不能代替面试日期。属于近七天回看补漏，不是本日发布。
 - 对应题目：[Q075](questions/06-fullstack.md#q075) · [Q092](questions/01-agent-architecture.md#q092) · [Q115](questions/10-evaluation.md#q115)
+
+## S46
+
+**[千问agent社招一面面经](https://www.nowcoder.com/feed/main/detail/25f0445d66b947bf9f979c6acdbf9fef)**
+
+- 发布平台：牛客
+- 时间记录：2026-11-02（原帖公开SSR创建／编辑时间）
+- 原始时间显示：主帖创建时间=1793629205000，editTime=1793629205000
+- 年份依据：主帖Unix毫秒时间按Asia/Shanghai换算：发布2026-11-02T22:20:05+08:00，编辑2026-11-02T22:20:05+08:00。
+- 核实状态：本轮原帖正文；检查日期 2026-12-02
+- 阅读位置：[公开链接](https://www.nowcoder.com/feed/main/detail/25f0445d66b947bf9f979c6acdbf9fef)；读取原帖主帖正文与对应创建时间=1793629205000、editTime=1793629205000；排除评论、推荐与作者事后答案。
+- 说明：作者吾乃韩跑跑；仅归纳提问，不把 Neo4j 与 LangGraph 视为同层产品。
+- 原帖岗位／招聘信息：千问 Agent；作者自述社招；社招；一面
+- 应聘公司（原帖自述）：阿里巴巴
+- 日期边界：实际面试日期未明确；发布和编辑日期不能代替面试日期。
+- 对应题目：[Q011](questions/02-memory-context.md#q011) · [Q026](questions/05-reliability.md#q026) · [Q124](questions/01-agent-architecture.md#q124) · [Q125](questions/04-rag-knowledge.md#q125) · [Q126](questions/05-reliability.md#q126)
+
+## S47
+
+**[百度agent一面](https://www.nowcoder.com/feed/main/detail/3903a12df0d342619ce1a550b7b65e1c)**
+
+- 发布平台：牛客
+- 时间记录：2026-11-04发布；2026-11-04编辑（原帖公开SSR创建／编辑时间）
+- 原始时间显示：主帖创建时间=1793794678000，editTime=1793795037000
+- 年份依据：主帖Unix毫秒时间按Asia/Shanghai换算：发布2026-11-04T20:17:58+08:00，编辑2026-11-04T20:23:57+08:00。
+- 核实状态：本轮原帖正文；检查日期 2026-12-02
+- 阅读位置：[公开链接](https://www.nowcoder.com/feed/main/detail/3903a12df0d342619ce1a550b7b65e1c)；读取原帖主帖正文与对应创建时间=1793794678000、editTime=1793795037000；排除评论、推荐与作者事后答案。
+- 说明：正文写11.4、约45分钟；第6项末尾的静态文件方案是回答，不作为题目限制。
+- 原帖岗位／招聘信息：Agent；标签为实习面试记录；实习；一面
+- 应聘公司（原帖自述）：百度
+- 日期边界：正文只写面试月日，2026年根据主帖发布时间与叙述先后推定，不是原帖显式年份。
+- 对应题目：[Q035](questions/06-fullstack.md#q035) · [Q036](questions/06-fullstack.md#q036) · [Q093](questions/02-memory-context.md#q093) · [Q127](questions/06-fullstack.md#q127) · [Q128](questions/05-reliability.md#q128)
+
+## S48
+
+**[网易互娱-AI技术面经](https://www.nowcoder.com/feed/main/detail/e6137fa316b741c8a1541d790bccfbfa)**
+
+- 发布平台：牛客
+- 时间记录：2026-06-11（原帖公开SSR创建／编辑时间）
+- 原始时间显示：主帖创建时间=1781161897000，editTime=1781161897000
+- 年份依据：主帖Unix毫秒时间按Asia/Shanghai换算：发布2026-06-11T15:11:37+08:00，编辑2026-06-11T15:11:37+08:00。
+- 核实状态：本轮原帖正文；检查日期 2026-12-02
+- 阅读位置：[公开链接](https://www.nowcoder.com/feed/main/detail/e6137fa316b741c8a1541d790bccfbfa?sourceSSR=post)；读取原帖主帖正文与对应创建时间=1781161897000、editTime=1781161897000；排除评论、推荐与作者事后答案。
+- 说明：作者Recall_15的个人复盘；只取正文编号提问。6月材料属于半年补漏，不能写为11月新题。
+- 原帖岗位／招聘信息：AI技术；团队业务为MuMu模拟器，精确职位名未披露；未明确；技术面
+- 应聘公司（原帖自述）：网易
+- 日期边界：实际面试日期未明确；发布和编辑日期不能代替面试日期。
+- 对应题目：[Q009](questions/02-memory-context.md#q009) · [Q053](questions/01-agent-architecture.md#q053) · [Q054](questions/05-reliability.md#q054) · [Q065](questions/06-fullstack.md#q065) · [Q129](questions/09-llm-foundations.md#q129) · [Q130](questions/09-llm-foundations.md#q130) · [Q131](questions/06-fullstack.md#q131) · [Q132](questions/05-reliability.md#q132) · [Q133](questions/06-fullstack.md#q133) · [Q134](questions/05-reliability.md#q134) · [Q135](questions/06-fullstack.md#q135) · [Q136](questions/06-fullstack.md#q136) · [Q137](questions/04-rag-knowledge.md#q137) · [Q138](questions/06-fullstack.md#q138)
+
+## S49
+
+**[月之暗面 Desktop 研发工程师面经](https://www.nowcoder.com/feed/main/detail/09158c1da13b420bbe00ba1751177efb)**
+
+- 发布平台：牛客
+- 时间记录：2026-07-30（原帖公开SSR创建／编辑时间）
+- 原始时间显示：主帖创建时间=1785395186000，editTime=1785395186000
+- 年份依据：主帖Unix毫秒时间按Asia/Shanghai换算：发布2026-07-30T15:06:26+08:00，编辑2026-07-30T15:06:26+08:00。
+- 核实状态：本轮原帖正文；检查日期 2026-12-02
+- 阅读位置：[公开链接](https://www.nowcoder.com/feed/main/detail/09158c1da13b420bbe00ba1751177efb)；读取原帖主帖正文与对应创建时间=1785395186000、editTime=1785395186000；排除评论、推荐与作者事后答案。
+- 说明：正文给出7月23号，但未分别说明三轮日期；不把同帖三轮计算为三个来源。
+- 原帖岗位／招聘信息：研发工程师（AI-Native方向）；招聘类型未明确；一至三面合帖
+- 应聘公司（原帖自述）：月之暗面
+- 日期边界：实际面试日期未明确；发布和编辑日期不能代替面试日期。正文7月23号结合发布日期可推定为2026年，但不能确定适用于哪一轮，interview_date保留空值。
+- 对应题目：[Q018](questions/03-tools-permissions.md#q018) · [Q139](questions/06-fullstack.md#q139) · [Q140](questions/02-memory-context.md#q140) · [Q141](questions/06-fullstack.md#q141) · [Q142](questions/06-fullstack.md#q142) · [Q143](questions/06-fullstack.md#q143)
+
+## S50
+
+**[京东后端一面](https://www.nowcoder.com/discuss/921407941951922176)**
+
+- 发布平台：牛客
+- 时间记录：2026-08-24（原帖公开SSR创建／编辑时间）
+- 原始时间显示：主帖创建时间=1787552772000，editTime=1787552772000
+- 年份依据：主帖Unix毫秒时间按Asia/Shanghai换算：发布2026-08-24T14:26:12+08:00，编辑2026-08-24T14:26:12+08:00。
+- 核实状态：本轮原帖正文；检查日期 2026-12-02
+- 阅读位置：[公开链接](https://www.nowcoder.com/discuss/921407941951922176)；读取原帖主帖正文与对应创建时间=1787552772000、editTime=1787552772000；排除评论、推荐与作者事后答案。
+- 说明：正文写约20分钟、无八股与手撕；只补已有执行终止题的来源及WebSocket场景。
+- 原帖岗位／招聘信息：后端；有Agent项目追问，不能据此改写成Agent专岗；未明确；一面
+- 应聘公司（原帖自述）：京东
+- 日期边界：实际面试日期未明确；发布和编辑日期不能代替面试日期。
+- 对应题目：[Q003](questions/01-agent-architecture.md#q003) · [Q031](questions/06-fullstack.md#q031)
+
+## S51
+
+**[minimax ai infra平台研发 一面](https://www.nowcoder.com/feed/main/detail/3d1ba60026c740eea61128f3b7dcfb58)**
+
+- 发布平台：牛客
+- 时间记录：2026-11-18（原帖公开SSR创建／编辑时间）
+- 原始时间显示：主帖创建时间=1794939819000，editTime=1794939819000
+- 年份依据：主帖Unix毫秒时间按Asia/Shanghai换算：发布2026-11-18T02:23:39+08:00，编辑2026-11-18T02:23:39+08:00。
+- 核实状态：本轮原帖正文；检查日期 2026-12-02
+- 阅读位置：[公开链接](https://www.nowcoder.com/feed/main/detail/3d1ba60026c740eea61128f3b7dcfb58)；读取原帖主帖正文与对应创建时间=1794939819000、editTime=1794939819000；排除评论、推荐与作者事后答案。
+- 说明：作者雷古曼666；与S52为同作者的两轮原帖，不能当作两个独立候选人。文中安装agent指系统代理，不默认等同LLM Agent。
+- 原帖岗位／招聘信息：AI Infra平台研发；未明确；一面
+- 应聘公司（原帖自述）：MiniMax
+- 日期边界：实际面试日期未明确；发布和编辑日期不能代替面试日期。
+- 对应题目：[Q144](questions/05-reliability.md#q144) · [Q145](questions/03-tools-permissions.md#q145)
+
+## S52
+
+**[minimax ai infra平台研发二面](https://www.nowcoder.com/feed/main/detail/2435bd0ffe464e008a3b9501e29ccc24)**
+
+- 发布平台：牛客
+- 时间记录：2026-11-18（原帖公开SSR创建／编辑时间）
+- 原始时间显示：主帖创建时间=1794939869000，editTime=1794939869000
+- 年份依据：主帖Unix毫秒时间按Asia/Shanghai换算：发布2026-11-18T02:24:29+08:00，编辑2026-11-18T02:24:29+08:00。
+- 核实状态：本轮原帖正文；检查日期 2026-12-02
+- 阅读位置：[公开链接](https://www.nowcoder.com/feed/main/detail/2435bd0ffe464e008a3b9501e29ccc24?sourceSSR=enterprise)；读取原帖主帖正文与对应创建时间=1794939869000、editTime=1794939869000；排除评论、推荐与作者事后答案。
+- 说明：与S51同作者。拓扑排序仅有题型名、没有完整变种条件，暂不另建算法真题。
+- 原帖岗位／招聘信息：AI Infra平台研发；未明确；二面
+- 应聘公司（原帖自述）：MiniMax
+- 日期边界：实际面试日期未明确；发布和编辑日期不能代替面试日期。
+- 对应题目：[Q144](questions/05-reliability.md#q144) · [Q146](questions/03-tools-permissions.md#q146) · [Q147](questions/03-tools-permissions.md#q147) · [Q148](questions/09-llm-foundations.md#q148)
+
+## S53
+
+**[小红书一面](https://www.nowcoder.com/feed/main/detail/ac7f568525c349e29b308af571744332)**
+
+- 发布平台：牛客
+- 时间记录：2026-11-16（原帖公开SSR创建／编辑时间）
+- 原始时间显示：主帖创建时间=1794814506000，editTime=1794814506000
+- 年份依据：主帖Unix毫秒时间按Asia/Shanghai换算：发布2026-11-16T15:35:06+08:00，编辑2026-11-16T15:35:06+08:00。
+- 核实状态：本轮原帖正文；检查日期 2026-12-02
+- 阅读位置：[公开链接](https://www.nowcoder.com/feed/main/detail/ac7f568525c349e29b308af571744332?sourceSSR=post)；读取原帖主帖正文与对应创建时间=1794814506000、editTime=1794814506000；排除评论、推荐与作者事后答案。
+- 说明：作者Bk7；不沿用第三方推测的AI研发工具岗位名。只取原帖34个编号提问；第三方显示的11月18日不替代本次主帖时间。
+- 原帖岗位／招聘信息：精确岗位未披露；正文围绕AI Code Review项目；未明确；一面
+- 应聘公司（原帖自述）：小红书
+- 日期边界：实际面试日期未明确；发布和编辑日期不能代替面试日期。
+- 对应题目：[Q039](questions/07-ai-coding-evaluation.md#q039) · [Q044](questions/08-coding.md#q044) · [Q149](questions/07-ai-coding-evaluation.md#q149) · [Q150](questions/10-evaluation.md#q150) · [Q151](questions/10-evaluation.md#q151) · [Q152](questions/10-evaluation.md#q152)
+
+## S54
+
+**[秋招 美团 业务后台 一面面经](https://www.nowcoder.com/feed/main/detail/9fdac36b1fab433ea71fdafaf0bcfceb)**
+
+- 发布平台：牛客
+- 时间记录：2026-11-09发布；2026-11-27编辑（原帖公开SSR创建／编辑时间）
+- 原始时间显示：主帖创建时间=1794155804000，editTime=1795772532000
+- 年份依据：主帖Unix毫秒时间按Asia/Shanghai换算：发布2026-11-09T00:36:44+08:00，编辑2026-11-27T17:42:12+08:00。
+- 核实状态：本轮原帖正文；检查日期 2026-12-02
+- 阅读位置：[公开链接](https://www.nowcoder.com/feed/main/detail/9fdac36b1fab433ea71fdafaf0bcfceb?sourceSSR=post)；读取原帖主帖正文与对应创建时间=1794155804000、editTime=1795772532000；排除评论、推荐与作者事后答案。
+- 说明：作者雾已散声宜慢，与S28、S34、S36、S40、S45及S59同作者；正文存在汇总重复，只算一次。
+- 原帖岗位／招聘信息：To B业务后台研发／AI Agent相关方向；秋招；一面
+- 应聘公司（原帖自述）：美团
+- 日期边界：实际面试日期未明确；发布和编辑日期不能代替面试日期。正文只称不便透露、10天之内，不反推精确面试日期。
+- 对应题目：[Q104](questions/01-agent-architecture.md#q104) · [Q153](questions/01-agent-architecture.md#q153) · [Q154](questions/08-coding.md#q154) · [Q155](questions/08-coding.md#q155)
+
+## S55
+
+**[快手AI全栈研发秋招一面](https://www.nowcoder.com/feed/main/detail/8c3452c453d04eeeb79529183599d606)**
+
+- 发布平台：牛客
+- 时间记录：2026-11-08（原帖公开SSR创建／编辑时间）
+- 原始时间显示：主帖创建时间=1794105684000，editTime=1794105684000
+- 年份依据：主帖Unix毫秒时间按Asia/Shanghai换算：发布2026-11-08T10:41:24+08:00，编辑2026-11-08T10:41:24+08:00。
+- 核实状态：本轮原帖正文；检查日期 2026-12-02
+- 阅读位置：[公开链接](https://www.nowcoder.com/feed/main/detail/8c3452c453d04eeeb79529183599d606)；读取原帖主帖正文与对应创建时间=1794105684000、editTime=1794105684000；排除评论、推荐与作者事后答案。
+- 说明：作者DylanTheReal；只取实习提问，评论中的fencing token不算面试原问；先序建树题缺少编码约定，暂不另建题。
+- 原帖岗位／招聘信息：AI全栈研发；秋招；一面
+- 应聘公司（原帖自述）：快手
+- 日期边界：实际面试日期未明确；发布和编辑日期不能代替面试日期。
+- 对应题目：[Q068](questions/06-fullstack.md#q068) · [Q070](questions/07-ai-coding-evaluation.md#q070) · [Q156](questions/06-fullstack.md#q156) · [Q157](questions/06-fullstack.md#q157)
+
+## S56
+
+**[快手AI全栈一面，八股是一点都不问啊](https://www.nowcoder.com/discuss/921807075905130496)**
+
+- 发布平台：牛客
+- 时间记录：2026-08-25发布；2026-08-26编辑（原帖公开SSR创建／编辑时间）
+- 原始时间显示：主帖创建时间=1787647933000，editTime=1787726192000
+- 年份依据：主帖Unix毫秒时间按Asia/Shanghai换算：发布2026-08-25T16:52:13+08:00，编辑2026-08-26T14:36:32+08:00。
+- 核实状态：本轮原帖正文；检查日期 2026-12-02
+- 阅读位置：[公开链接](https://www.nowcoder.com/discuss/921807075905130496?sourceSSR=enterprise)；读取原帖主帖正文与对应创建时间=1787647933000、editTime=1787726192000；排除评论、推荐与作者事后答案。
+- 说明：作者小妞脂；正文8.25为面试月日。保留第K大题O(N)要求，不把作者解法当作标准答案。
+- 原帖岗位／招聘信息：AI全栈开发工程师；秋招；一面
+- 应聘公司（原帖自述）：快手
+- 日期边界：正文只写面试月日，2026年根据主帖发布时间与叙述先后推定，不是原帖显式年份。
+- 对应题目：[Q158](questions/08-coding.md#q158) · [Q159](questions/08-coding.md#q159)
+
+## S57
+
+**[腾讯agent开发一面面试题](https://www.nowcoder.com/feed/main/detail/3df8a071701941d484e5a01a1b358655)**
+
+- 发布平台：牛客
+- 时间记录：2026-11-07（原帖公开SSR创建／编辑时间）
+- 原始时间显示：主帖创建时间=1794026514000，editTime=1794026514000
+- 年份依据：主帖Unix毫秒时间按Asia/Shanghai换算：发布2026-11-07T12:41:54+08:00，编辑2026-11-07T12:41:54+08:00。
+- 核实状态：本轮原帖正文；检查日期 2026-12-02
+- 阅读位置：[公开链接](https://www.nowcoder.com/feed/main/detail/3df8a071701941d484e5a01a1b358655)；读取原帖主帖正文与对应创建时间=1794026514000、editTime=1794026514000；排除评论、推荐与作者事后答案。
+- 说明：与S46同作者吾乃韩跑跑；公司名来自标题。缓存问题只保留原帖问法，不据此断言具体模型计费策略。
+- 原帖岗位／招聘信息：Agent开发；未明确；一面
+- 应聘公司（原帖自述）：腾讯
+- 日期边界：实际面试日期未明确；发布和编辑日期不能代替面试日期。
+- 对应题目：[Q100](questions/10-evaluation.md#q100) · [Q126](questions/05-reliability.md#q126) · [Q160](questions/10-evaluation.md#q160)
+
+## S58
+
+**[拼多多提前批线下面试凉经](https://www.nowcoder.com/feed/main/detail/45f6e73f8e9d4888b9c066a160f89f60)**
+
+- 发布平台：牛客
+- 时间记录：2026-07-25（原帖公开SSR创建／编辑时间）
+- 原始时间显示：主帖创建时间=1784957269000，editTime=1784957269000
+- 年份依据：主帖Unix毫秒时间按Asia/Shanghai换算：发布2026-07-25T13:27:49+08:00，编辑2026-07-25T13:27:49+08:00。
+- 核实状态：本轮原帖正文；检查日期 2026-12-02
+- 阅读位置：[公开链接](https://www.nowcoder.com/feed/main/detail/45f6e73f8e9d4888b9c066a160f89f60?sourceSSR=users)；读取原帖主帖正文与对应创建时间=1784957269000、editTime=1784957269000；排除评论、推荐与作者事后答案。
+- 说明：作者自述未录音、细节有遗忘。只保留明确提问；两道动态规划缺乏输入与限制，不补写题干。
+- 原帖岗位／招聘信息：AI Agent岗；提前批；一、二面合帖
+- 应聘公司（原帖自述）：拼多多
+- 日期边界：实际面试日期未明确；发布和编辑日期不能代替面试日期。
+- 对应题目：[Q084](questions/01-agent-architecture.md#q084) · [Q161](questions/08-coding.md#q161)
+
+## S59
+
+**[秋招 滴滴｜AI 应用 / Java 后端方向 二面 面经](https://www.nowcoder.com/feed/main/detail/68dd246542734742bceccc8f771dba3f)**
+
+- 发布平台：牛客
+- 时间记录：2026-11-16（原帖公开SSR创建／编辑时间）
+- 原始时间显示：主帖创建时间=1794813956000，editTime=1794813956000
+- 年份依据：主帖Unix毫秒时间按Asia/Shanghai换算：发布2026-11-16T15:25:56+08:00，编辑2026-11-16T15:25:56+08:00。
+- 核实状态：本轮原帖正文；检查日期 2026-12-02
+- 阅读位置：[公开链接](https://www.nowcoder.com/feed/main/detail/68dd246542734742bceccc8f771dba3f?sourceSSR=enterprise)；读取原帖主帖正文与对应创建时间=1794813956000、editTime=1794813956000；排除评论、推荐与作者事后答案。
+- 说明：作者雾已散声宜慢，与S54等同作者；正文与末尾清单重复，按同一组提问处理。
+- 原帖岗位／招聘信息：AI应用／Java后端；秋招；二面
+- 应聘公司（原帖自述）：滴滴
+- 日期边界：实际面试日期未明确；发布和编辑日期不能代替面试日期。正文只称不便透露、10天之内，不反推精确面试日期。
+- 对应题目：[Q064](questions/07-ai-coding-evaluation.md#q064) · [Q162](questions/07-ai-coding-evaluation.md#q162)
+
+## S60
+
+**[华为AI应用 11.20面经--攒人品](https://www.nowcoder.com/feed/main/detail/a7dc754c8dda42c6baba7b9d30b4c38c)**
+
+- 发布平台：牛客
+- 时间记录：2026-11-21发布；2026-12-01编辑（原帖公开SSR创建／编辑时间）
+- 原始时间显示：主帖创建时间=1795250331000，editTime=1796108231000
+- 年份依据：主帖Unix毫秒时间按Asia/Shanghai换算：发布2026-11-21T16:38:51+08:00，编辑2026-12-01T14:57:11+08:00。
+- 核实状态：本轮原帖正文；检查日期 2026-12-02
+- 阅读位置：[公开链接](https://www.nowcoder.com/feed/main/detail/a7dc754c8dda42c6baba7b9d30b4c38c)；读取原帖主帖正文与对应创建时间=1795250331000、editTime=1796108231000；排除评论、推荐与作者事后答案。
+- 说明：作者注明凭印象回忆，只有主题概述；只关联整体架构题并补项目复盘追问，不扩写未给出的手撕题。
+- 原帖岗位／招聘信息：AI应用；未明确；一面、二面、主管面合帖
+- 应聘公司（原帖自述）：华为
+- 日期边界：实际面试日期未明确；发布和编辑日期不能代替面试日期。标题11.20未区分三轮；最新编辑为12月1日，不等于12月1日发生面试。
+- 对应题目：[Q001](questions/01-agent-architecture.md#q001) · [Q069](questions/07-ai-coding-evaluation.md#q069)
+
+## S61
+
+**[小米 AI 全栈一面，挂在我自己写的代码上](https://www.nowcoder.com/discuss/948589725877559296)**
+
+- 发布平台：牛客
+- 时间记录：2026-11-07（原帖公开SSR创建／编辑时间）
+- 原始时间显示：主帖创建时间=1794033415000，editTime=1794033415000
+- 年份依据：主帖Unix毫秒时间按Asia/Shanghai换算：发布2026-11-07T14:36:55+08:00，编辑2026-11-07T14:36:55+08:00。
+- 核实状态：本轮原帖正文；检查日期 2026-12-02
+- 阅读位置：[公开链接](https://www.nowcoder.com/discuss/948589725877559296)；读取原帖主帖正文与对应创建时间=1794033415000、editTime=1794033415000；排除评论、推荐与作者事后答案。
+- 说明：作者AIGC小白入门记；仅阅读付费截断前的三组公开提问，不访问付费内容或借转载补齐。作者事后给出的锁与幂等解答未作为答案收录。
+- 原帖岗位／招聘信息：AI全栈；未明确；一面
+- 应聘公司（原帖自述）：小米
+- 日期边界：正文只写面试月日，2026年根据主帖发布时间与叙述先后推定，不是原帖显式年份。
+- 对应题目：[Q003](questions/01-agent-architecture.md#q003) · [Q027](questions/05-reliability.md#q027) · [Q156](questions/06-fullstack.md#q156)
 
 ## 平台覆盖与访问限制
 

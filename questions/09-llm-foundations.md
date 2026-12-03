@@ -2,7 +2,7 @@
 
 # 模型基础与推理性能
 
-6 道题 · [全部题目](README.md) · [岗位路线](../paths/README.md) · [题型索引](../indexes/by-type.md)
+9 道题 · [全部题目](README.md) · [岗位路线](../paths/README.md) · [题型索引](../indexes/by-type.md)
 
 **准备目标（编者建议）**：区分模型原理和系统优化，能解释成本、延迟、内存与效果之间的取舍。
 
@@ -14,6 +14,9 @@
 - [Q055](09-llm-foundations.md#q055) 采样温度和 Top-k 分别控制生成过程的什么行为？
 - [Q102](09-llm-foundations.md#q102) Prompt Caching 与 KV Cache 分别指什么？
 - [Q119](09-llm-foundations.md#q119) 项目里的 OCR、ASR 是否消耗 Token？怎样说明整个 Agent 项目的 Token 消耗？
+- [Q129](09-llm-foundations.md#q129) 视频剪辑中如何区分镜头切换与画面抖动，关键帧阈值、分辨率和采样频率怎样调优？
+- [Q130](09-llm-foundations.md#q130) 长音频按段做 ASR 时，怎样避免识别结果时序错乱和断句错误？
+- [Q148](09-llm-foundations.md#q148) 数千 GPU 训练被某个慢节点拖累时，怎样定位异常节点并设计硬件指标采集架构？
 
 ## Q049
 
@@ -74,3 +77,27 @@ Prompt Caching 与 KV Cache 分别指什么？
 **题型**：原理与比较 · **适用岗位（编者建议）**：AI 全栈、Agent 工程师、LLM 应用开发、Agent Infra
 
 - [S39 · 字节日常实习 AI全栈 中国交易与广告](../SOURCES.md#s39) — 正文第3—4项：项目Token消耗及OCR、ASR的追问；原帖未给出具体模型与计费方式。
+
+## Q129
+
+视频剪辑中如何区分镜头切换与画面抖动，关键帧阈值、分辨率和采样频率怎样调优？
+
+**题型**：方案设计 · **适用岗位（编者建议）**：AI 全栈、Agent 工程师、LLM 应用开发
+
+- [S48 · 网易互娱-AI技术面经](../SOURCES.md#s48) — 正文第4、6题。
+
+## Q130
+
+长音频按段做 ASR 时，怎样避免识别结果时序错乱和断句错误？
+
+**题型**：方案设计 · **适用岗位（编者建议）**：AI 全栈、Agent 工程师、LLM 应用开发
+
+- [S48 · 网易互娱-AI技术面经](../SOURCES.md#s48) — 正文第8题。
+
+## Q148
+
+数千 GPU 训练被某个慢节点拖累时，怎样定位异常节点并设计硬件指标采集架构？
+
+**题型**：故障定位 · **适用岗位（编者建议）**：LLM 应用开发、Agent Infra
+
+- [S52 · minimax ai infra平台研发二面](../SOURCES.md#s52) — 正文第8题。

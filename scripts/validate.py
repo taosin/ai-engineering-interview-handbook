@@ -34,6 +34,15 @@ def validate_data(questions, sources, catalog):
         require(len(ids) == len(set(ids)), f'Duplicate {name} id')
         require(all(re.fullmatch(pattern, i) for i in ids), f'Invalid {name} id')
     source_map = {s['id']: s for s in sources}
+    focus = catalog.get('company_focus', [])
+    require(isinstance(focus, list) and all(isinstance(c, str) and c.strip() for c in focus), 'Invalid company focus')
+    require(len(focus) == len(set(focus)), 'Duplicate company focus')
+    for s in sources:
+        if 'company' in s:
+            require(isinstance(s['company'], str) and s['company'].strip(), f"{s['id']}: invalid company")
+    known_companies = {s['company'] for s in sources if s.get('company')}
+    for company in set(focus) - known_companies:
+        require(catalog.get('company_pending', {}).get(company, '').strip(), f'{company}: missing pending reason')
     topic_map = {t['id']: t for t in catalog['topics']}
     roles = {role['name'] for role in catalog['roles']}
     require(len(roles) == len(catalog['roles']), 'Duplicate role name')

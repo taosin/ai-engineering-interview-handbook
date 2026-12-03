@@ -41,11 +41,14 @@ UTF-8 JSON 文件是题目、来源、分类、研习、成长、自检、逐题
 | verification.evidence_url | 实际读到公开材料的位置，可能与原帖 URL 不同 |
 | verification.note | 核实方法、具体阅读范围或限制 |
 | notes / evidence / date_caveat | 来源局限、内容范围与日期说明 |
+| company | 可选；原帖明确的单一应聘公司，用于生成公司索引，不取作者任职单位；多公司或未披露来源留空 |
 | reported_role / recruitment_type | 可选；原帖明确的岗位／招聘信息，未知应说明 |
 
 历史条目的核实状态不因本轮重新生成文档而升级。来源号和题号不是公司、作者或独立面试数量。
 
 ## catalog.json
+
+`company_focus` 是重点检索公司的有序名称列表，`company_pending` 为尚无可归属来源的重点公司保存核实缺口。`indexes/by-company.md` 由公司字段、题目主来源和追问来源生成，追问单独标记；不按公司复制题干，不将未归属合帖强行计入。
 
 包含 schema 版本、首版与当前检索窗口、主题及稳定文件路径、题型名称、岗位路线和旧锚点兼容关系。岗位路线只维护精选题号；全部适用题由题目 roles 自动生成。
 
