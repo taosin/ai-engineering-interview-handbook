@@ -30,6 +30,10 @@
 
 - [S07 · 某中厂 AI 全栈工程师社招一面](../SOURCES.md#s07) — 第 4 项：混合检索与融合。
 
+**来源支持的追问变体（不单独计题）**：解释项目RAG的完整流程，以及RRF在其中的作用。
+
+来源：[S67](../SOURCES.md#s67) — 二面：RAG与RRF。
+
 **原创逐题解析**：[简答、深入展开、追问与反例](../learning/answers/hybrid-retrieval-fusion.md)。难度与判据均为编者建议。
 
 **原创答题指南**：[G05 · 用证据验证分块和检索的取舍](../learning/guides/rag-chunking-retrieval-evaluation.md)

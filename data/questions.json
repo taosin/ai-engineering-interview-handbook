@@ -237,12 +237,12 @@
     ],
     "type": "面经问题归纳",
     "temporal_scope": "检索范围内材料",
-    "last_curated": "2026-12-02",
+    "last_curated": "2026-12-05",
     "question_type": "design",
     "source_locators": {
       "S04": "八股第 5 项：轮次增加时的上下文处理"
     },
-    "metadata_updated": "2026-12-02",
+    "metadata_updated": "2026-12-05",
     "follow_ups": [
       {
         "question": "压缩上下文时，工具调用仍在执行，或压缩位置落在调用与返回之间，应怎样处理？",
@@ -260,6 +260,12 @@
         "question": "把长上下文转成结构化状态时，对象包含哪些字段，怎样在后续执行中传递？",
         "source_id": "S46",
         "locator": "五、第16—17题",
+        "origin": "来源支持的追问变体"
+      },
+      {
+        "question": "你如何理解上下文管理工程，在项目中怎样实现？",
+        "source_id": "S67",
+        "locator": "一二面项目部分",
         "origin": "来源支持的追问变体"
       }
     ]
@@ -437,12 +443,20 @@
     ],
     "type": "面经问题归纳",
     "temporal_scope": "检索范围内材料",
-    "last_curated": "2026-10-08",
+    "last_curated": "2026-12-05",
     "question_type": "design",
     "source_locators": {
       "S07": "第 4 项：混合检索与融合"
     },
-    "metadata_updated": "2026-10-11"
+    "metadata_updated": "2026-12-05",
+    "follow_ups": [
+      {
+        "question": "解释项目RAG的完整流程，以及RRF在其中的作用。",
+        "source_id": "S67",
+        "locator": "二面：RAG与RRF",
+        "origin": "来源支持的追问变体"
+      }
+    ]
   },
   {
     "id": "Q020",
@@ -738,17 +752,23 @@
     ],
     "type": "面经问题归纳",
     "temporal_scope": "检索范围内材料",
-    "last_curated": "2026-12-02",
+    "last_curated": "2026-12-05",
     "question_type": "concept",
     "source_locators": {
       "S10": "第 4 项：SSE 与 WebSocket"
     },
-    "metadata_updated": "2026-12-02",
+    "metadata_updated": "2026-12-05",
     "follow_ups": [
       {
         "question": "实时弹幕如何传播给其他用户，WebSocket在这条链路中怎样工作？",
         "source_id": "S50",
         "locator": "正文第5—6题",
+        "origin": "来源支持的追问变体"
+      },
+      {
+        "question": "项目的WebSocket用在哪里，重新选型时怎样比较WebSocket和SSE？",
+        "source_id": "S68",
+        "locator": "第12题",
         "origin": "来源支持的追问变体"
       }
     ]
@@ -1975,8 +1995,8 @@
     "type": "面经问题归纳",
     "question_type": "concept",
     "temporal_scope": "检索范围内材料",
-    "last_curated": "2026-12-02",
-    "metadata_updated": "2026-12-02",
+    "last_curated": "2026-12-05",
+    "metadata_updated": "2026-12-05",
     "follow_ups": [
       {
         "question": "面对保险咨询、理赔、退保与条款解释，若不用自由规划的 Agent，你会怎样设计流程？",
@@ -1988,6 +2008,12 @@
         "question": "双分析Agent加裁决Agent与单分析Agent加校验Agent怎样取舍，何时选择Workflow？",
         "source_id": "S58",
         "locator": "一面第2题；二面第2题",
+        "origin": "来源支持的追问变体"
+      },
+      {
+        "question": "Workflow与ReAct有哪些区别？",
+        "source_id": "S67",
+        "locator": "二面：Workflow与ReAct",
         "origin": "来源支持的追问变体"
       }
     ]
@@ -2674,8 +2700,8 @@
     "type": "面经问题归纳",
     "question_type": "evaluation",
     "temporal_scope": "检索范围内材料",
-    "last_curated": "2026-12-04",
-    "metadata_updated": "2026-12-04",
+    "last_curated": "2026-12-05",
+    "metadata_updated": "2026-12-05",
     "follow_ups": [
       {
         "question": "离线评测集由谁构建，规模多大，为什么选择这个数量？",
@@ -2687,6 +2713,12 @@
         "question": "项目任务准确率怎样评价，实际效果怎样？",
         "source_id": "S66",
         "locator": "第7题",
+        "origin": "来源支持的追问变体"
+      },
+      {
+        "question": "为新功能生成测试用例时语料从哪里来？产出占全量用例多少，准确率、采纳率及未采纳原因分别怎样统计？",
+        "source_id": "S68",
+        "locator": "第2—5题",
         "origin": "来源支持的追问变体"
       }
     ]
@@ -3872,5 +3904,67 @@
     "temporal_scope": "检索范围内材料",
     "last_curated": "2026-12-04",
     "metadata_updated": "2026-12-04"
+  },
+  {
+    "id": "Q171",
+    "topic": "fullstack",
+    "question": "Kafka为什么能支持较高吞吐量？它涉及的零拷贝原理是什么？",
+    "roles": [
+      "AI 全栈",
+      "Agent Infra"
+    ],
+    "source_ids": [
+      "S67"
+    ],
+    "source_locators": {
+      "S67": "二面：Kafka吞吐量与零拷贝连续提问"
+    },
+    "type": "面经问题归纳",
+    "question_type": "concept",
+    "temporal_scope": "检索范围内材料",
+    "last_curated": "2026-12-05",
+    "metadata_updated": "2026-12-05"
+  },
+  {
+    "id": "Q172",
+    "topic": "coding",
+    "question": "给定一个数组，去除其中重复出现的数字。",
+    "roles": [
+      "AI 全栈",
+      "Agent 工程师",
+      "LLM 应用开发",
+      "Agent Infra"
+    ],
+    "source_ids": [
+      "S67"
+    ],
+    "source_locators": {
+      "S67": "一面手撕；原帖未披露是否保序、原地修改或空间约束"
+    },
+    "type": "面经问题归纳",
+    "question_type": "coding",
+    "temporal_scope": "检索范围内材料",
+    "last_curated": "2026-12-05",
+    "metadata_updated": "2026-12-05"
+  },
+  {
+    "id": "Q173",
+    "topic": "fullstack",
+    "question": "怎样设计手机端素材上传到云端的系统架构？",
+    "roles": [
+      "AI 全栈",
+      "Agent Infra"
+    ],
+    "source_ids": [
+      "S68"
+    ],
+    "source_locators": {
+      "S68": "第14题；原帖未披露素材大小、格式或并发规模"
+    },
+    "type": "面经问题归纳",
+    "question_type": "design",
+    "temporal_scope": "检索范围内材料",
+    "last_curated": "2026-12-05",
+    "metadata_updated": "2026-12-05"
   }
 ]
