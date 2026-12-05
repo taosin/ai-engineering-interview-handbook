@@ -1899,5 +1899,34 @@
     "edited_at": "2026-12-02T10:38:29+08:00",
     "reported_role": "后端开发；Agent生成用例项目",
     "recruitment_type": "招聘类型未明确；一面"
+  },
+  {
+    "id": "S69",
+    "title": "滴滴 AI Agent 后端面经",
+    "company": "滴滴",
+    "platform": "牛客",
+    "url": "https://api-cdn.nowcoder.com/feed/main/detail/17ee6ae95cc44ec19b9eefadb69da6b3",
+    "date_label": "2026-07-23",
+    "date_kind": "原帖公开SSR创建时间",
+    "notes": "候选人公开回忆；只提取主帖提问，不收录评论、推荐或第三方答案。",
+    "last_checked": "2026-12-06",
+    "evidence": "个人面经，未经企业独立确认。",
+    "date_caveat": "实际面试日期未披露；7月23日为发布时间，两轮只记一个来源。",
+    "verification": {
+      "status": "original",
+      "checked_on": "2026-12-06",
+      "evidence_url": "https://api-cdn.nowcoder.com/feed/main/detail/17ee6ae95cc44ec19b9eefadb69da6b3?sourceSSR=users",
+      "note": "普通HTTPS读取主帖正文；创建时间=1784790653000，editTime=1784790653000。"
+    },
+    "date_evidence": {
+      "raw_label": "主帖创建时间=1784790653000，editTime=1784790653000",
+      "year_basis": "主帖时间按Asia/Shanghai换算为2026-07-23T15:10:53+08:00，不用抓取时间或毕业届别推定。",
+      "precision": "day"
+    },
+    "interview_date": null,
+    "published_at": "2026-07-23T15:10:53+08:00",
+    "edited_at": "2026-07-23T15:10:53+08:00",
+    "reported_role": "AI Agent后端",
+    "recruitment_type": "招聘类型未明确；两轮合帖"
   }
 ]

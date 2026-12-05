@@ -2,7 +2,7 @@
 
 # 按公司查面经与题目
 
-整理日期：2026-12-05。先列重点检索公司，再列其他已收录公司。此列表是编辑维护范围，不是热度排名。
+整理日期：2026-12-06。先列重点检索公司，再列其他已收录公司。此列表是编辑维护范围，不是热度排名。
 
 同一考点跨公司复用稳定题号；“追问”只表示该来源支持题目下的追问，不表示整道主问题都在该公司出现。日期与阅读状态沿用各来源记录，历史来源不会因进入索引而变成本轮复核。
 
@@ -21,7 +21,7 @@
 | 京东 | 1 | 2 | 已收录，详见下方来源 |
 | 网易 | 1 | 14 | 已收录，详见下方来源 |
 | 拼多多 | 1 | 2 | 已收录，详见下方来源 |
-| 滴滴 | 2 | 7 | 已收录，详见下方来源 |
+| 滴滴 | 3 | 12 | 已收录，详见下方来源 |
 | 华为 | 1 | 2 | 已收录，详见下方来源 |
 | 小米 | 1 | 3 | 已收录，详见下方来源 |
 | MiniMax | 2 | 5 | 已收录，详见下方来源 |
@@ -155,6 +155,8 @@
   - 关联：[Q064](../questions/07-ai-coding-evaluation.md#q064)（追问） · [Q162](../questions/07-ai-coding-evaluation.md#q162)
 - [S67 · 滴滴 一二面凉经](../SOURCES.md#s67)：2026-12-03（原帖公开SSR创建时间）；核实于 2026-12-05。
   - 关联：[Q011](../questions/02-memory-context.md#q011)（追问） · [Q019](../questions/04-rag-knowledge.md#q019)（追问） · [Q084](../questions/01-agent-architecture.md#q084)（追问） · [Q171](../questions/06-fullstack.md#q171) · [Q172](../questions/08-coding.md#q172)
+- [S69 · 滴滴 AI Agent 后端面经](../SOURCES.md#s69)：2026-07-23（原帖公开SSR创建时间）；核实于 2026-12-06。
+  - 关联：[Q009](../questions/02-memory-context.md#q009)（追问） · [Q011](../questions/02-memory-context.md#q011)（追问） · [Q174](../questions/06-fullstack.md#q174) · [Q175](../questions/06-fullstack.md#q175) · [Q176](../questions/06-fullstack.md#q176) · [Q177](../questions/08-coding.md#q177)
 
 ## 华为
 
@@ -270,4 +272,4 @@
 - [S33 · 小厂 AI 应用开发面试](../SOURCES.md#s33)
 - [S37 · 27届 AI Agent 面经：被上下文压缩和记忆机制问穿了](../SOURCES.md#s37)
 
-[本轮筛选与缺口](../docs/source-review-2026-12-05.md) · [全部题目](../questions/README.md) · [返回首页](../README.md)
+[本轮筛选与缺口](../docs/source-review-2026-12-06.md) · [全部题目](../questions/README.md) · [返回首页](../README.md)

@@ -189,17 +189,23 @@
     ],
     "type": "面经问题归纳",
     "temporal_scope": "边界补充",
-    "last_curated": "2026-12-02",
+    "last_curated": "2026-12-06",
     "question_type": "design",
     "source_locators": {
       "S03": "阿里国际三面：不同 Agent 的 session 与上下文"
     },
-    "metadata_updated": "2026-12-02",
+    "metadata_updated": "2026-12-06",
     "follow_ups": [
       {
         "question": "多用户Redis会话上下文怎样选择结构、过期与淘汰策略，并保持隔离？",
         "source_id": "S48",
         "locator": "正文第32题",
+        "origin": "来源支持的追问变体"
+      },
+      {
+        "question": "多Agent或多个异步任务并发执行时，怎样避免上下文相互污染？",
+        "source_id": "S69",
+        "locator": "第10题",
         "origin": "来源支持的追问变体"
       }
     ]
@@ -237,12 +243,12 @@
     ],
     "type": "面经问题归纳",
     "temporal_scope": "检索范围内材料",
-    "last_curated": "2026-12-05",
+    "last_curated": "2026-12-06",
     "question_type": "design",
     "source_locators": {
       "S04": "八股第 5 项：轮次增加时的上下文处理"
     },
-    "metadata_updated": "2026-12-05",
+    "metadata_updated": "2026-12-06",
     "follow_ups": [
       {
         "question": "压缩上下文时，工具调用仍在执行，或压缩位置落在调用与返回之间，应怎样处理？",
@@ -266,6 +272,12 @@
         "question": "你如何理解上下文管理工程，在项目中怎样实现？",
         "source_id": "S67",
         "locator": "一二面项目部分",
+        "origin": "来源支持的追问变体"
+      },
+      {
+        "question": "怎样区分长短期记忆，记忆压缩有哪些方法？",
+        "source_id": "S69",
+        "locator": "第7—8题",
         "origin": "来源支持的追问变体"
       }
     ]
@@ -3966,5 +3978,87 @@
     "temporal_scope": "检索范围内材料",
     "last_curated": "2026-12-05",
     "metadata_updated": "2026-12-05"
+  },
+  {
+    "id": "Q174",
+    "topic": "fullstack",
+    "question": "Spring AOP代理在什么情况下会失效？",
+    "roles": [
+      "AI 全栈",
+      "Agent Infra"
+    ],
+    "source_ids": [
+      "S69"
+    ],
+    "source_locators": {
+      "S69": "第12题"
+    },
+    "type": "面经问题归纳",
+    "question_type": "concept",
+    "temporal_scope": "检索范围内材料",
+    "last_curated": "2026-12-06",
+    "metadata_updated": "2026-12-06"
+  },
+  {
+    "id": "Q175",
+    "topic": "fullstack",
+    "question": "微服务中的服务发现和负载均衡怎样实现？注册中心如何处理服务实例注册、保活与心跳？",
+    "roles": [
+      "AI 全栈",
+      "Agent Infra"
+    ],
+    "source_ids": [
+      "S69"
+    ],
+    "source_locators": {
+      "S69": "第33—35题"
+    },
+    "type": "面经问题归纳",
+    "question_type": "design",
+    "temporal_scope": "检索范围内材料",
+    "last_curated": "2026-12-06",
+    "metadata_updated": "2026-12-06"
+  },
+  {
+    "id": "Q176",
+    "topic": "fullstack",
+    "question": "怎样实现商品名称的实时模糊搜索？输入联想与点击提交搜索有哪些实现差异，实时搜索协议如何选择？",
+    "roles": [
+      "AI 全栈",
+      "LLM 应用开发"
+    ],
+    "source_ids": [
+      "S69"
+    ],
+    "source_locators": {
+      "S69": "第29—31题"
+    },
+    "type": "面经问题归纳",
+    "question_type": "design",
+    "temporal_scope": "检索范围内材料",
+    "last_curated": "2026-12-06",
+    "metadata_updated": "2026-12-06"
+  },
+  {
+    "id": "Q177",
+    "topic": "coding",
+    "question": "实现链表反转。",
+    "roles": [
+      "AI 全栈",
+      "Agent 工程师",
+      "LLM 应用开发",
+      "Agent Infra"
+    ],
+    "source_ids": [
+      "S69"
+    ],
+    "source_locators": {
+      "S69": "第38题；原帖未说明单链表或双链表、是否原地反转"
+    },
+    "type": "面经问题归纳",
+    "question_type": "coding",
+    "temporal_scope": "检索范围内材料",
+    "last_curated": "2026-12-06",
+    "metadata_updated": "2026-12-06"
   }
 ]

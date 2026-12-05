@@ -2,7 +2,7 @@
 
 # 来源档案
 
-68 个来源条目。来源条目数不是公司数、作者数或独立面试场次数。
+69 个来源条目。来源条目数不是公司数、作者数或独立面试场次数。
 
 核实状态区分原帖正文、平台展示、搜索索引和首版历史记录。原帖真实性未获企业独立确认；日期始终按标注口径读取。
 
@@ -1073,6 +1073,22 @@
 - 应聘公司（原帖自述）：大疆
 - 日期边界：正文称11.24面试；年份根据发布时间推定。与S66同一作者、不同轮次，不能算独立候选人。
 - 对应题目：[Q031](questions/06-fullstack.md#q031) · [Q115](questions/10-evaluation.md#q115) · [Q173](questions/06-fullstack.md#q173)
+
+## S69
+
+**[滴滴 AI Agent 后端面经](https://api-cdn.nowcoder.com/feed/main/detail/17ee6ae95cc44ec19b9eefadb69da6b3)**
+
+- 发布平台：牛客
+- 时间记录：2026-07-23（原帖公开SSR创建时间）
+- 原始时间显示：主帖创建时间=1784790653000，editTime=1784790653000
+- 年份依据：主帖时间按Asia/Shanghai换算为2026-07-23T15:10:53+08:00，不用抓取时间或毕业届别推定。
+- 核实状态：本轮原帖正文；检查日期 2026-12-06
+- 阅读位置：[公开链接](https://api-cdn.nowcoder.com/feed/main/detail/17ee6ae95cc44ec19b9eefadb69da6b3?sourceSSR=users)；普通HTTPS读取主帖正文；创建时间=1784790653000，editTime=1784790653000。
+- 说明：候选人公开回忆；只提取主帖提问，不收录评论、推荐或第三方答案。
+- 原帖岗位／招聘信息：AI Agent后端；招聘类型未明确；两轮合帖
+- 应聘公司（原帖自述）：滴滴
+- 日期边界：实际面试日期未披露；7月23日为发布时间，两轮只记一个来源。
+- 对应题目：[Q009](questions/02-memory-context.md#q009) · [Q011](questions/02-memory-context.md#q011) · [Q174](questions/06-fullstack.md#q174) · [Q175](questions/06-fullstack.md#q175) · [Q176](questions/06-fullstack.md#q176) · [Q177](questions/08-coding.md#q177)
 
 ## 平台覆盖与访问限制
 
