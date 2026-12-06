@@ -1928,5 +1928,63 @@
     "edited_at": "2026-07-23T15:10:53+08:00",
     "reported_role": "AI Agent后端",
     "recruitment_type": "招聘类型未明确；两轮合帖"
+  },
+  {
+    "id": "S70",
+    "title": "8.26 小米 后端Java一面凉经 45min",
+    "company": "小米",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/feed/main/detail/ec9340e947aa4613a284688e00ec4f5d",
+    "date_label": "2026-08-27",
+    "date_kind": "原帖公开SSR创建时间",
+    "notes": "候选人公开回忆；只取主帖提问，不收录评论或第三方答案。",
+    "last_checked": "2026-12-07",
+    "evidence": "个人面经，未经企业独立确认。",
+    "date_caveat": "标题面试月日的年份按主帖创建时间推定；发布时间、编辑时间分别记录。",
+    "verification": {
+      "status": "original",
+      "checked_on": "2026-12-07",
+      "evidence_url": "https://www.nowcoder.com/feed/main/detail/ec9340e947aa4613a284688e00ec4f5d?sourceSSR=dynamic",
+      "note": "直接读取公开主帖；创建时间=1787800047000，editTime=1788400900000。"
+    },
+    "date_evidence": {
+      "raw_label": "创建时间=1787800047000，editTime=1788400900000",
+      "year_basis": "按Asia/Shanghai换算为2026-08-27T11:07:27+08:00，不使用抓取日期推定。",
+      "precision": "day"
+    },
+    "interview_date": "2026-08-26",
+    "published_at": "2026-08-27T11:07:27+08:00",
+    "edited_at": "2026-09-03T10:01:40+08:00",
+    "reported_role": "后端Java开发；面试涉及Agent项目",
+    "recruitment_type": "秋招；一面"
+  },
+  {
+    "id": "S71",
+    "title": "9.14 小米 java 开发二面",
+    "company": "小米",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/feed/main/detail/1c1421adec8343fd9bbcb9f31d077348",
+    "date_label": "2026-09-14",
+    "date_kind": "原帖公开SSR创建时间",
+    "notes": "候选人公开回忆；只取主帖提问，不收录评论或第三方答案。",
+    "last_checked": "2026-12-07",
+    "evidence": "个人面经，未经企业独立确认。",
+    "date_caveat": "标题面试月日的年份按主帖创建时间推定；发布时间、编辑时间分别记录。",
+    "verification": {
+      "status": "original",
+      "checked_on": "2026-12-07",
+      "evidence_url": "https://www.nowcoder.com/feed/main/detail/1c1421adec8343fd9bbcb9f31d077348?sourceSSR=post",
+      "note": "直接读取公开主帖；创建时间=1789375853000，editTime=1789467759000。"
+    },
+    "date_evidence": {
+      "raw_label": "创建时间=1789375853000，editTime=1789467759000",
+      "year_basis": "按Asia/Shanghai换算为2026-09-14T16:50:53+08:00，不使用抓取日期推定。",
+      "precision": "day"
+    },
+    "interview_date": "2026-09-14",
+    "published_at": "2026-09-14T16:50:53+08:00",
+    "edited_at": "2026-09-15T18:22:39+08:00",
+    "reported_role": "后端Java开发；面试涉及Agent项目",
+    "recruitment_type": "秋招；二面"
   }
 ]

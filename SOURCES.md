@@ -2,7 +2,7 @@
 
 # 来源档案
 
-69 个来源条目。来源条目数不是公司数、作者数或独立面试场次数。
+71 个来源条目。来源条目数不是公司数、作者数或独立面试场次数。
 
 核实状态区分原帖正文、平台展示、搜索索引和首版历史记录。原帖真实性未获企业独立确认；日期始终按标注口径读取。
 
@@ -1089,6 +1089,38 @@
 - 应聘公司（原帖自述）：滴滴
 - 日期边界：实际面试日期未披露；7月23日为发布时间，两轮只记一个来源。
 - 对应题目：[Q009](questions/02-memory-context.md#q009) · [Q011](questions/02-memory-context.md#q011) · [Q174](questions/06-fullstack.md#q174) · [Q175](questions/06-fullstack.md#q175) · [Q176](questions/06-fullstack.md#q176) · [Q177](questions/08-coding.md#q177)
+
+## S70
+
+**[8.26 小米 后端Java一面凉经 45min](https://www.nowcoder.com/feed/main/detail/ec9340e947aa4613a284688e00ec4f5d)**
+
+- 发布平台：牛客
+- 时间记录：2026-08-27（原帖公开SSR创建时间）
+- 原始时间显示：创建时间=1787800047000，editTime=1788400900000
+- 年份依据：按Asia/Shanghai换算为2026-08-27T11:07:27+08:00，不使用抓取日期推定。
+- 核实状态：本轮原帖正文；检查日期 2026-12-07
+- 阅读位置：[公开链接](https://www.nowcoder.com/feed/main/detail/ec9340e947aa4613a284688e00ec4f5d?sourceSSR=dynamic)；直接读取公开主帖；创建时间=1787800047000，editTime=1788400900000。
+- 说明：候选人公开回忆；只取主帖提问，不收录评论或第三方答案。
+- 原帖岗位／招聘信息：后端Java开发；面试涉及Agent项目；秋招；一面
+- 应聘公司（原帖自述）：小米
+- 日期边界：标题面试月日的年份按主帖创建时间推定；发布时间、编辑时间分别记录。
+- 对应题目：[Q021](questions/04-rag-knowledge.md#q021) · [Q071](questions/10-evaluation.md#q071) · [Q178](questions/05-reliability.md#q178) · [Q179](questions/08-coding.md#q179)
+
+## S71
+
+**[9.14 小米 java 开发二面](https://www.nowcoder.com/feed/main/detail/1c1421adec8343fd9bbcb9f31d077348)**
+
+- 发布平台：牛客
+- 时间记录：2026-09-14（原帖公开SSR创建时间）
+- 原始时间显示：创建时间=1789375853000，editTime=1789467759000
+- 年份依据：按Asia/Shanghai换算为2026-09-14T16:50:53+08:00，不使用抓取日期推定。
+- 核实状态：本轮原帖正文；检查日期 2026-12-07
+- 阅读位置：[公开链接](https://www.nowcoder.com/feed/main/detail/1c1421adec8343fd9bbcb9f31d077348?sourceSSR=post)；直接读取公开主帖；创建时间=1789375853000，editTime=1789467759000。
+- 说明：候选人公开回忆；只取主帖提问，不收录评论或第三方答案。
+- 原帖岗位／招聘信息：后端Java开发；面试涉及Agent项目；秋招；二面
+- 应聘公司（原帖自述）：小米
+- 日期边界：标题面试月日的年份按主帖创建时间推定；发布时间、编辑时间分别记录。
+- 对应题目：[Q068](questions/06-fullstack.md#q068) · [Q180](questions/06-fullstack.md#q180) · [Q181](questions/08-coding.md#q181)
 
 ## 平台覆盖与访问限制
 

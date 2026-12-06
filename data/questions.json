@@ -505,12 +505,20 @@
     ],
     "type": "面经问题归纳",
     "temporal_scope": "检索范围内材料",
-    "last_curated": "2026-10-08",
+    "last_curated": "2026-12-07",
     "question_type": "design",
     "source_locators": {
       "S07": "第 7 项：知识入库质量"
     },
-    "metadata_updated": "2026-10-11"
+    "metadata_updated": "2026-12-07",
+    "follow_ups": [
+      {
+        "question": "知识库怎样持续维护？谁校验知识准确性，抽取到入库是否需要人工审核，新旧知识冲突如何处理？",
+        "source_id": "S70",
+        "locator": "第13—17题",
+        "origin": "来源支持的追问变体"
+      }
+    ]
   },
   {
     "id": "Q022",
@@ -1643,13 +1651,19 @@
     "type": "面经问题归纳",
     "question_type": "design",
     "temporal_scope": "检索范围内材料",
-    "last_curated": "2026-12-02",
-    "metadata_updated": "2026-12-02",
+    "last_curated": "2026-12-07",
+    "metadata_updated": "2026-12-07",
     "follow_ups": [
       {
         "question": "业务未完成但锁过期，或者Redis主从切换造成锁丢失时，应怎样处理？",
         "source_id": "S55",
         "locator": "实习部分：锁Key/TTL、Redisson续期、主从故障提问",
+        "origin": "来源支持的追问变体"
+      },
+      {
+        "question": "Redisson分布式锁的可重入能力怎样实现？",
+        "source_id": "S71",
+        "locator": "八股第1题",
         "origin": "来源支持的追问变体"
       }
     ]
@@ -1732,13 +1746,19 @@
     "type": "面经问题归纳",
     "question_type": "evaluation",
     "temporal_scope": "检索范围内材料",
-    "last_curated": "2026-11-27",
-    "metadata_updated": "2026-11-27",
+    "last_curated": "2026-12-07",
+    "metadata_updated": "2026-12-07",
     "follow_ups": [
       {
         "question": "路由 Agent 把应转人工的请求误判为自动处理时，如何发现错误、评估后果并兜底？",
         "source_id": "S42",
         "locator": "正文第2项：意图误分类导致错误自动处理。",
+        "origin": "来源支持的追问变体"
+      },
+      {
+        "question": "主Agent选错子Agent时如何兜底，怎样提高多Agent调度和路由的准确性？",
+        "source_id": "S70",
+        "locator": "第10—12题",
         "origin": "来源支持的追问变体"
       }
     ]
@@ -4060,5 +4080,89 @@
     "temporal_scope": "检索范围内材料",
     "last_curated": "2026-12-06",
     "metadata_updated": "2026-12-06"
+  },
+  {
+    "id": "Q178",
+    "topic": "reliability",
+    "question": "Kafka消息持续积压、消费速度长期低于生产速度时如何处理？消息因延迟而在业务上过期后如何兜底？",
+    "roles": [
+      "AI 全栈",
+      "Agent Infra"
+    ],
+    "source_ids": [
+      "S70"
+    ],
+    "source_locators": {
+      "S70": "第3—4题"
+    },
+    "type": "面经问题归纳",
+    "question_type": "debugging",
+    "temporal_scope": "检索范围内材料",
+    "last_curated": "2026-12-07",
+    "metadata_updated": "2026-12-07"
+  },
+  {
+    "id": "Q179",
+    "topic": "coding",
+    "question": "求给定二叉树的最大深度。",
+    "roles": [
+      "AI 全栈",
+      "Agent 工程师",
+      "LLM 应用开发",
+      "Agent Infra"
+    ],
+    "source_ids": [
+      "S70"
+    ],
+    "source_locators": {
+      "S70": "第18题"
+    },
+    "type": "面经问题归纳",
+    "question_type": "coding",
+    "temporal_scope": "检索范围内材料",
+    "last_curated": "2026-12-07",
+    "metadata_updated": "2026-12-07"
+  },
+  {
+    "id": "Q180",
+    "topic": "fullstack",
+    "question": "Java I/O有哪些处理方式，什么情况下使用BIO？怎样理解连接与线程的关系？",
+    "roles": [
+      "AI 全栈",
+      "Agent Infra"
+    ],
+    "source_ids": [
+      "S71"
+    ],
+    "source_locators": {
+      "S71": "八股第2—3题"
+    },
+    "type": "面经问题归纳",
+    "question_type": "concept",
+    "temporal_scope": "检索范围内材料",
+    "last_curated": "2026-12-07",
+    "metadata_updated": "2026-12-07"
+  },
+  {
+    "id": "Q181",
+    "topic": "coding",
+    "question": "合并两个有序数组。",
+    "roles": [
+      "AI 全栈",
+      "Agent 工程师",
+      "LLM 应用开发",
+      "Agent Infra"
+    ],
+    "source_ids": [
+      "S71"
+    ],
+    "source_locators": {
+      "S71": "手撕；未披露是否原地合并、额外空间或数组容量限制"
+    },
+    "type": "面经问题归纳",
+    "question_type": "coding",
+    "temporal_scope": "检索范围内材料",
+    "last_curated": "2026-12-07",
+    "metadata_updated": "2026-12-07"
   }
 ]
