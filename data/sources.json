@@ -1986,5 +1986,34 @@
     "edited_at": "2026-09-15T18:22:39+08:00",
     "reported_role": "后端Java开发；面试涉及Agent项目",
     "recruitment_type": "秋招；二面"
+  },
+  {
+    "id": "S72",
+    "title": "秋招 科大讯飞 后端/agent开发 一面面 面经",
+    "company": "科大讯飞",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/feed/main/detail/e5abd2dc95934bf58177525b5736f290",
+    "date_label": "2026-11-15",
+    "date_kind": "原帖公开SSR创建时间",
+    "notes": "候选人公开回忆；正文与末尾清单重复提问只归纳一次。",
+    "last_checked": "2026-12-08",
+    "evidence": "个人面经，未经企业独立确认。",
+    "date_caveat": "创建于11月15日、编辑于11月27日；正文称面试在11月20日之后10天内，晚于创建时间。保留矛盾，实际日期待核实，不用编辑时间替代。",
+    "verification": {
+      "status": "original",
+      "checked_on": "2026-12-08",
+      "evidence_url": "https://www.nowcoder.com/feed/main/detail/e5abd2dc95934bf58177525b5736f290",
+      "note": "直接读取公开主帖；创建时间=1794715145000，editTime=1795772806000。"
+    },
+    "date_evidence": {
+      "raw_label": "创建时间=1794715145000，editTime=1795772806000",
+      "year_basis": "按Asia/Shanghai换算为2026-11-15T11:59:05+08:00，不用抓取日期推定。",
+      "precision": "day"
+    },
+    "interview_date": null,
+    "published_at": "2026-11-15T11:59:05+08:00",
+    "edited_at": "2026-11-27T17:46:46+08:00",
+    "reported_role": "后端/Agent开发；团队方向为Agent/Harness研发、产品",
+    "recruitment_type": "秋招；一面"
   }
 ]

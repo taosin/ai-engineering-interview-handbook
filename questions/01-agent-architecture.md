@@ -162,6 +162,10 @@ Planner、Executor、Critic 各承担什么职责，与 ReAct 如何取舍？
 
 来源：[S67](../SOURCES.md#s67) — 二面：Workflow与ReAct。
 
+**来源支持的追问变体（不单独计题）**：多Agent是否一定更好，什么情况下应把三四个Agent合并成一个？
+
+来源：[S72](../SOURCES.md#s72) — 五、第1—2题。
+
 ## Q090
 
 考察一个新的 Agent Harness 时，你会怎样判断它能否融入现有系统，以及是否值得替换现有方案？

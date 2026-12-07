@@ -2,7 +2,7 @@
 
 # 按公司查面经与题目
 
-整理日期：2026-12-07。先列重点检索公司，再列其他已收录公司。此列表是编辑维护范围，不是热度排名。
+整理日期：2026-12-08。先列重点检索公司，再列其他已收录公司。此列表是编辑维护范围，不是热度排名。
 
 同一考点跨公司复用稳定题号；“追问”只表示该来源支持题目下的追问，不表示整道主问题都在该公司出现。日期与阅读状态沿用各来源记录，历史来源不会因进入索引而变成本轮复核。
 
@@ -29,7 +29,7 @@
 | 智谱 | 0 | 0 | 待核实，不计入题库 |
 | DeepSeek | 0 | 0 | 待核实，不计入题库 |
 | 大疆 | 3 | 11 | 已收录，详见下方来源 |
-| 科大讯飞 | 1 | 1 | 已收录，详见下方来源 |
+| 科大讯飞 | 2 | 9 | 已收录，详见下方来源 |
 | 深信服 | 1 | 4 | 已收录，详见下方来源 |
 | 名创优品 | 1 | 4 | 已收录，详见下方来源 |
 | 商汤 | 1 | 6 | 已收录，详见下方来源 |
@@ -190,7 +190,7 @@
 
 ## DeepSeek
 
-本轮找到[大模型算法笔试整理稿](https://www.nowcoder.com/discuss/913482312753418240)，有题目和长篇解答，但未建立候选人一手经历的依据。保留检索线索，不把教程或公司名标题等同实问；不借其他公司对 DeepSeek 模型的提问填充本公司题单。
+已找到[Agent面经候选](https://www.nowcoder.com/discuss/913902338543259648?sourceSSR=post)，但标题称三面、结尾称二面，轮次自相矛盾；另有同作者[Harness方向候选](https://www.nowcoder.com/discuss/925527442863714304?sourceSSR=home)公开正文截断。继续核实，不借二手转录补齐或以其他公司的模型提问充数。
 
 ## 大疆
 
@@ -205,6 +205,8 @@
 
 - [S36 · 秋招 科大讯飞 后端/agent开发 二面 面经](../SOURCES.md#s36)：2026-11-16（原帖公开SSR创建时间）；核实于 2026-11-18。
   - 关联：[Q116](../questions/01-agent-architecture.md#q116)
+- [S72 · 秋招 科大讯飞 后端/agent开发 一面面 面经](../SOURCES.md#s72)：2026-11-15（原帖公开SSR创建时间）；核实于 2026-12-08。
+  - 关联：[Q026](../questions/05-reliability.md#q026)（追问） · [Q027](../questions/05-reliability.md#q027)（追问） · [Q058](../questions/10-evaluation.md#q058)（追问） · [Q073](../questions/06-fullstack.md#q073)（追问） · [Q084](../questions/01-agent-architecture.md#q084)（追问） · [Q115](../questions/10-evaluation.md#q115)（追问） · [Q182](../questions/05-reliability.md#q182) · [Q183](../questions/07-ai-coding-evaluation.md#q183)
 
 ## 深信服
 
@@ -276,4 +278,4 @@
 - [S33 · 小厂 AI 应用开发面试](../SOURCES.md#s33)
 - [S37 · 27届 AI Agent 面经：被上下文压缩和记忆机制问穿了](../SOURCES.md#s37)
 
-[本轮筛选与缺口](../docs/source-review-2026-12-07.md) · [全部题目](../questions/README.md) · [返回首页](../README.md)
+[本轮筛选与缺口](../docs/source-review-2026-12-08.md) · [全部题目](../questions/README.md) · [返回首页](../README.md)

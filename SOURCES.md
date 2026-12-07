@@ -2,7 +2,7 @@
 
 # 来源档案
 
-71 个来源条目。来源条目数不是公司数、作者数或独立面试场次数。
+72 个来源条目。来源条目数不是公司数、作者数或独立面试场次数。
 
 核实状态区分原帖正文、平台展示、搜索索引和首版历史记录。原帖真实性未获企业独立确认；日期始终按标注口径读取。
 
@@ -1121,6 +1121,22 @@
 - 应聘公司（原帖自述）：小米
 - 日期边界：标题面试月日的年份按主帖创建时间推定；发布时间、编辑时间分别记录。
 - 对应题目：[Q068](questions/06-fullstack.md#q068) · [Q180](questions/06-fullstack.md#q180) · [Q181](questions/08-coding.md#q181)
+
+## S72
+
+**[秋招 科大讯飞 后端/agent开发 一面面 面经](https://www.nowcoder.com/feed/main/detail/e5abd2dc95934bf58177525b5736f290)**
+
+- 发布平台：牛客
+- 时间记录：2026-11-15（原帖公开SSR创建时间）
+- 原始时间显示：创建时间=1794715145000，editTime=1795772806000
+- 年份依据：按Asia/Shanghai换算为2026-11-15T11:59:05+08:00，不用抓取日期推定。
+- 核实状态：本轮原帖正文；检查日期 2026-12-08
+- 阅读位置：[公开链接](https://www.nowcoder.com/feed/main/detail/e5abd2dc95934bf58177525b5736f290)；直接读取公开主帖；创建时间=1794715145000，editTime=1795772806000。
+- 说明：候选人公开回忆；正文与末尾清单重复提问只归纳一次。
+- 原帖岗位／招聘信息：后端/Agent开发；团队方向为Agent/Harness研发、产品；秋招；一面
+- 应聘公司（原帖自述）：科大讯飞
+- 日期边界：创建于11月15日、编辑于11月27日；正文称面试在11月20日之后10天内，晚于创建时间。保留矛盾，实际日期待核实，不用编辑时间替代。
+- 对应题目：[Q026](questions/05-reliability.md#q026) · [Q027](questions/05-reliability.md#q027) · [Q058](questions/10-evaluation.md#q058) · [Q073](questions/06-fullstack.md#q073) · [Q084](questions/01-agent-architecture.md#q084) · [Q115](questions/10-evaluation.md#q115) · [Q182](questions/05-reliability.md#q182) · [Q183](questions/07-ai-coding-evaluation.md#q183)
 
 ## 平台覆盖与访问限制
 
