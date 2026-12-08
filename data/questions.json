@@ -342,14 +342,16 @@
       "Agent Infra"
     ],
     "source_ids": [
-      "S05"
+      "S05",
+      "S73"
     ],
     "type": "面经问题归纳",
     "temporal_scope": "检索范围内材料",
-    "last_curated": "2026-10-08",
+    "last_curated": "2026-12-09",
     "question_type": "concept",
     "source_locators": {
-      "S05": "正文：MCP 与 Skill 的边界"
+      "S05": "正文：MCP 与 Skill 的边界",
+      "S73": "第8题"
     },
     "metadata_updated": "2026-10-11"
   },
@@ -985,14 +987,16 @@
       "Agent 工程师"
     ],
     "source_ids": [
-      "S11"
+      "S11",
+      "S73"
     ],
     "type": "面经问题归纳",
     "temporal_scope": "检索范围内材料",
-    "last_curated": "2026-12-04",
+    "last_curated": "2026-12-09",
     "question_type": "project",
     "source_locators": {
-      "S11": "美团 2026/08/31 段：人与 AI 的角色分工"
+      "S11": "美团 2026/08/31 段：人与 AI 的角色分工",
+      "S73": "第12题"
     },
     "metadata_updated": "2026-12-04",
     "follow_ups": [
@@ -1465,13 +1469,19 @@
     "type": "面经问题归纳",
     "question_type": "project",
     "temporal_scope": "检索范围内材料",
-    "last_curated": "2026-12-03",
+    "last_curated": "2026-12-09",
     "metadata_updated": "2026-12-03",
     "follow_ups": [
       {
         "question": "Data Agent应具备哪些功能，AI生成技术方案后重点审查哪些部分？",
         "source_id": "S64",
         "locator": "二面第3.1—3.2题",
+        "origin": "来源支持的追问变体"
+      },
+      {
+        "question": "重构数千行代码时，怎样防止代码膨胀和 AI 过度设计？",
+        "source_id": "S73",
+        "locator": "第4—5题",
         "origin": "来源支持的追问变体"
       }
     ]
@@ -1651,8 +1661,16 @@
     "type": "面经问题归纳",
     "question_type": "debugging",
     "temporal_scope": "检索范围内材料",
-    "last_curated": "2026-10-11",
-    "metadata_updated": "2026-10-11"
+    "last_curated": "2026-12-09",
+    "metadata_updated": "2026-10-11",
+    "follow_ups": [
+      {
+        "question": "不限定 JVM，进程 CPU 达到100%时怎样逐层定位？",
+        "source_id": "S73",
+        "locator": "第13题",
+        "origin": "来源支持的追问变体"
+      }
+    ]
   },
   {
     "id": "Q068",
@@ -2463,8 +2481,16 @@
     "type": "面经问题归纳",
     "question_type": "concept",
     "temporal_scope": "检索范围内材料",
-    "last_curated": "2026-10-11",
-    "metadata_updated": "2026-10-11"
+    "last_curated": "2026-12-09",
+    "metadata_updated": "2026-10-11",
+    "follow_ups": [
+      {
+        "question": "长流程要调用多个 MCP 工具时，怎样减少模型调用次数？",
+        "source_id": "S73",
+        "locator": "第9题",
+        "origin": "来源支持的追问变体"
+      }
+    ]
   },
   {
     "id": "Q102",
@@ -2840,15 +2866,17 @@
       "LLM 应用开发"
     ],
     "source_ids": [
-      "S37"
+      "S37",
+      "S73"
     ],
     "source_locators": {
-      "S37": "四、最后留下的四个问题第4项：面试后要求继续调研的问题。"
+      "S37": "四、最后留下的四个问题第4项：面试后要求继续调研的问题。",
+      "S73": "第10题"
     },
     "type": "面经问题归纳",
     "question_type": "design",
     "temporal_scope": "检索范围内材料",
-    "last_curated": "2026-11-20",
+    "last_curated": "2026-12-09",
     "metadata_updated": "2026-11-20"
   },
   {
@@ -4248,5 +4276,68 @@
     "temporal_scope": "检索范围内材料",
     "last_curated": "2026-12-08",
     "metadata_updated": "2026-12-08"
+  },
+  {
+    "id": "Q184",
+    "topic": "fullstack",
+    "question": "进程间有哪些通信方式？管道和信号量在 Linux 中分别适合什么场景？",
+    "roles": [
+      "AI 全栈",
+      "Agent 工程师",
+      "Agent Infra"
+    ],
+    "source_ids": [
+      "S73"
+    ],
+    "type": "面经问题归纳",
+    "temporal_scope": "检索范围内材料",
+    "last_curated": "2026-12-09",
+    "question_type": "concept",
+    "source_locators": {
+      "S73": "第14题"
+    },
+    "metadata_updated": "2026-12-09"
+  },
+  {
+    "id": "Q185",
+    "topic": "fullstack",
+    "question": "Goroutine 能否无限创建？运行时怎样调度，业务如何限制资源消耗？",
+    "roles": [
+      "AI 全栈",
+      "Agent 工程师",
+      "Agent Infra"
+    ],
+    "source_ids": [
+      "S73"
+    ],
+    "type": "面经问题归纳",
+    "temporal_scope": "检索范围内材料",
+    "last_curated": "2026-12-09",
+    "question_type": "concept",
+    "source_locators": {
+      "S73": "第15题"
+    },
+    "metadata_updated": "2026-12-09"
+  },
+  {
+    "id": "Q186",
+    "topic": "coding",
+    "question": "使用埃氏筛找出给定范围内的素数，并说明与欧拉筛的区别。",
+    "roles": [
+      "AI 全栈",
+      "Agent 工程师",
+      "Agent Infra"
+    ],
+    "source_ids": [
+      "S73"
+    ],
+    "type": "面经问题归纳",
+    "temporal_scope": "检索范围内材料",
+    "last_curated": "2026-12-09",
+    "question_type": "coding",
+    "source_locators": {
+      "S73": "第16题：仅披露埃氏筛及可能使用欧拉筛，范围与返回格式未给出"
+    },
+    "metadata_updated": "2026-12-09"
   }
 ]

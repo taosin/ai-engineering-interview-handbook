@@ -1,0 +1,22 @@
+{
+  "question_id": "Q186",
+  "title": "使用埃氏筛找出给定范围内的素数，并说明与欧拉筛的区别。",
+  "updated": "2026-12-09",
+  "assumptions": "原帖只提到筛法；此处补充练习契约：输入非负整数n，返回闭区间[2,n]全部素数。",
+  "analysis": [
+    "每个合数至少有一个不超过其平方根的素因子。",
+    "从p²开始标记可跳过已由更小因子处理的倍数。"
+  ],
+  "answer": "初始化2到n都为候选素数，依次取未标记的p，把p²、p²+p等倍数置为合数，最后收集剩余位置。\n\n```python\nfrom math import isqrt\n\ndef primes_through(n):\n    if type(n) is not int or n < 0:\n        raise ValueError(\"n must be a nonnegative integer\")\n    if n < 2:\n        return []\n    prime = bytearray(b\"\\x01\") * (n + 1)\n    prime[0] = prime[1] = 0\n    for p in range(2, isqrt(n) + 1):\n        if prime[p]:\n            for multiple in range(p * p, n + 1, p):\n                prime[multiple] = 0\n    return [i for i in range(2, n + 1) if prime[i]]\n```\n\n时间O(n log log n)，标记空间O(n)，输出另占O(π(n))。n=0或1返回空数组，n=2返回[2]；例如n=10返回[2,3,5,7]。欧拉筛维护素数列表，并在首次遇到当前数的最小素因子后停止内层枚举，使每个合数只被标记一次，理论O(n)，但常数与实现成本也要比较。范围太大时考虑分段筛，固定宽度整数实现要避免p*p溢出。",
+  "pitfalls": [
+    "1不是素数，闭区间上界n不能遗漏。",
+    "欧拉筛遗漏整除时的break会破坏每个合数仅处理一次的不变量。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "Sieve of Eratosthenes",
+      "url": "https://cp-algorithms.com/algebra/sieve-of-eratosthenes.html"
+    }
+  ]
+}

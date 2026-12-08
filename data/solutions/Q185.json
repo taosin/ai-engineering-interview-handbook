@@ -1,0 +1,26 @@
+{
+  "question_id": "Q185",
+  "title": "Goroutine 能否无限创建？运行时怎样调度，业务如何限制资源消耗？",
+  "updated": "2026-12-09",
+  "assumptions": "讨论常见Go运行时机制，不承诺特定版本栈大小或固定可承载数量。",
+  "analysis": [
+    "轻量线程仍占栈、调度状态和持有对象，数量必须受业务预算约束。",
+    "并发等待与CPU并行不同，应同时检查下游容量和任务生命周期。"
+  ],
+  "answer": "Goroutine由Go运行时复用到操作系统线程上运行，可用G表示任务、M表示线程、P表示执行Go代码所需的调度资源；可运行任务进入队列，运行时在执行、等待和唤醒之间调度。I/O等待不意味着每个任务都长期独占一个线程，CPU并行度也不是goroutine数量。\n\n不能无限创建：每个任务的栈、闭包引用、队列及等待资源都会占内存，泄漏任务还会拖累GC和调度。入口使用有界队列、worker池或信号量，并在创建任务前限制在途量；任务带context取消与超时，所有发送、接收和等待路径应能退出。对数据库等下游另设连接或并发预算。用goroutine数量、堆/栈内存、调度等待和P95延迟压测，观察请求结束后任务数能否回落。",
+  "pitfalls": [
+    "先启动海量goroutine再在内部等待信号量，仍会消耗大量任务资源。",
+    "取消context不会强制终止不检查取消的代码；CPU计算也不会因增加任务数无限提速。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "Go FAQ: goroutines",
+      "url": "https://go.dev/doc/faq#goroutines"
+    },
+    {
+      "title": "Go context",
+      "url": "https://pkg.go.dev/context"
+    }
+  ]
+}

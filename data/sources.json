@@ -2015,5 +2015,34 @@
     "edited_at": "2026-11-27T17:46:46+08:00",
     "reported_role": "后端/Agent开发；团队方向为Agent/Harness研发、产品",
     "recruitment_type": "秋招；一面"
+  },
+  {
+    "id": "S73",
+    "title": "字节中交广后端二面",
+    "company": "字节跳动",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/feed/main/detail/aea02cfaa4124675bfd2a1289398d421",
+    "date_label": "2026-12-07",
+    "date_kind": "原帖公开SSR创建时间",
+    "notes": "个人二面回忆，实习经历提到腾讯，不将应聘公司归为腾讯。算法原帖只披露筛法，输入输出由编者补充。",
+    "last_checked": "2026-12-09",
+    "evidence": "个人面经，未经企业独立确认。",
+    "date_caveat": "创建与编辑同为12月7日；具体面试日期未披露，不用发布日期替代面试日期。",
+    "verification": {
+      "status": "original",
+      "checked_on": "2026-12-09",
+      "evidence_url": "https://www.nowcoder.com/feed/main/detail/aea02cfaa4124675bfd2a1289398d421",
+      "note": "直接读取公开SSR主帖，createdAt与editTime均为1796613307000；搜索索引正文交叉核对编号。"
+    },
+    "date_evidence": {
+      "raw_label": "createdAt=1796613307000; editTime=1796613307000",
+      "year_basis": "按Asia/Shanghai换算为2026-12-07T11:15:07+08:00。",
+      "precision": "day"
+    },
+    "interview_date": null,
+    "published_at": "2026-12-07T11:15:07+08:00",
+    "edited_at": "2026-12-07T11:15:07+08:00",
+    "reported_role": "后端开发，中国交易与广告；含Agent工程提问",
+    "recruitment_type": "二面；招聘类型未明确"
   }
 ]

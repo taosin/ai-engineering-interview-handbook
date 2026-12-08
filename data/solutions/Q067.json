@@ -1,7 +1,7 @@
 {
   "question_id": "Q067",
   "title": "线上 JVM 出现高 CPU 或内存泄漏时如何排查？高 CPU 场景下，怎样从进程进一步定位问题线程？",
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "assumptions": "假设 Linux 上运行 HotSpot JVM，有进程诊断权限；命令随系统调整。",
   "analysis": [
     "高 CPU 要关联操作系统线程与 Java 栈，并多次采样。",
@@ -12,7 +12,12 @@
     "把最高 CPU 的 Java 进程直接归因于死循环，忽略 GC。",
     "未评估暂停和磁盘就在线生成大堆转储。"
   ],
-  "follow_up_answers": [],
+  "follow_up_answers": [
+    {
+      "question": "不限定 JVM，进程 CPU 达到100%时怎样逐层定位？",
+      "answer": "先确认100%代表一个核心还是整机，并结合负载、用户态/内核态和流量看是否异常。用top或pidstat定位线程，再用对应语言剖析器（如Go pprof）或perf采样热点；区分忙循环、锁竞争、序列化、GC和内核I/O开销。连续采样并对照正常窗口，验证具体假设后修复；高CPU但吞吐符合预期可能是正常计算，不能只看一个瞬时比例。"
+    }
+  ],
   "references": [
     {
       "title": "Oracle: Troubleshooting Guide",

@@ -2,7 +2,7 @@
 
 # 来源档案
 
-72 个来源条目。来源条目数不是公司数、作者数或独立面试场次数。
+73 个来源条目。来源条目数不是公司数、作者数或独立面试场次数。
 
 核实状态区分原帖正文、平台展示、搜索索引和首版历史记录。原帖真实性未获企业独立确认；日期始终按标注口径读取。
 
@@ -1137,6 +1137,22 @@
 - 应聘公司（原帖自述）：科大讯飞
 - 日期边界：创建于11月15日、编辑于11月27日；正文称面试在11月20日之后10天内，晚于创建时间。保留矛盾，实际日期待核实，不用编辑时间替代。
 - 对应题目：[Q026](questions/by-id/Q026.md) · [Q027](questions/by-id/Q027.md) · [Q058](questions/by-id/Q058.md) · [Q073](questions/by-id/Q073.md) · [Q084](questions/by-id/Q084.md) · [Q115](questions/by-id/Q115.md) · [Q182](questions/by-id/Q182.md) · [Q183](questions/by-id/Q183.md)
+
+## S73
+
+**[字节中交广后端二面](https://www.nowcoder.com/feed/main/detail/aea02cfaa4124675bfd2a1289398d421)**
+
+- 发布平台：牛客
+- 时间记录：2026-12-07（原帖公开SSR创建时间）
+- 原始时间显示：createdAt=1796613307000; editTime=1796613307000
+- 年份依据：按Asia/Shanghai换算为2026-12-07T11:15:07+08:00。
+- 核实状态：本轮原帖正文；检查日期 2026-12-09
+- 阅读位置：[公开链接](https://www.nowcoder.com/feed/main/detail/aea02cfaa4124675bfd2a1289398d421)；直接读取公开SSR主帖，createdAt与editTime均为1796613307000；搜索索引正文交叉核对编号。
+- 说明：个人二面回忆，实习经历提到腾讯，不将应聘公司归为腾讯。算法原帖只披露筛法，输入输出由编者补充。
+- 原帖岗位／招聘信息：后端开发，中国交易与广告；含Agent工程提问；二面；招聘类型未明确
+- 应聘公司（原帖自述）：字节跳动
+- 日期边界：创建与编辑同为12月7日；具体面试日期未披露，不用发布日期替代面试日期。
+- 对应题目：[Q014](questions/by-id/Q014.md) · [Q039](questions/by-id/Q039.md) · [Q059](questions/by-id/Q059.md) · [Q067](questions/by-id/Q067.md) · [Q101](questions/by-id/Q101.md) · [Q117](questions/by-id/Q117.md) · [Q184](questions/by-id/Q184.md) · [Q185](questions/by-id/Q185.md) · [Q186](questions/by-id/Q186.md)
 
 ## 平台覆盖与访问限制
 
