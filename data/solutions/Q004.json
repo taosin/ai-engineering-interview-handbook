@@ -1,0 +1,22 @@
+{
+  "question_id": "Q004",
+  "title": "Planner、Executor、Critic 各承担什么职责，与 ReAct 如何取舍？",
+  "updated": "2026-12-08",
+  "assumptions": "以下是架构取舍示例，不假定原项目实际采用三个独立模型。",
+  "analysis": [
+    "规划、执行、校验的职责可分离，但分离不必意味着三套常驻 Agent。",
+    "比较依据是任务可分解性、错误成本和额外推理开销。"
+  ],
+  "answer": "Planner 把目标转成有依赖、验收条件和预算的步骤；Executor 按授权执行步骤并报告可验证结果；Critic 检查证据是否支持结论、约束是否满足，并指出具体缺口。Critic 不应只复述另一个模型的意见，也不应拥有默认扩大权限的能力。\n\nReAct 以观察、决策、行动交替推进，适合步骤短、环境变化快的任务；提前详细规划在这种情况下容易失效。跨系统、长耗时且有强依赖的任务可采用粗粒度计划加局部 ReAct，关键节点再做独立校验。选择时用同一任务集比较成功率、工具次数、费用、延迟和错误恢复率；简单查资料不必支付三角色往返成本，重要操作优先采用规则或真实执行结果作验证。",
+  "pitfalls": [
+    "把 Critic 的赞同视为事实证据。",
+    "规划过细且不更新，环境变化后仍照旧执行。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "LangGraph: Workflows and agents",
+      "url": "https://docs.langchain.com/oss/python/langgraph/workflows-agents"
+    }
+  ]
+}

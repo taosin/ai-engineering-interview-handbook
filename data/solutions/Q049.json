@@ -1,0 +1,22 @@
+{
+  "question_id": "Q049",
+  "title": "如何写出 Self-Attention 的计算过程，并说明 Q、K、V 的含义？",
+  "updated": "2026-12-08",
+  "assumptions": "使用单头自注意力，X 形状为 n×d_model，忽略 batch 维。",
+  "analysis": [
+    "Q 表示当前位置要找什么，K 表示各位置用于匹配的索引，V 表示汇总内容。",
+    "mask、归一化方向和张量维度是实现正确性的关键。"
+  ],
+  "answer": "先做投影 Q=XW_Q、K=XW_K、V=XW_V，其中 Q、K 的末维都是 d_k，V 的末维为 d_v。计算 S=QKᵀ/√d_k，加上 mask 后沿 key 维 softmax，得到每个 query 对所有 key 的权重，再乘 V。\n\n```python\nimport torch\ndef attention(x, wq, wk, wv, causal=False):\n    q, k, v = x @ wq, x @ wk, x @ wv\n    scores = q @ k.transpose(-2, -1) / q.shape[-1]**0.5\n    if causal:\n        n = x.shape[-2]\n        mask = torch.ones(n, n, device=x.device, dtype=torch.bool).triu(1)\n        scores = scores.masked_fill(mask, float(\"-inf\"))\n    return scores.softmax(dim=-1) @ v\n```\n\n缩放用于避免点积随维度增大而过大，导致 softmax 饱和。因果 mask 禁止看到未来，padding mask 则屏蔽无效位置；必须避免某行全被屏蔽产生无效数值。朴素注意力计算 O(n²(d_k+d_v))，权重矩阵空间 O(n²)，此外还有投影成本。多头分别计算后拼接，再经输出投影。",
+  "pitfalls": [
+    "沿 query 维 softmax，改变了权重含义。",
+    "把因果 mask 方向写反，训练时泄露未来 token。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "PyTorch: scaled_dot_product_attention",
+      "url": "https://docs.pytorch.org/docs/stable/generated/torch.nn.functional.scaled_dot_product_attention.html"
+    }
+  ]
+}

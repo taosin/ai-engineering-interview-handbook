@@ -1,0 +1,31 @@
+{
+  "question_id": "Q044",
+  "title": "实现 LRU 缓存，并加入过期与并发约束。",
+  "updated": "2026-12-08",
+  "assumptions": "采用固定的写入 TTL，不在 get 时续期；容量为非负整数，过期采用访问或写入时清理。",
+  "analysis": [
+    "LRU 需要哈希查找与双向顺序维护；TTL 是另一种失效维度。",
+    "下面为清晰正确的示例，put 扫描过期项是 O(n)，不冒称全部 O(1)。"
+  ],
+  "answer": "使用 OrderedDict 保存 key 到 (value, expires_at)，末端代表最近使用；monotonic 避免系统时钟回拨影响 TTL。所有复合操作在同一锁内。\n\n```python\nfrom collections import OrderedDict\nfrom threading import Lock\nfrom time import monotonic\nclass LRU:\n    def __init__(self, capacity):\n        if capacity < 0: raise ValueError(\"capacity\")\n        self.cap, self.data = capacity, OrderedDict()\n        self.lock = Lock()\n    def get(self, key):\n        with self.lock:\n            value, exp = self.data[key]\n            if exp <= monotonic():\n                del self.data[key]\n                raise KeyError(key)\n            self.data.move_to_end(key)\n            return value\n    def put(self, key, value, ttl):\n        with self.lock:\n            now = monotonic()\n            for k, (_, exp) in list(self.data.items()):\n                if exp <= now: del self.data[k]\n            self.data.pop(key, None)\n            if ttl <= 0 or self.cap == 0: return\n            self.data[key] = (value, now + ttl)\n            while len(self.data) > self.cap:\n                self.data.popitem(last=False)\n```\n\nget 均摊 O(1)，put 此实现 O(n)，空间 O(capacity)。规模大时可用最小堆清理到期项并记录版本过滤陈旧堆项，使更新约 O(log n)；仍需限制堆的旧记录增长。",
+  "pitfalls": [
+    "读取到过期项后仍更新 LRU 顺序并返回。",
+    "只锁字典写入，不锁读取后移动顺序。"
+  ],
+  "follow_up_answers": [
+    {
+      "question": "LRU示例输出与预期不一致时如何定位并复测？自己的Code Review工具能否识别现场代码中的错误？",
+      "answer": "先手工按操作序列画缓存顺序，核对 get 是否刷新最近使用、更新是否重复计数、过期和容量为零语义。把异常输出变为最小回归用例，再测重复 key、过期边界和并发交错。Code Review 工具只有实际检出该错误并提供正确证据才能声称有效，不能因它能生成评论就认为覆盖该缺陷。"
+    },
+    {
+      "question": "现场实现LRU的一个变体；本来源未披露变体条件，不能认定与本题的过期和并发要求相同。",
+      "answer": "原来源没有披露变体条件，应现场确认新增约束是什么，例如 TTL、容量权重、线程安全或访问频率。先实现标准哈希表加双向链表 LRU，再只按已确认要求调整数据结构和复杂度。本题代码采用 TTL 与并发是假设明确的练习版本，不能说这就是原面试现场变体。"
+    }
+  ],
+  "references": [
+    {
+      "title": "Python: collections",
+      "url": "https://docs.python.org/3/library/collections.html"
+    }
+  ]
+}

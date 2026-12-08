@@ -1,0 +1,23 @@
+{
+  "question_id": "Q163",
+  "title": "把给定数字分为元素个数相同的两组，使两组的和尽量接近。",
+  "updated": "2026-12-08",
+  "assumptions": "假设输入为2m个整数，可含负数；要求精确最优且两组各m个。奇数长度需先定义多出元素归属。",
+  "analysis": [
+    "普通按和接近的划分忽略人数约束，排序贪心也不保证最优。",
+    "一般问题不能声称多项式精确算法，应根据N或数值范围选解法。"
+  ],
+  "answer": "当N约30至40时可用折半搜索。将数组分成左右两半，枚举各半子集，按选取个数保存(sum,mask)，右侧各组按sum排序。总和为S，对每个左子集选k个、和为x，在右侧恰选m-k个的列表中二分寻找最接近S/2-x的和y，比较二分位置及前驱，最小化|S-2(x+y)|，并用mask恢复分组。\n\n```text\nbest = infinity\nfor k in left_groups:\n  for (x,maskL) in left_groups[k]:\n    candidates = right_groups[m-k]\n    p = lower_bound(candidates, S/2-x)\n    检查 p 与 p-1，更新best及两侧mask\n```\n\n时间约 O(N·2^(N/2))，空间 O(2^(N/2))，能处理负数。若整数非负且总和较小，可用“已选个数×可达和”的DP；N大且数值大时需讨论近似或优化求解器。空输入差值为0，重复元素按位置处理，不能去重后改变人数。",
+  "pitfalls": [
+    "只求接近总和一半的子集，没有限制元素个数。",
+    "把排序后交替分配当成总能得到最优解。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "Python bisect",
+      "url": "https://docs.python.org/3/library/bisect.html",
+      "supports": "支持有序子集和列表上的二分定位；按人数分组与折半搜索正确性为本题推导。"
+    }
+  ]
+}

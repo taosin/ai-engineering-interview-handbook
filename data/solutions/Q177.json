@@ -1,0 +1,23 @@
+{
+  "question_id": "Q177",
+  "title": "实现链表反转。",
+  "updated": "2026-12-08",
+  "assumptions": "假设是无环单链表，节点有val与next字段，要求原地反转并返回新头节点。",
+  "analysis": [
+    "反转当前指针前必须保存后继，否则剩余链表会丢失。",
+    "循环不变量是prev已反转、cur及后续尚未处理。"
+  ],
+  "answer": "使用prev和cur遍历，每一步先保存原后继，再把cur.next指向prev，随后推进两指针：\n\n```python\nclass Node:\n    def __init__(self, val, next=None):\n        self.val, self.next = val, next\n\ndef reverse_list(head):\n    prev, cur = None, head\n    while cur is not None:\n        nxt = cur.next\n        cur.next = prev\n        prev, cur = cur, nxt\n    return prev\n```\n\n每个节点访问一次，时间 O(N)，额外空间 O(1)。空链表返回None，单节点返回原节点且next仍为None，两个节点应交换方向，原头成为尾节点。正确性来自每步将未处理前缀的一个节点移到已反转链表前端，循环结束时prev覆盖全部节点。递归写法同样 O(N)时间但使用 O(N)调用栈，长链表可能栈溢出。若输入可能有环，需先用快慢指针检测并定义处理策略，否则这段算法的契约不成立。",
+  "pitfalls": [
+    "修改next后才读取后继，丢失剩余节点。",
+    "返回旧head，得到的只是反转后的尾节点。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "Python 数据结构",
+      "url": "https://docs.python.org/3/tutorial/datastructures.html",
+      "supports": "支持Python对象和容器的一般编程背景；链表反转算法、边界及复杂度由本文代码给出。"
+    }
+  ]
+}

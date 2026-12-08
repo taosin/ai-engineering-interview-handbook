@@ -1,0 +1,23 @@
+{
+  "question_id": "Q179",
+  "title": "求给定二叉树的最大深度。",
+  "updated": "2026-12-08",
+  "assumptions": "假设输入为无环二叉树，空树深度为0，根节点深度为1。",
+  "analysis": [
+    "最大深度等于左右子树最大深度加一。",
+    "递归简洁但极度倾斜树有栈风险，可用显式栈实现。"
+  ],
+  "answer": "用栈保存待访问节点及其深度，逐个更新最大值：\n\n```python\ndef max_depth(root):\n    if root is None:\n        return 0\n    best = 0\n    stack = [(root, 1)]\n    while stack:\n        node, depth = stack.pop()\n        best = max(best, depth)\n        if node.left is not None:\n            stack.append((node.left, depth + 1))\n        if node.right is not None:\n            stack.append((node.right, depth + 1))\n    return best\n```\n\n每个节点入栈一次，时间 O(N)。深度优先栈辅助空间 O(H)，H是树高，最坏 O(N)；层序遍历则需 O(W)队列空间，W为最大层宽。空树、单节点、完全二叉树和退化为链的树都应验证。若采用递归，公式为`0 if root is None else 1+max(depth(left),depth(right))`，深链可能超出语言栈限制。树结构前提很重要，若输入是有共享节点或环的任意图，必须重新定义路径和访问规则。",
+  "pitfalls": [
+    "把节点层数与边数混用，单节点返回0。",
+    "在可能极深的树上使用递归而不考虑栈限制。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "Boost Graph Depth-First Search",
+      "url": "https://www.boost.org/doc/libs/1_89_0/libs/graph/doc/depth_first_search.html",
+      "supports": "支持深度优先遍历机制；本题对树深度的记录和复杂度由代码推导。"
+    }
+  ]
+}

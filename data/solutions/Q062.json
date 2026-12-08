@@ -1,0 +1,23 @@
+{
+  "question_id": "Q062",
+  "title": "搜索请求乱序返回时，如何防止旧结果覆盖新结果？取消请求之外还有哪些办法？",
+  "updated": "2026-12-08",
+  "assumptions": "假设为搜索建议界面，只显示最近一次用户输入对应的结果；不假设请求必定可取消。",
+  "analysis": [
+    "取消主要节省资源，提交结果的版本校验才保证正确性。",
+    "同一关键词可能连续出现，必须用请求代次而非仅比较查询文本。"
+  ],
+  "answer": "为每次输入分配递增 generation，请求携带当时的代次；成功、失败和 finally 更新 loading 时都检查它是否仍为当前代次。输入清空和组件卸载也要使旧代次失效。AbortController 可一起使用，但网络响应可能已经到达，服务端也可能继续运行，因此不能只依赖 abort。缓存按规范化查询、筛选条件和用户权限分区，命中缓存同样遵守代次。\n\n```js\nlet generation = 0;\nasync function search(q) {\n  const mine = ++generation;\n  try {\n    const result = await fetchResults(q);\n    if (mine === generation) render(result);\n  } catch (e) {\n    if (mine === generation) showError(e);\n  } finally {\n    if (mine === generation) setLoading(false);\n  }\n}\n```\n\n每个回调判定 O(1)，不含结果本身的状态空间 O(1)。测试 A 后发先回、清空输入后旧请求返回、旧请求失败三种顺序。",
+  "pitfalls": [
+    "只在成功分支校验，旧请求仍能关掉新请求的 loading。",
+    "防抖减少请求数量，但不能证明返回顺序。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "React: Fetching data with Effects",
+      "url": "https://react.dev/reference/react/useEffect#fetching-data-with-effects",
+      "supports": "异步请求可能乱序返回，清理时忽略过期结果可以防止竞态；示例使用更通用的请求代次。"
+    }
+  ]
+}

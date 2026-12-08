@@ -11,6 +11,7 @@ from roadmap import load_roadmap, validate_roadmap
 from assessment import load_assessment, validate_assessment
 from answers import load_answers, validate_answers
 from curriculum import load_curriculum, validate_curriculum
+from solutions import load_solutions, validate_solutions
 
 ROOT = Path(__file__).resolve().parents[1]
 STATUSES = {'historical', 'original', 'platform-index', 'search-index'}
@@ -128,6 +129,7 @@ if __name__ == '__main__':
         validate_roadmap(roadmap, qs, cat, learning)
         validate_assessment(load_assessment(ROOT), qs, learning, roadmap, cat)
         validate_answers(load_answers(ROOT), qs, learning, cat)
+        validate_solutions(load_solutions(ROOT), qs, cat['curated_through'])
         coverage, interviews = load_curriculum(ROOT)
         validate_curriculum(coverage, interviews, qs, learning, cat)
         check_markdown_links()

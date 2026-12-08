@@ -1,0 +1,28 @@
+{
+  "question_id": "Q099",
+  "title": "渐进式披露如何用于长合同分析，让 Agent 在需要时再获取相关细节？",
+  "updated": "2026-12-08",
+  "assumptions": "假设全文存储可通过稳定条款 ID 和权限受控工具读取。",
+  "analysis": [
+    "渐进披露不是删掉信息，而是建立可寻址的层次。",
+    "摘要必须告诉 Agent 哪里需要深入。"
+  ],
+  "answer": "先向 Agent 提供合同类型、目录、当事人、版本、关键定义索引和风险议题清单；需要分析具体责任时，工具按条款 ID 返回相关正文、引用条款和邻近上下文。工具支持按实体、关键词和引用关系查找，返回长度限制及截断标志，不能默默漏掉后半段。\n\n例如发现赔偿条款后，再读取责任上限、例外、定义及附件；把已核事实和证据位置存入任务状态，后续只补充新证据。设置覆盖检查和检索预算，避免只看模型觉得重要的几段却声称审完全文。对于必须全覆盖的任务，先用确定性流程枚举所有条款，再在每条内部按需深入，兼顾成本与完整性。",
+  "pitfalls": [
+    "只展示摘要却不给原文读取工具。",
+    "把“按需阅读”当成可以省略合同全覆盖检查。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "Anthropic: Effective context engineering for AI agents",
+      "url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+      "supports": "上下文筛选、结构化组织及按需检索的工程机制；具体模型的位置敏感性仍需实验。"
+    },
+    {
+      "title": "Agent Skills: Overview",
+      "url": "https://agentskills.io/what-are-skills",
+      "supports": "Skill 的元数据、说明与资源按需加载机制；具体团队规则仍需自行验证。"
+    }
+  ]
+}

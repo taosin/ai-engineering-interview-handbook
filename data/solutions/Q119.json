@@ -1,0 +1,23 @@
+{
+  "question_id": "Q119",
+  "title": "项目里的 OCR、ASR 是否消耗 Token？怎样说明整个 Agent 项目的 Token 消耗？",
+  "updated": "2026-12-08",
+  "assumptions": "题面未指明 OCR/ASR 服务商及计费方式，不给出统一价格。",
+  "analysis": [
+    "识别服务计费和后续 LLM token 消耗是两层成本。",
+    "多模态输入可能按音频、图像 token 或时长计费，不能一概而论。"
+  ],
+  "answer": "传统本地 OCR/ASR 主要消耗计算资源，自身不一定按语言模型 token 计费；云服务可能按页数、图片数、音频时长或 token 收费，取决于具体接口。识别得到的文本再送入 LLM，通常会成为文本输入 token；端到端多模态模型则可能同时记录图像或音频相关用量。\n\n项目统计按调用和任务聚合：输入、输出、缓存输入及提供商报告的其他用量分别记录，工具费用、检索存储和本地算力另列。保留模型与价格版本、重试次数及任务 ID，汇总平均和 p95 单任务成本，不能只统计最后一轮聊天。去重转写、缓存稳定材料和减少不必要重复上下文后，再比较质量是否保持；没有 usage 记录时只能提供估算及误差范围。",
+  "pitfalls": [
+    "把音频时长直接按固定比例换成文本 token 并当账单。",
+    "把缓存 token、输入 token 与总 token 再相加，重复计费统计。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "OpenAI API: Usage",
+      "url": "https://platform.openai.com/docs/api-reference/usage",
+      "supports": "按 API 用量项归集实际消耗；OCR/ASR 及其他供应商的账单需分别核对。"
+    }
+  ]
+}

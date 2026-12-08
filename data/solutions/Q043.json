@@ -1,0 +1,23 @@
+{
+  "question_id": "Q043",
+  "title": "用两个栈实现队列，再考虑多线程访问。",
+  "updated": "2026-12-08",
+  "assumptions": "用 Python 实现非阻塞队列；空队列抛 IndexError，多线程通过一把互斥锁保证线性化。",
+  "analysis": [
+    "入栈保持新元素，出栈反转后提供队头；只有出栈为空时才搬运。",
+    "多线程必须保护检查、搬运和弹出这一整个操作，而不是分别锁每个列表。"
+  ],
+  "answer": "入队压入 incoming；出队若 outgoing 为空，则将 incoming 全部弹出并压入 outgoing，再从 outgoing 弹出。每个元素最多搬运一次，所以出队单次最坏 O(n)，一组操作摊还 O(1)，空间 O(n)。\n\n```python\nfrom threading import Lock\nclass TwoStackQueue:\n    def __init__(self):\n        self.ins, self.outs = [], []\n        self.lock = Lock()\n    def put(self, value):\n        with self.lock:\n            self.ins.append(value)\n    def get(self):\n        with self.lock:\n            if not self.outs:\n                while self.ins:\n                    self.outs.append(self.ins.pop())\n            if not self.outs:\n                raise IndexError(\"empty queue\")\n            return self.outs.pop()\n```\n\n这把锁使每次 put/get 对外表现为原子操作，但搬运期间其他线程会等待。若需要阻塞读取，用 Condition 在 while 循环中等待非空并在 put 后通知；若还需容量上限，要同时等待非满条件。不要依赖 GIL 代替业务锁。",
+  "pitfalls": [
+    "outgoing 尚有元素时仍搬运，会破坏先进先出顺序。",
+    "锁内判断为空、锁外弹出，两个线程可能取到同一可用性判断。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "Python: threading Lock",
+      "url": "https://docs.python.org/3/library/threading.html#lock-objects",
+      "supports": "支持互斥锁语义；双栈算法与复杂度为本题推导。"
+    }
+  ]
+}

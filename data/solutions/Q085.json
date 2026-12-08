@@ -1,0 +1,28 @@
+{
+  "question_id": "Q085",
+  "title": "原本需要人验收的 Agent 流程改为自动交付时，你会怎样保证结果可靠？",
+  "updated": "2026-12-08",
+  "assumptions": "假设原流程有人工验收记录，可用于建立自动验收标准。",
+  "analysis": [
+    "自动交付要求把隐含的人类判断转成可检查条件。",
+    "可靠性来自风险分层和可回滚交付，而非模型自我保证。"
+  ],
+  "answer": "先分析人工验收的拒绝原因，形成任务级验收契约：输出格式、事实来源、业务约束和外部操作结果。结构与计算用程序校验，事实与引用交叉核对，语义质量由独立评测和抽检补充；无法明确验收的高风险任务继续保留人工环节。\n\n上线前用历史样本盲测自动验收的漏放与误拒，先影子运行，再对低风险任务逐步自动交付。副作用操作使用幂等键、权限约束和提交前检查，必要时两阶段“准备—确认”。持续监控任务成功率、返工率和严重事故，设停止阈值与回退路径；自动通过不代表永久免检。最终记录通过了哪些条件及证据，便于审计和追责。",
+  "pitfalls": [
+    "用生成者一句“已完成”替代真实后置条件。",
+    "人工验收移除后没有保留异常升级与回滚入口。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "OpenAI: Evaluation best practices",
+      "url": "https://platform.openai.com/docs/guides/evaluation-best-practices",
+      "supports": "基于任务目标、代表性数据、明确判定及持续回归的评测方法，不提供本题项目的实测结果。"
+    },
+    {
+      "title": "LangGraph: Workflows and agents",
+      "url": "https://docs.langchain.com/oss/python/langgraph/workflows-agents",
+      "supports": "预定流程与模型动态决策的组织方式及组合模式，不证明特定方案在本题业务上的实际收益。"
+    }
+  ]
+}

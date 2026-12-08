@@ -1,0 +1,22 @@
+{
+  "question_id": "Q135",
+  "title": "Access Token 与 Refresh Token 怎样存放和刷新？如何处理并发刷新、双令牌过期、重放与注销失效？",
+  "updated": "2026-12-08",
+  "assumptions": "以下以浏览器Web应用为例；桌面和移动端可用系统凭据存储，不能照搬浏览器Cookie方案。",
+  "analysis": [
+    "短期访问凭证与长期续期凭证应有不同存储、生命周期和撤销策略。",
+    "并发刷新及重放检测需要服务端状态，不能仅靠前端定时器。"
+  ],
+  "answer": "Access Token短时有效，可保存在内存；Refresh Token放Secure、HttpOnly并设置合适SameSite的Cookie，跨站使用时补充CSRF防护。刷新接口轮换Refresh Token，在服务端保存会话族、摘要、有效期和撤销状态，事务性消费旧令牌并发新令牌；检测到已消费令牌被异常重复使用时撤销会话族。\n\n客户端使用single-flight合并刷新，多个窗口还需协调；服务端对合法并发采用明确定义的幂等响应或受限容错，不能无期限接受旧令牌。访问过期且刷新有效时续期，二者失效则清理状态并重新登录。注销撤销服务端会话、删除Cookie；已签发的无状态访问令牌通常仍有效到过期，需要即时撤销时增加会话版本检查或拒绝列表。",
+  "pitfalls": [
+    "认为HttpOnly同时解决XSS代操作和CSRF全部问题。",
+    "注销只删除客户端令牌，服务端续期能力仍然存在。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "OAuth 2.0 Security Best Current Practice",
+      "url": "https://www.rfc-editor.org/rfc/rfc9700.html"
+    }
+  ]
+}

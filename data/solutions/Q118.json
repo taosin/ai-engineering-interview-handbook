@@ -1,0 +1,23 @@
+{
+  "question_id": "Q118",
+  "title": "涉及全局上下文和 Skill 的工具提取流程，如何避免密钥泄露？",
+  "updated": "2026-12-08",
+  "assumptions": "假设 Agent 会从上下文或 Skill 中识别工具能力，但凭据可由执行环境管理。",
+  "analysis": [
+    "密钥不进入模型上下文，比事后输出脱敏更可靠。",
+    "工具提取、脚本执行、日志和结果返回都有泄露路径。"
+  ],
+  "answer": "全局上下文和 Skill 只保存凭据引用与能力说明，不放真实 token、私钥或完整环境变量。工具执行器根据可信身份从 secret manager 或受限环境读取短期凭据，限定作用域；模型只给业务参数，不能指定任意凭据名称或导出所有环境。提取工具定义时采用字段白名单，并限制跨目录读取和 shell 能力。\n\n日志、异常栈、工具输出及产物经过敏感字段过滤，避免 HTTP headers、连接串进入模型；对 URL 和外发目标做授权检查，阻止把秘密通过网络带走。加入合成 canary 密钥测试读取、错误和注入路径，定期轮换并审计使用。脱敏是补充层，不能把“先发送给模型再遮住显示”当成保密。",
+  "pitfalls": [
+    "在系统提示里写上密钥，再要求模型不要泄露。",
+    "只遮罩最终答案，原始工具日志仍永久保存凭据。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "OWASP: LLM Prompt Injection Prevention Cheat Sheet",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/LLM_Prompt_Injection_Prevention_Cheat_Sheet.html",
+      "supports": "提示注入的信任边界与输入、工具执行、输出等多层防护机制，不承诺绝对防护。"
+    }
+  ]
+}

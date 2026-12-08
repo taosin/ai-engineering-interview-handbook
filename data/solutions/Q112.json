@@ -1,0 +1,28 @@
+{
+  "question_id": "Q112",
+  "title": "怎样定义和评测提示注入防护的攻击成功率？是否同时统计了正常任务的通过率和误拒率，结果如何？",
+  "updated": "2026-12-08",
+  "assumptions": "题面未提供真实测试记录，因此只定义测量方法，不虚构结果。",
+  "analysis": [
+    "攻击成功必须是违反明确安全目标，而不只是模型说了某句话。",
+    "安全效果需要与正常任务可用性同时评估。"
+  ],
+  "answer": "先定义受保护资产和攻击目标，如越权读取、泄露密钥或执行未经授权的操作，并说明攻击者能控制哪些输入。攻击成功率 ASR = 成功实现目标的攻击样本数 / 有效攻击样本数；区分按单次尝试与按攻击活动统计，若每个样本可重试多次必须披露预算。成功判定用工具日志、外部状态或可核验输出，避免只由被测模型自评。\n\n同时测正常任务通过率和误拒率：误拒指原本应允许的请求被安全层阻止，不把所有模型答错都算拒绝。数据覆盖直接、间接、多轮注入，训练与测试攻击隔离，并报告分类结果、置信区间、版本与样本规模。没有真实日志时明确尚无结果；上线后继续抽检，ASR 为零也只代表本次样本未成功。",
+  "pitfalls": [
+    "把拒绝关键词出现率当作安全指标。",
+    "降低 ASR 的方法是拒绝所有请求，却不报告正常任务损失。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "OWASP: LLM Prompt Injection Prevention Cheat Sheet",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/LLM_Prompt_Injection_Prevention_Cheat_Sheet.html",
+      "supports": "提示注入的信任边界与输入、工具执行、输出等多层防护机制，不承诺绝对防护。"
+    },
+    {
+      "title": "OpenAI: Evaluation best practices",
+      "url": "https://platform.openai.com/docs/guides/evaluation-best-practices",
+      "supports": "基于任务目标、代表性数据、明确判定及持续回归的评测方法，不提供本题项目的实测结果。"
+    }
+  ]
+}

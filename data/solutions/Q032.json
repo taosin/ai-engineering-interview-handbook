@@ -1,0 +1,22 @@
+{
+  "question_id": "Q032",
+  "title": "对话产品的会话表、消息表应该怎样设计？",
+  "updated": "2026-12-08",
+  "assumptions": "以多用户、支持流式回复和工具调用的聊天产品为例。",
+  "analysis": [
+    "会话是权限和生命周期边界，消息是有顺序的独立持久化记录。",
+    "角色、状态和内容版本影响重放，不能仅存一段拼接字符串。"
+  ],
+  "answer": "conversation 表保存 id、tenant_id、owner_id、标题、创建时间、更新时间和归档状态。message 表保存 id、conversation_id、seq、role、content、status、parent_message_id、model 与时间；用 conversation_id+seq 唯一约束维持展示顺序，重试使用 client_message_id 去重。工具调用可单独建表，记录 call_id、关联消息、参数、状态和结果引用。\n\n流式内容先写事件或批量检查点，完成后提交最终消息，异常时保留 interrupted 状态；不要把半条回答当成完整历史。大文件和图片仅存受控引用。索引用于按会话顺序分页、按用户查最近会话；使用游标分页而不是大 offset。读取和写入都检查会话归属，删除时处理附件与索引的保留策略，并支持消息分支而不是原地覆盖所有历史。",
+  "pitfalls": [
+    "只在前端过滤用户会话，后端按消息 ID 任意读取。",
+    "流式片段没有顺序与完成状态，重连后出现重复或半条历史。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "PostgreSQL: Transaction isolation",
+      "url": "https://www.postgresql.org/docs/18/transaction-iso.html"
+    }
+  ]
+}

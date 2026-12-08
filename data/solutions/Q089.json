@@ -1,0 +1,28 @@
+{
+  "question_id": "Q089",
+  "title": "知识文档被多个任务在线更新时，如何避免重复处理和覆盖？为什么更新链路需要消息队列？",
+  "updated": "2026-12-08",
+  "assumptions": "假设多个任务会触发同一知识文档的更新和索引重建。",
+  "analysis": [
+    "消息队列负责解耦和缓冲，幂等与版本控制负责正确性。",
+    "队列通常允许重复投递，不能据此宣称恰好一次更新。"
+  ],
+  "answer": "以 document_id 加 source_revision 作为更新任务身份，数据库唯一约束去重；消费者读取指定版本，解析并生成新索引，提交时检查当前目标版本，过期任务不能覆盖更新内容。向量条目包含文档与版本，先完整写入新版本再切换活动指针，随后回收旧版本，避免半更新状态被检索。\n\n队列吸收突发流量、限制并发并支持重试，失败进入可观测的重试或死信流程。文档更新与发布事件可用事务 outbox 避免数据库成功但消息丢失。消费者在持久提交后确认消息，崩溃后的重复处理由幂等键化解。小规模同步系统未必需要队列，选择依据是延迟、吞吐和故障隔离需求，而不是“上队列就不会冲突”。",
+  "pitfalls": [
+    "只用锁防重，锁过期后仍重复索引。",
+    "消费者先确认消息再保存结果，崩溃导致任务永久丢失。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "RabbitMQ: Consumer acknowledgements and publisher confirms",
+      "url": "https://www.rabbitmq.com/docs/confirms",
+      "supports": "消费确认、重投递与持久交付边界；数据库幂等及版本控制需由业务实现。"
+    },
+    {
+      "title": "PostgreSQL: Transaction Isolation",
+      "url": "https://www.postgresql.org/docs/current/transaction-iso.html",
+      "supports": "数据库并发隔离与事务语义；唯一约束、条件提交和导入分批策略需要结合应用实现。"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "question_id": "Q165",
+  "title": "MySQL 的 Buffer Pool 也在内存中读写时，怎样解释它与 Redis 的性能差异？",
+  "updated": "2026-12-08",
+  "assumptions": "假设MySQL使用InnoDB且热点数据在Buffer Pool，Redis也在内存；具体性能需同条件测量。",
+  "analysis": [
+    "内存命中只去掉主要磁盘读，不能去掉SQL执行、事务和协议成本。",
+    "系统承担的语义不同，不能由单次GET比较推导谁能替代谁。"
+  ],
+  "answer": "InnoDB命中Buffer Pool后仍需SQL解析或计划复用、索引遍历、MVCC可见性检查、锁与事务管理，查询还可能排序、连接或回表；写入涉及redo、undo以及提交持久性。Redis常以键直接访问专用数据结构，单次简单操作路径短，配合连接复用和流水线可减少往返开销，因此某些热点读写更快。\n\n但Redis也有网络、命令执行、持久化与内存管理成本，复杂大集合操作会影响延迟；MySQL主键点查在充分缓存后也可能表现很好。公平比较要固定数据大小、查询语义、并发、网络、持久化与一致性要求，观察吞吐和尾延迟。需要事务、关系约束和复杂查询时不能仅为GET速度迁走数据库；缓存层还引入失效、穿透和一致性维护成本。",
+  "pitfalls": [
+    "把Redis描述成完全没有持久化或事务机制。",
+    "只比较内存介质，忽略查询工作量与一致性配置。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "MySQL InnoDB Buffer Pool",
+      "url": "https://dev.mysql.com/doc/refman/8.4/en/innodb-buffer-pool.html"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "question_id": "Q154",
+  "title": "使用 AI 编写一个缓存热点数据一致性验证的模拟程序；需求较模糊时，怎样澄清并交付最小可运行版本？",
+  "updated": "2026-12-08",
+  "assumptions": "需求未说明一致性模型，这里先交付单key、数据库权威值、cache-aside最终一致性的离散事件模拟；不是生产性能基准。",
+  "analysis": [
+    "先把“数据一致”变成可验证的时间与版本约束，再选择模拟动作。",
+    "热点问题来自并发交错，必须可复现事件顺序，不能只循环写读。"
+  ],
+  "answer": "需要先确认缓存策略、允许陈旧时长、写失败与TTL规则。最小版本用事件队列模拟数据库、缓存、延迟和故障，记录每次读取的版本；固定随机种子，输出陈旧比例、最长陈旧时间和反例事件序列。\n\n```text\nDB=(version=0,value=0); CACHE=empty\nschedule WRITE_COMMIT(v=1) at t=10\nschedule OLD_READ_DB_START at t=5   # 捕获旧值\nschedule INVALIDATE at t=11\nschedule OLD_READ_FILL(v=0) at t=12\nschedule CACHE_READ at t=13\n按(time,sequence)弹出事件并更新状态\n若读取版本 < 当前DB版本，记录stale及对应时间线\n```\n\n这个用例展示“旧读在失效后回填”问题。再加入TTL过期事件，验证是否在约定窗口内收敛；修复方案可对比版本校验或串行化回填。优先交付命令行参数、默认场景、JSON报告和一条失败断言，再扩展多key与热点分布。事件堆处理E个事件为 O(E log E)，内存 O(E+K)，它检验逻辑，不推断真实QPS。",
+  "pitfalls": [
+    "只比较最后一个值，会漏掉持续数秒的陈旧窗口。",
+    "模拟器没有保存种子与事件顺序，失败无法复现。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "Redis EXPIRE",
+      "url": "https://redis.io/docs/latest/commands/expire/",
+      "supports": "支持缓存TTL及过期语义；事件模拟和一致性反例为原创设计。"
+    }
+  ]
+}

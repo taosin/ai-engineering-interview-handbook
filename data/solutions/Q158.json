@@ -1,0 +1,23 @@
+{
+  "question_id": "Q158",
+  "title": "查找数组中的第 K 大元素，要求使用 O(N) 时间的解法。",
+  "updated": "2026-12-08",
+  "assumptions": "假设K从1开始，重复元素按出现次数参与排名；题目要求O(N)时需区分期望与最坏复杂度。",
+  "analysis": [
+    "随机Quickselect只有期望线性，严格最坏线性需BFPRT。",
+    "三路分区可避免大量重复元素导致退化，并明确目标排名所在区间。"
+  ],
+  "answer": "若接受期望 O(N)，随机枢轴快速选择最简洁；若要求最坏 O(N)，采用五元组中位数的BFPRT。下面给出后者的明确伪代码，内部r为从0开始的升序排名：\n\n```text\nselect(A, r):\n  若 len(A)<=5: return sort(A)[r]\n  按至多5个元素分组，每组排序取中位数，得到M\n  p = select(M, floor(len(M)/2))\n  L = A中小于p的元素; E = 等于p的元素; G = 大于p的元素\n  若 r < len(L): return select(L,r)\n  若 r < len(L)+len(E): return p\n  return select(G,r-len(L)-len(E))\n先验证 1<=K<=len(A)，返回 select(A,len(A)-K)\n```\n\n五元组中位数保证每次丢弃固定比例元素，递推为T(N)≤T(N/5)+T(7N/10+O(1))+O(N)，因此最坏 O(N)。此写法用额外列表，峰值辅助空间 O(N)；原地分区可降低额外空间但实现更复杂。全相等数组应一次分区即返回，非法K直接报错。",
+  "pitfalls": [
+    "把随机Quickselect的平均复杂度说成最坏保证。",
+    "忽略重复值，错误地把第K大当成第K个不同值。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "Stanford CS161 Median and Selection",
+      "url": "https://web.stanford.edu/class/archive/cs/cs161/cs161.1166/lectures/lecture4.pdf",
+      "supports": "课程讲义支持五元组中位数选择及最坏线性时间分析。"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "question_id": "Q077",
+  "title": "企业的数据库和业务各不相同，Data Agent怎样支持新企业接入？",
+  "updated": "2026-12-08",
+  "assumptions": "假设 Data Agent 以只读分析为主，不直接开放任意写 SQL。",
+  "analysis": [
+    "多企业接入应分离连接适配、业务语义和权限策略。",
+    "表结构可自动发现，指标含义仍需业务确认。"
+  ],
+  "answer": "将平台拆成数据库连接器、元数据目录、企业语义配置和查询执行层。新企业先配置凭据引用及网络连接，再同步 schema、主外键、字段说明和脱敏样例；业务负责人确认指标公式、时间口径、组织层级及可用 join 路径。连接器负责方言、分页和错误标准化，不能假设所有数据库都有相同 SQL 能力。\n\n查询前按租户和身份裁剪目录，生成 SQL 后做语法、表列权限、只读和成本检查，数据库账户自身也限制权限。设置超时、行数和扫描预算，执行结果保留口径及来源。接入验收使用企业自己的黄金问题和对账查询，检查租户隔离、歧义澄清及错误回退；不把“连通数据库”当作完成接入。",
+  "pitfalls": [
+    "把企业 ID 放进提示词就当作租户隔离。",
+    "仅靠字段名推断收入、订单量等业务指标。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "PostgreSQL: Transaction Isolation",
+      "url": "https://www.postgresql.org/docs/current/transaction-iso.html",
+      "supports": "数据库并发隔离与事务语义；唯一约束、条件提交和导入分批策略需要结合应用实现。"
+    },
+    {
+      "title": "JSON Schema: Understanding JSON Schema",
+      "url": "https://json-schema.org/understanding-json-schema/",
+      "supports": "结构化字段、类型、必填项和约束的表达机制；不能单靠结构校验证明业务事实正确。"
+    }
+  ]
+}

@@ -83,14 +83,14 @@ def render_curriculum(coverage, interviews, questions, learning, catalog, answer
     file = 'docs/coverage-matrix.md'
     lines = ['# 岗位与内容覆盖矩阵', '', f"核对日期：{coverage['updated']}。本表是编者准备规划，不是招聘要求调查、题目频率或能力评分。", '',
              '每个格子列出一组相关题作为检查入口，不表示它们涵盖模块全部知识。岗位选题与核心/拓展、目标难度均为编者判断；同一题可在多行出现，禁止相加当作独立题数。', '',
-             '“目标层次”描述应准备到的程度，不是给所有关联题批量标难度。题型缺口按这些题的现有主要题型核对；同题可能涉及多种能力，缺口不等于该领域全库没有类似内容。逐题解析数由答案文件关联计算，指南不自动折算为逐题解析。', '',
+             '“目标层次”描述应准备到的程度，不是给所有关联题批量标难度。题型缺口按这些题的现有主要题型核对；同题可能涉及多种能力，缺口不等于该领域全库没有类似内容。题号直达本地题面、分析与参考答案；深度解析数只统计另有完整展开、反例与练习的精选内容，指南不自动折算。', '',
              '| 目标层次 | 准备要求 |', '| --- | --- |']
     lines += [f'| {k} | {v} |' for k, v in coverage['levels'].items()]
     counts = Counter(q['question_type'] for q in questions)
     lines += ['', '## 当前全库分布', '', ' · '.join(f"{catalog['question_types'][k]} {counts[k]}" for k in catalog['question_types']), '',
-              f"来源归纳题 {len(questions)} 道；逐题解析 {len(answer_map)} 道。这些数目不表示完整度百分比或读者通过率。", '']
+              f"来源归纳题 {len(questions)} 道，均附本地题解；其中精选深度解析 {len(answer_map)} 道。这些数目不表示完整度百分比或读者通过率。", '']
     for role_id, role_name in roles.items():
-        lines += [f'<a id="{role_id}"></a>', f'## {role_name}', '', '| 模块 / 优先级 / 目标层次 | 题目与逐题解析 | 目标题型 / 当前缺口 | 实践入口 |', '| --- | --- | --- | --- |']
+        lines += [f'<a id="{role_id}"></a>', f'## {role_name}', '', '| 模块 / 优先级 / 目标层次 | 题目与深度解析 | 目标题型 / 当前缺口 | 实践入口 |', '| --- | --- | --- | --- |']
         items = [r for r in coverage['requirements'] if r['role_id'] == role_id]
         for item in items:
             qids = item['question_ids']
@@ -98,11 +98,11 @@ def render_curriculum(coverage, interviews, questions, learning, catalog, answer
             missing = [catalog['question_types'][k] for k in item['required_types'] if k not in present]
             answered = [q for q in qids if q in answer_map]
             links = ' · '.join(qlink(file, q) for q in qids) or '待补题干'
-            answer_links = ' · '.join(f"[{q} 解析](../learning/answers/{answer_map[q]['slug']}.md)" for q in answered) or '待补逐题解析'
+            answer_links = ' · '.join(f"[{q} 解析](../learning/answers/{answer_map[q]['slug']}.md)" for q in answered) or '已有本地题解，深度练习待扩展'
             practical = ' · '.join(llink(file, lid) + ('（有实现）' if lab_map[lid]['status'] == 'reference-implementation' else '（规范）') for lid in item['lab_ids']) or '尚无对应 L 实验'
             target_types = '、'.join(catalog['question_types'][k] for k in item['required_types'])
             type_status = '缺：' + '、'.join(missing) if missing else '所列主要题型已出现；仍需审查深度'
-            lines += [f"| {modules[item['module_id']]} / {item['priority']} / {item['target_level']} | {links}<br>解析 {len(answered)}/{len(qids)}：{answer_links} | {target_types}<br>{type_status} | {practical} |"]
+            lines += [f"| {modules[item['module_id']]} / {item['priority']} / {item['target_level']} | {links}<br>深度解析 {len(answered)}/{len(qids)}：{answer_links} | {target_types}<br>{type_status} | {practical} |"]
         lines += ['', '具体待补内容：', '']
         lines += [f"- **{modules[item['module_id']]}**：{item['gap']}" for item in items]
         lines += ['', f'[进入本岗位模拟面试](../interviews/{role_id}/candidate.md)', '']

@@ -1,0 +1,22 @@
+{
+  "question_id": "Q164",
+  "title": "求滑动窗口中的最大值；如果改为求第二大值，应怎样实现？",
+  "updated": "2026-12-08",
+  "assumptions": "窗口大小k满足1≤k≤N；第二大默认按出现次数排序，若要求第二个不同值需另定规则。",
+  "analysis": [
+    "最大值可丢弃被更大且更晚元素支配的候选，第二大不能沿用这一删除规则。",
+    "窗口滑动需按索引过期，避免重复值无法区分。"
+  ],
+  "answer": "最大值用单调递减双端队列，保存索引：\n\n```python\nfrom collections import deque\ndef window_max(a, k):\n    if not 1 <= k <= len(a): raise ValueError('invalid k')\n    q, out = deque(), []\n    for i, x in enumerate(a):\n        while q and q[0] <= i-k: q.popleft()\n        while q and a[q[-1]] <= x: q.pop()\n        q.append(i)\n        if i >= k-1: out.append(a[q[0]])\n    return out\n```\n\n每个索引入队、出队至多一次，时间 O(N)，辅助空间 O(k)，另有输出空间。第二大可用带重复计数的平衡搜索树：每步删除离窗值、插入新值，读取最大键及计数；最大键出现至少两次时第二大仍为它，否则取前驱。操作 O(log k)，总 O(N log k)，空间 O(k)。若求第二个不同值，则始终取最大键前驱，不存在时返回约定的空值。最大值队列删除的候选可能正是第二大，所以不能简单取队列第二项。",
+  "pitfalls": [
+    "把单调队列第二项当窗口第二大。",
+    "未明确[5,5,3]的第二大是5还是3。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "Python collections deque",
+      "url": "https://docs.python.org/3/library/collections.html#collections.deque"
+    }
+  ]
+}

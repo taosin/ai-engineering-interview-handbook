@@ -1,0 +1,22 @@
+{
+  "question_id": "Q150",
+  "title": "AI 生成的审查评测集可能漏题或错标，新发现 Issue 也可能不在标签集中。怎样补齐基准并确定准确率、召回率和 F1 的统计口径？",
+  "updated": "2026-12-08",
+  "assumptions": "假设评测对象是可独立确认的缺陷实例，模型生成标签只作为候选标注。",
+  "analysis": [
+    "标签不完备时，未命中的模型发现不能直接算误报。",
+    "必须固定匹配规则、统计单位和真值范围，F1才可解释。"
+  ],
+  "answer": "先由至少两位审查者独立核验候选缺陷，按触发条件、影响与修复位置合并重复项，分歧交第三方裁决；同时人工审查部分未被模型标注的代码，补足遗漏。将新发现而旧标签未覆盖的问题置于待裁决池，确认后更新基准版本并对全部参评系统统一重算，不能只奖励发现者。\n\n同一真实缺陷只允许一条预测匹配为TP，重复报告作为重复噪声单列或按预先声明规则计FP。错误发现为FP，基准中未检出的真实缺陷为FN；Precision=TP/(TP+FP)，Recall=TP/(TP+FN)，F1=2PR/(P+R)。零分母处理、严重性分层和宏微平均需提前固定。冻结测试集、隔离训练数据，并对未完全审计的仓库说明召回率仅针对已知标签。",
+  "pitfalls": [
+    "把所有未出现在旧标签里的发现都计为FP。",
+    "新补标签后只重算当前模型，导致比较口径不公平。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "scikit-learn Precision recall F-score",
+      "url": "https://scikit-learn.org/stable/modules/generated/sklearn.metrics.precision_recall_fscore_support.html"
+    }
+  ]
+}

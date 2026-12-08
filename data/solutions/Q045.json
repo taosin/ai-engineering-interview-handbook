@@ -1,0 +1,23 @@
+{
+  "question_id": "Q045",
+  "title": "实现最长递增子序列。",
+  "updated": "2026-12-08",
+  "assumptions": "求严格递增子序列长度；空输入返回 0，不要求返回具体序列。",
+  "analysis": [
+    "tails[i] 表示长度为 i+1 的递增子序列可能的最小尾值。",
+    "替换尾值保留未来扩展机会，不表示 tails 本身始终是原序列的一条合法子序列。"
+  ],
+  "answer": "遍历每个 x，用二分寻找 tails 中第一个大于等于 x 的位置；找到则替换，否则追加。相等值替换而不追加，保证严格递增。更小的尾值能接上至少同样多的后续元素，因此替换不会损失最优长度。\n\n```python\nfrom bisect import bisect_left\ndef lis_length(nums):\n    tails = []\n    for x in nums:\n        i = bisect_left(tails, x)\n        if i == len(tails):\n            tails.append(x)\n        else:\n            tails[i] = x\n    return len(tails)\n```\n\n时间 O(n log n)，额外空间 O(n)，不修改输入。若要求非递减子序列，需要用第一个严格大于 x 的位置，即 bisect_right。若要求实际序列，额外保存每个长度的末尾下标，以及每个元素的前驱下标，从最长末尾逆向还原；不能直接返回 tails。对空、全相等、降序以及含负数输入分别验证，面试时也可先解释 O(n²) 动态规划作为基线。",
+  "pitfalls": [
+    "使用 bisect_right 却声称求严格递增。",
+    "直接把 tails 作为最终子序列返回，忽略元素原顺序。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "Python: bisect",
+      "url": "https://docs.python.org/3/library/bisect.html",
+      "supports": "支持 bisect_left 与 bisect_right 的不同边界；LIS 正确性为本题推导。"
+    }
+  ]
+}

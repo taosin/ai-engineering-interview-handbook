@@ -1,0 +1,22 @@
+{
+  "question_id": "Q144",
+  "title": "把 Argo 工作流告警改为指标上报时，怎样定义失败计数、采集指标并验证告警准确率？",
+  "updated": "2026-12-08",
+  "assumptions": "假设原系统按工作流终态告警，需要改为Prometheus可采集指标；业务失败与节点重试失败分开定义。",
+  "analysis": [
+    "先固定计数事件和去重主键，避免一次工作流多个失败节点被重复算作多次业务失败。",
+    "Counter重置、重复事件和丢采集都可能造成告警偏差。"
+  ],
+  "answer": "定义workflow_completed_total{result,namespace,template}记录进入终态的工作流，result区分成功、失败、错误和取消；节点失败另设指标。以工作流UID和终态转换做幂等登记，不能每次轮询到失败状态就加一。不要把UID、错误全文放进指标标签，详细定位交给日志。\n\n采集器维护可恢复的处理游标或从权威事件存储重建计数，暴露Counter给Prometheus抓取；告警使用时间窗内increase或rate，并结合失败率、最小样本量和持续时间。构造成功、失败、节点重试成功、取消、控制器重启、重复事件等测试，对照工作流终态账本计算漏报与误报。还应单独监控采集器不可达和事件延迟，防止“没有指标”被误判为全成功。",
+  "pitfalls": [
+    "按失败节点数量衡量失败工作流数量。",
+    "将每个工作流ID作为标签导致高基数膨胀。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "Prometheus Metric types",
+      "url": "https://prometheus.io/docs/concepts/metric_types/"
+    }
+  ]
+}

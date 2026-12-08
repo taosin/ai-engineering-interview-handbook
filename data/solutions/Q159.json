@@ -1,0 +1,23 @@
+{
+  "question_id": "Q159",
+  "title": "用 AI 实现一个达到指定消费金额即可获得赠品的页面。",
+  "updated": "2026-12-08",
+  "assumptions": "题面未给金额阈值和赠品库存；示例设满100元可选一件赠品，金额统一使用整数分。",
+  "analysis": [
+    "页面展示规则与结算资格必须由同一业务定义支撑。",
+    "前端实时反馈不能替代服务端校验，优惠、退款和库存都会影响资格。"
+  ],
+  "answer": "先确认门槛按原价还是优惠后金额、运费是否计入、是否每单限一件及缺货规则。最小页面包含商品数量、计入金额、还差金额、赠品卡片和结算按钮；满足门槛显示可领取，跌破门槛自动取消赠品并提示原因。\n\n```javascript\nfunction giftState(items, threshold = 10000) {\n  const amount = items.reduce((s, x) => s + x.priceCents * x.qty, 0);\n  return { amount, eligible: amount >= threshold,\n           remaining: Math.max(0, threshold - amount) };\n}\n```\n\n这是O(N)计算、O(1)额外空间的展示逻辑，生产输入需校验非负整数。向AI提供规则、状态和验收例，再人工审查金额边界及无障碍交互。提交订单只传商品ID和数量，服务端重新计算价格、优惠和门槛，事务性锁定赠品库存并保存规则版本；重复点击使用幂等键。测试99.99、100.00、减购、优惠后不足、缺货及重复提交，不信任客户端传来的eligible。",
+  "pitfalls": [
+    "用浮点元比较门槛，出现精度误差。",
+    "只在浏览器限制赠品，直接调用接口可以绕过门槛。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "PostgreSQL Transaction Isolation",
+      "url": "https://www.postgresql.org/docs/18/transaction-iso.html",
+      "supports": "支持订单校验所依赖的事务并发机制；页面规则和代码为示例实现。"
+    }
+  ]
+}

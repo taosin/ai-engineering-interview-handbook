@@ -1,0 +1,28 @@
+{
+  "question_id": "Q101",
+  "title": "以低延迟为目标开放业务能力给 Agent 时，CLI、MCP 与 Skill 的接入和执行方式怎样选择？",
+  "updated": "2026-12-08",
+  "assumptions": "假设低延迟是目标之一，工具部署位置和安全边界尚未固定。",
+  "analysis": [
+    "CLI、MCP 与 Skill 不处于同一层，不能直接互相替代。",
+    "总延迟包含模型决策、加载、进程启动和实际业务调用。"
+  ],
+  "answer": "CLI 是命令执行入口，适合本地已有稳定工具和机器可读输出；要控制启动成本、参数转义、权限与返回体大小。MCP 是能力发现和调用协议，适合多客户端共享服务，可通过长连接或本地服务降低重复初始化；仍需测真实传输与服务开销。Skill 是操作知识与流程说明，可引导使用 CLI 或 MCP，本身不提供业务执行。\n\n先分解端到端延迟，减少不必要模型轮次，缓存稳定工具目录，合并可批量调用，避免每步重新读取长说明。若业务调用本来耗时很长，换协议通常收益有限。用同一任务比较冷启动、热路径 p95、错误率与维护成本；在权限可控且机器输出稳定时采用最短可靠路径，而非默认某一种接入永远最快。",
+  "pitfalls": [
+    "把 Skill 当作远程调用传输协议。",
+    "只测一次热调用，忽略发现工具和启动进程的成本。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "MCP: Architecture",
+      "url": "https://modelcontextprotocol.io/docs/learn/architecture",
+      "supports": "MCP 客户端、服务器与能力发现/调用的架构，不保证自动授权或更低延迟。"
+    },
+    {
+      "title": "Agent Skills: Overview",
+      "url": "https://agentskills.io/what-are-skills",
+      "supports": "Skill 的元数据、说明与资源按需加载机制；具体团队规则仍需自行验证。"
+    }
+  ]
+}

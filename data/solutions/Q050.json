@@ -1,0 +1,22 @@
+{
+  "question_id": "Q050",
+  "title": "LoRA 怎样更新模型参数？你会调整哪些超参数、选择哪些模块？",
+  "updated": "2026-12-08",
+  "assumptions": "假设对预训练线性层做 LoRA 微调，基础权重默认冻结。",
+  "analysis": [
+    "LoRA 限制增量权重为低秩矩阵乘积，减少可训练参数而非自动减少所有推理计算。",
+    "模块选择与秩共同影响容量、显存、效果和可合并性。"
+  ],
+  "answer": "对 W₀∈R^(d_out×d_in)，令 W=W₀+sBA，其中 A∈R^(r×d_in)、B∈R^(d_out×r)，通常 s=α/r；训练只更新 A、B，参数量由 d_out*d_in 降为 r*(d_in+d_out)。常见初始化让增量起始为零，使开始时保持基础模型行为；具体缩放和初始化以配置为准。\n\n调参关注 rank、alpha、dropout、学习率、batch、训练步数和 target_modules。可先对注意力投影做基线，再按验证结果扩展输出投影或 MLP，模块名称随架构变化，不能硬编码所有模型都叫 q_proj。秩太小可能欠拟合，过大增加成本且仍可能过拟合。按任务集评价效果与遗忘，保存基础模型版本和 adapter 配置；支持的条件下可合并权重部署，量化与合并则需重新验证数值误差。",
+  "pitfalls": [
+    "认为 LoRA 只训练 A 和 B 就不会过拟合。",
+    "套用其他架构的模块名，实际目标层根本未被注入。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "Hugging Face PEFT: LoRA",
+      "url": "https://huggingface.co/docs/peft/main/en/conceptual_guides/lora"
+    }
+  ]
+}

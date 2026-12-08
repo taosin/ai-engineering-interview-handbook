@@ -1,0 +1,23 @@
+{
+  "question_id": "Q067",
+  "title": "线上 JVM 出现高 CPU 或内存泄漏时如何排查？高 CPU 场景下，怎样从进程进一步定位问题线程？",
+  "updated": "2026-12-08",
+  "assumptions": "假设 Linux 上运行 HotSpot JVM，有进程诊断权限；命令随系统调整。",
+  "analysis": [
+    "高 CPU 要关联操作系统线程与 Java 栈，并多次采样。",
+    "内存增长可能来自堆、直接内存或线程栈，不等同于对象泄漏。"
+  ],
+  "answer": "先看 CPU、内存、GC、请求量和最近发布，保存时间窗口。高 CPU 用 top -H -p PID 或 pidstat -t 定位持续热点线程，将十进制 TID 转为十六进制，与 jcmd PID Thread.print 的 nid 对照；连续采样确认是忙循环、锁竞争、序列化还是 GC，必要时用 JFR 查看 CPU 和分配热点。单个瞬时线程栈不足以下结论。\n\n内存问题先区分 RSS 与 Java 堆，观察 GC 后存活量是否持续增长。堆嫌疑可比较类直方图，并在可承受暂停和磁盘空间下采集 heap dump，分析 dominator、GC roots 和异常持有链；堆稳定而 RSS 增长则查直接缓冲、线程数及已启用的 Native Memory Tracking。修复必须结合流量回放验证存活量和延迟，诊断产物含业务数据，应限制访问。",
+  "pitfalls": [
+    "把最高 CPU 的 Java 进程直接归因于死循环，忽略 GC。",
+    "未评估暂停和磁盘就在线生成大堆转储。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "Oracle: Troubleshooting Guide",
+      "url": "https://docs.oracle.com/en/java/javase/21/troubleshoot/",
+      "supports": "JVM 线程、内存及诊断工具的排查机制，实际根因需结合采样证据。"
+    }
+  ]
+}

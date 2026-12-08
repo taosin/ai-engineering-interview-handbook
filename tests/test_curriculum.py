@@ -63,7 +63,9 @@ class CurriculumTests(unittest.TestCase):
             for block in session['blocks']:
                 self.assertNotIn(block['follow_up'], candidate)
                 self.assertIn(block['follow_up'], reviewer)
-        self.assertIn('待补逐题解析', '\n'.join(views['docs/coverage-matrix.md']))
+        matrix = '\n'.join(views['docs/coverage-matrix.md'])
+        self.assertIn('已有本地题解，深度练习待扩展', matrix)
+        self.assertIn('均附本地题解；其中精选深度解析', matrix)
 
 
 if __name__ == '__main__':

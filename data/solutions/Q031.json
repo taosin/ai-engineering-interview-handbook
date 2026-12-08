@@ -1,0 +1,31 @@
+{
+  "question_id": "Q031",
+  "title": "SSE 与 WebSocket 如何选择？业务需要什么通信能力？",
+  "updated": "2026-12-08",
+  "assumptions": "假设浏览器需要接收实时事件；选择取决于是否有持续双向交互。",
+  "analysis": [
+    "SSE 是服务器向客户端的事件流，WebSocket 提供双向消息通道。",
+    "协议选择还受鉴权、代理超时、重连和消息可靠性影响。"
+  ],
+  "answer": "聊天 token 流、任务进度和通知主要是单向推送，客户端请求可走普通 HTTP，此时 SSE 简单且可利用事件 ID 恢复；如果使用浏览器原生 EventSource，要注意自定义请求头受限，鉴权需设计为安全 cookie 或其他适配方式。WebSocket 更适合频繁双向交互，例如协同编辑、语音控制和多人实时消息。\n\n两者都需要心跳、连接配额、代理配置、断线重连和背压。SSE 的自动重连不代表服务端自动拥有历史补发能力，必须保留事件并处理 Last-Event-ID；WebSocket 也要自己定义序号、确认和恢复协议。聊天展示数据可按序号去重，重要业务状态以持久化记录为准。先按交互模型选型，再测连接规模和延迟，不能仅因“实时”就默认 WebSocket。",
+  "pitfalls": [
+    "把 TCP 连接不断开当成业务消息不会丢。",
+    "推送过快且没有缓冲上限，慢客户端拖垮服务端。"
+  ],
+  "follow_up_answers": [
+    {
+      "question": "实时弹幕如何传播给其他用户，WebSocket在这条链路中怎样工作？",
+      "answer": "客户端用 WebSocket 向网关提交弹幕，服务端鉴权、限流、校验房间权限并分配消息 ID，再通过房间发布订阅或消息系统分发到其他网关，由其推送给本机连接。需要历史恢复时另做持久化与序号补拉；Pub/Sub 本身通常不提供离线可靠补发，客户端按 ID 去重。"
+    },
+    {
+      "question": "项目的WebSocket用在哪里，重新选型时怎样比较WebSocket和SSE？",
+      "answer": "没有项目细节时不编造使用位置。可以给出选型模板：若只有任务进度和模型 token 下行，优先评估 HTTP 提交加 SSE；若用户持续双向发送低延迟事件，则评估 WebSocket。比较连接规模、鉴权、代理兼容、重连、消息顺序和背压，并用真实负载测试，而不是只比较协议名字。"
+    }
+  ],
+  "references": [
+    {
+      "title": "MDN: Using server-sent events",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Server-sent_events/Using_server-sent_events"
+    }
+  ]
+}

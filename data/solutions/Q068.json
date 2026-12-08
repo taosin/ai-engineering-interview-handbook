@@ -1,0 +1,37 @@
+{
+  "question_id": "Q068",
+  "title": "Redis锁过期后被另一客户端取得，旧持有者如何避免误删新锁？",
+  "updated": "2026-12-08",
+  "assumptions": "以 Redis 单实例租约锁为基础说明；不假设它提供跨故障的强一致互斥。",
+  "analysis": [
+    "安全释放需要原子比较所有者身份并删除。",
+    "防误删与防止过期持有者继续写业务数据是两个问题。"
+  ],
+  "answer": "加锁使用 SET key random_token NX PX ttl，每次获取生成不可复用 token。释放在 Redis 内执行原子 Lua：只有 GET 值等于自己的 token 才 DEL，不能先 GET 再发 DEL，两条命令之间锁可能易主。续期同样必须校验 token 后原子延长 TTL。\n\n```lua\nif redis.call(\"get\", KEYS[1]) == ARGV[1] then\n  return redis.call(\"del\", KEYS[1])\nend\nreturn 0\n```\n\n但这只能阻止误删，无法阻止暂停后苏醒的旧客户端继续提交业务。关键资源应在数据库事务内校验版本或使用受资源端检查的单调 fencing token，拒绝旧代次写入；业务操作再配幂等键和唯一约束。TTL 不是完成承诺，续期失败应停止可取消工作，并对未知副作用做对账。",
+  "pitfalls": [
+    "锁值固定为 1 无法识别持有者。",
+    "认为自动续期能够覆盖进程长暂停、网络分区和异步复制故障。"
+  ],
+  "follow_up_answers": [
+    {
+      "question": "业务未完成但锁过期，或者Redis主从切换造成锁丢失时，应怎样处理？",
+      "answer": "先确定能否容忍短暂双持有者。续期降低正常长任务的超时概率，但故障切换和长暂停仍可能使租约失效；对资金或库存等写入，用数据库条件更新、唯一约束或资源端 fencing 拒绝陈旧写入，必要时选择满足一致性需求的协调系统，不能只延长 TTL。"
+    },
+    {
+      "question": "Redisson分布式锁的可重入能力怎样实现？",
+      "answer": "Redisson 的典型实现把客户端标识和线程标识作为持有者，在 Redis hash 中维护重入计数；同一持有者再次加锁递增，解锁递减，归零才删除并通知等待者。具体数据布局随版本查源码，跨线程不能随意释放；可重入不等于不会过期或不会丢锁。"
+    }
+  ],
+  "references": [
+    {
+      "title": "Redis: Distributed locks",
+      "url": "https://redis.io/docs/latest/develop/clients/patterns/distributed-locks/",
+      "supports": "随机持有者标识、原子比较删除及租约失效边界，不保证外部资源自动获得强一致互斥。"
+    },
+    {
+      "title": "Redisson: Locks and synchronizers",
+      "url": "https://redisson.pro/docs/data-and-services/locks-and-synchronizers/",
+      "supports": "Redisson 可重入锁、持有线程约束和 watchdog；续期不能替代业务侧一致性保证。"
+    }
+  ]
+}

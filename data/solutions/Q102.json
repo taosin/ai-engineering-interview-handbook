@@ -1,0 +1,28 @@
+{
+  "question_id": "Q102",
+  "title": "Prompt Caching 与 KV Cache 分别指什么？",
+  "updated": "2026-12-08",
+  "assumptions": "区分服务商暴露的提示缓存机制与推理运行时的注意力缓存。",
+  "analysis": [
+    "Prompt Caching 是产品/API 层的复用机制，KV Cache 是推理内部状态。",
+    "命中条件和收益因服务商与模型而异。"
+  ],
+  "answer": "KV Cache 保存先前 token 在各层注意力中的 key/value，生成后续 token 时避免重复计算已有前缀；它占用显存或其他缓存内存，影响并发容量。Prompt Caching 通常利用相同输入前缀的可复用计算来减少预填充成本或延迟，可能在底层复用 KV，但 API 使用者看到的是服务的命中规则与计费统计。\n\n应用应把稳定系统提示、工具定义等放在前部，动态用户内容放后部，保持序列化顺序稳定；不要为命中缓存混入跨租户敏感数据。缓存不是保存最终答案，输入相似也不保证命中。分别观测缓存输入 token、首 token 延迟和费用，关注版本、有效期与最小长度约束；具体条件查看所用服务，不把一家平台的规则泛化到全部模型。",
+  "pitfalls": [
+    "把 KV Cache 当成聊天记忆或向量数据库。",
+    "认为缓存命中就不再执行解码，输出延迟一定为零。"
+  ],
+  "follow_up_answers": [
+    {
+      "question": "如何提升模型缓存命中率，Spring AI 应用侧需要怎样配合？",
+      "answer": "Spring AI 应用侧应保持稳定前缀、工具顺序和结构化参数序列化，避免在开头加入每次变化的时间戳；按模型提供方支持传递缓存相关参数并读取 usage。框架层响应缓存与服务商 Prompt Caching 分开统计，具体适配能力按项目使用版本验证，不假设默认自动开启。"
+    }
+  ],
+  "references": [
+    {
+      "title": "OpenAI: Prompt caching",
+      "url": "https://platform.openai.com/docs/guides/prompt-caching",
+      "supports": "服务商提示前缀缓存的机制与应用组织方式；不可推广为所有提供商的统一规则。"
+    }
+  ]
+}

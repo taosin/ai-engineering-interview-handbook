@@ -1,0 +1,28 @@
+{
+  "question_id": "Q114",
+  "title": "大模型服务怎样弹性扩容并跨分片迁移请求？KV Cache 为什么会影响迁移？",
+  "updated": "2026-12-08",
+  "assumptions": "讨论推理服务的一般机制，具体迁移能力取决于使用的引擎和硬件。",
+  "analysis": [
+    "扩容不仅需要启动副本，还涉及权重加载、预热和调度。",
+    "正在解码的请求带有巨大状态，不能像无状态 HTTP 任意搬迁。"
+  ],
+  "answer": "调度器结合等待队列、活动序列、KV 使用率和预填充/解码负载扩容，不能只看 GPU 利用率。新副本加载权重并预热后再接流量，缩容优先 drain，不接新请求但让已有请求完成。跨分片部署还需考虑 tensor/pipeline parallel 的通信拓扑，副本数与模型分片数不是同一概念。\n\n在途请求的 KV Cache 与模型版本、token 序列、并行布局和位置状态有关，迁移需同步这些状态、生成游标及随机采样状态；大量 KV 传输会消耗带宽并增加停顿。另一路径是到新实例重算前缀，但也消耗算力且需避免重复输出。通常优先迁移待调度请求，把在途迁移留给引擎确实支持的场景，用端到端 p99 和恢复一致性验证，不能假设任意实例间都可零成本迁移。",
+  "pitfalls": [
+    "把模型权重共享误认为 KV 也能自动共享。",
+    "扩容指标只有平均 QPS，忽略不同请求长度导致的显存压力。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "vLLM: Parallelism and scaling",
+      "url": "https://docs.vllm.ai/en/latest/serving/parallelism_scaling/",
+      "supports": "张量并行、流水线并行及分布式部署约束；不据此承诺任意请求可在线迁移。"
+    },
+    {
+      "title": "vLLM: Disaggregated prefilling",
+      "url": "https://docs.vllm.ai/en/latest/features/disagg_prefill/",
+      "supports": "预填充与解码分离时涉及 KV 传输；一般故障恢复和调度策略为题解设计建议。"
+    }
+  ]
+}

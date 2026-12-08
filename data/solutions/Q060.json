@@ -1,0 +1,22 @@
+{
+  "question_id": "Q060",
+  "title": "在亿级流水表中查询最近一天的数据，你会如何优化？",
+  "updated": "2026-12-08",
+  "assumptions": "假设流水按时间追加，具体数据库、最近一天行数及返回字段未指定。",
+  "analysis": [
+    "亿级总量不等于一次查询必然慢；过滤选择性、访问行数和返回量才决定成本。",
+    "最近一天本身可能有千万行，索引不能消除传输和聚合成本。"
+  ],
+  "answer": "先明确最近 24 小时还是自然日，使用统一时区的半开区间 created_at>=start AND created_at<end，避免对列套 DATE 函数使普通索引难用。检查 EXPLAIN ANALYZE、实际扫描行数、排序、回表、I/O 和统计信息。若有租户等值条件，考虑 (tenant_id, created_at, id) 复合索引；全局时间查询则评估时间索引、按时间分区和适合有序追加数据的 BRIN。\n\n列表只取必要字段，按 (created_at,id) 做游标分页，避免巨大 offset；确保分区裁剪实际生效。统计报表可采用增量汇总或离线计算，批量导出走异步任务与流式读取，不能企图一页返回所有明细。索引和分区会增加写入及维护成本，优化后同时测写吞吐、查询 p95 与计划稳定性。",
+  "pitfalls": [
+    "WHERE DATE(created_at)=... 却没有对应表达式索引。",
+    "加了索引就忽略最近一天结果集本身过大。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "PostgreSQL: Multicolumn indexes",
+      "url": "https://www.postgresql.org/docs/18/indexes-multicolumn.html"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "question_id": "Q157",
+  "title": "异步线程池怎样透传请求上下文，执行完后怎样清理以防上下文串用？",
+  "updated": "2026-12-08",
+  "assumptions": "以Java线程池复用worker为例，需要透传日志、Trace或租户上下文，但不复制长期有效的敏感凭据。",
+  "analysis": [
+    "ThreadLocal属于线程，异步任务可能在另一条被重复使用的线程运行。",
+    "上下文传播需要提交时捕获、执行时安装、finally恢复三个步骤。"
+  ],
+  "answer": "提交任务时复制所需上下文快照，包装Runnable或Callable；执行前保存worker原上下文并安装快照，执行后在finally中恢复原值或remove。复制不可变值，避免请求线程继续修改同一Map导致竞态。异常、取消以及CallerRunsPolicy在提交线程运行时也必须正确清理，因此优先恢复原上下文而非一律清空。\n\nTrace可使用OpenTelemetry的Context包装器，日志MDC和业务租户字段也要遵循同样生命周期；不要把数据库连接或完整HTTP请求对象跨线程保留。InheritableThreadLocal只在线程创建时继承，不能可靠支持池化任务。测试单线程池连续执行不同租户、任务抛异常和嵌套提交，确认日志归属与权限检查不会串用，并限制快照大小避免延长对象存活。",
+  "pitfalls": [
+    "认为InheritableThreadLocal会在每次提交时更新。",
+    "只在成功返回后清理，异常任务留下上一个用户上下文。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "OpenTelemetry Context propagation",
+      "url": "https://opentelemetry.io/docs/concepts/context-propagation/"
+    }
+  ]
+}

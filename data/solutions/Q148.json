@@ -1,0 +1,22 @@
+{
+  "question_id": "Q148",
+  "title": "数千 GPU 训练被某个慢节点拖累时，怎样定位异常节点并设计硬件指标采集架构？",
+  "updated": "2026-12-08",
+  "assumptions": "假设同步分布式训练中一个rank延迟会拖慢整步，具体硬件厂商与通信库需现场核对。",
+  "analysis": [
+    "先区分计算慢、数据加载慢和集合通信等待，等待最长的节点未必是根因。",
+    "指标采集既要足够细，也不能给数千GPU引入高基数和高开销。"
+  ],
+  "answer": "从训练step耗时分解forward、backward、optimizer、数据读取及collective，按rank比较时间分布；结合通信时间线确定谁最晚进入同步点。再关联GPU利用率、显存、温度、功耗、降频、ECC、PCIe/NVLink、网卡重传、CPU和磁盘吞吐，避免把等待其他rank的低GPU利用率直接认作坏卡。\n\n节点代理采集硬件指标，分层汇聚并按集群、节点、GPU和作业关联；常态低频采样，异常窗口临时加密采样并保留短期细粒度数据。用同配置节点和同一作业历史作基线，检查拓扑与数据分片差异。通过交换rank或隔离节点做受控验证，再决定降级、迁移或维修；告警记录证据和影响范围，不能仅看一个阈值自动下线大批设备。",
+  "pitfalls": [
+    "只按GPU利用率最低挑坏节点。",
+    "给每个step生成永久指标标签，导致遥测系统自身过载。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "NVIDIA DCGM Exporter",
+      "url": "https://docs.nvidia.com/datacenter/dcgm/latest/gpu-telemetry/dcgm-exporter.html"
+    }
+  ]
+}

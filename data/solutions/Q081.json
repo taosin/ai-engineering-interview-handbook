@@ -1,0 +1,28 @@
+{
+  "question_id": "Q081",
+  "title": "可调用工具从十来个增长到上千个后，如何保持工具选择的准确性？",
+  "updated": "2026-12-08",
+  "assumptions": "假设存在上千个工具，但每次任务只需要少数能力。",
+  "analysis": [
+    "候选召回与最终选择是不同阶段，应分别评价。",
+    "工具规模变大也增加同名歧义、权限和上下文成本。"
+  ],
+  "answer": "先建工具目录，记录能力描述、输入输出 schema、适用与不适用场景、权限和版本；按业务域、实体和动作分类，先做权限过滤，再通过关键词加语义检索召回少量候选，由重排和模型选择。需要时逐步加载详细 schema，而不是把千个定义塞进每轮上下文。\n\n工具选择错误要能纠正：参数校验失败返回结构化原因，候选不足时允许一次扩展检索，重复失败则澄清或停止。把相似工具整理成明确边界，避免“search1/search2”式命名。评测候选 recall@k、最终工具准确率、参数正确率和端到端成功率，分别定位目录遗漏、召回失败和决策失误；最终执行权限仍由程序检查。",
+  "pitfalls": [
+    "只优化最终分类，真实工具根本没进候选集。",
+    "把全部工具暴露给无权使用的用户，再指望模型自律。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "MCP: Architecture",
+      "url": "https://modelcontextprotocol.io/docs/learn/architecture",
+      "supports": "MCP 客户端、服务器与能力发现/调用的架构，不保证自动授权或更低延迟。"
+    },
+    {
+      "title": "JSON Schema: Understanding JSON Schema",
+      "url": "https://json-schema.org/understanding-json-schema/",
+      "supports": "结构化字段、类型、必填项和约束的表达机制；不能单靠结构校验证明业务事实正确。"
+    }
+  ]
+}

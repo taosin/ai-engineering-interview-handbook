@@ -4,11 +4,11 @@
 
 ## 内容修改
 
-只修改 `data/questions.json`、`data/sources.json` 和 `data/catalog.json` 中的题目、来源与导航定义。生成文件开头有提示，不要直接手工修改。
+题目、来源与导航定义编辑 `data/questions.json`、`data/sources.json` 和 `data/catalog.json`；每题答案编辑 `data/solutions/Qxxx.json`。生成文件开头有提示，不要直接手工修改。
 
 1. 在 `sources.json` 添加来源，使用新的 S 编号；填写原始链接、标题、日期口径、年份依据和读取位置。
 2. 在 `questions.json` 添加归纳问题，使用新的 Q 编号；设置主题、主要题型、逐题岗位标签和每源定位。
-3. 如果只是相邻问法，在已有题目增加 `follow_ups`，给出来源与定位；不重复计数。
+3. 同时添加 `data/solutions/Qxxx.json`，写明必要假设、具体分析、完整参考答案、易错点和官方机制资料，生成独立 `questions/by-id/Qxxx.md`。不能只贴外站链接或要求读者登录后看答案。编码题附代码或明确伪代码、复杂度与边界输入；项目题提供组织方法和明确标注的示例，不捏造个人经历。如果只是相邻问法，在已有题目增加 `follow_ups` 并同步补 `follow_up_answers`；不重复计数。
 4. 如果调整导航，修改 `catalog.json`。保留已有题号；移动题目时在原文件保存兼容锚点。
 5. 在 `CHANGELOG.md` 说明变化并运行下面的检查。
 
@@ -18,7 +18,7 @@ python3 scripts/validate.py
 python3 scripts/build.py --check
 ```
 
-需要 Python 3.10+，无需安装第三方依赖。GitHub Actions 会校验来源引用、分类、岗位路线、相对链接和生成内容一致性。校验不替代人工阅读原帖，也不会自动证明引用内容正确。
+需要 Python 3.10+，无需安装第三方依赖。GitHub Actions 会校验题面与答案一一对应、已有追问均附解答、来源引用、分类、岗位路线、相对链接和生成内容一致性。新增题目或追问缺少答案时构建失败。结构校验不替代人工阅读原帖或审校答案，也不会自动证明引用内容正确。
 
 ## 来源要求
 
@@ -64,7 +64,7 @@ python3 scripts/build.py --check
 
 ## 逐题解析、覆盖与模拟面试
 
-- 逐题解析编辑 data/answers.json；先核对原 Q 题干，再独立写短答、展开、追问、反例、判据与练习。不能把原创追问回填为原帖实问。
+- 全量本地题解编辑 `data/solutions/Qxxx.json`；其题面来自 `questions.json`，题目条件缺失时明确说明编者采用的假设。深度解析继续编辑 `data/answers.json`，另含展开、追问、反例、判据与练习。两类答案都不能冒充面试官标准答案，也不能把原创追问回填为原帖实问。
 - 技术依据使用原始论文或官方文档，给出精确支持范围与实际检查日期；允许满足约束的替代方案，不强制唯一技术栈。
 - 覆盖矩阵编辑 data/coverage.json；显式保留未补内容，核心/拓展与目标难度说明为编者建议。题目数不代表完整度。
 - 模拟面试编辑 data/interviews.json；候选页必须自带必要输入，不能要求先读含答案的材料才能作答。给出时间、产物、边界与原始观察。

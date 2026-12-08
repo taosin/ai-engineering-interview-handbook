@@ -1,0 +1,22 @@
+{
+  "question_id": "Q145",
+  "title": "容器与虚拟机的隔离有什么区别？容器内程序可能污染宿主机配置时，怎样加强隔离？",
+  "updated": "2026-12-08",
+  "assumptions": "假设要运行可能修改系统配置的程序，不把容器默认配置视为充分安全边界。",
+  "analysis": [
+    "容器共享宿主内核，虚拟机有独立客户机内核，这是隔离风险的核心差异。",
+    "实际风险还来自挂载、特权和凭据暴露，不能仅比较启动速度。"
+  ],
+  "answer": "容器用namespace隔离视图、cgroup限制资源，但系统调用仍进入宿主内核；虚拟机通过虚拟硬件运行独立内核，通常提供更强隔离，代价是资源和启动开销。若程序需要安装运行时、改网络或执行未知代码，可优先放进临时虚拟机或microVM，完成后销毁。\n\n容器方案需取消privileged、按需保留最少capability、非root运行、只读根文件系统，限制seccomp和AppArmor/SELinux策略，并禁止挂载宿主根目录及容器运行时socket。写入范围限定在专用卷，网络和凭据按需授权。即使使用VM，也要限制共享目录和管理通道；用污染配置、越界写入及资源耗尽测试验证隔离，再检查宿主状态是否保持不变。",
+  "pitfalls": [
+    "把容器内root简单等同于完全隔离的虚拟机root。",
+    "挂载Docker socket后仍声称容器没有宿主控制能力。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "Kubernetes Security",
+      "url": "https://kubernetes.io/docs/concepts/security/"
+    }
+  ]
+}

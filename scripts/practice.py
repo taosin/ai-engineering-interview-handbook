@@ -27,6 +27,7 @@ def main():
     print(f'选中 {len(selected)} 道题。题型与岗位标签为编者建议。')
     for q in selected:
         print(f"\n{q['id']} [{cat['question_types'][q['question_type']]}] {q['question']}")
+        print(f"本地题面与答案：questions/by-id/{q['id']}.md")
         print('来源：'+', '.join(q['source_ids'])+'；详见 SOURCES.md')
 
 if __name__=='__main__':main()

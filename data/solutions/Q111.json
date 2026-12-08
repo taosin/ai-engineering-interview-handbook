@@ -1,0 +1,23 @@
+{
+  "question_id": "Q111",
+  "title": "在给定的 Python 工程中实现一个最小 Agent：接收问题，并调用另一个文件中提供的 LLM 函数；该 LLM 可使用工具。",
+  "updated": "2026-12-08",
+  "assumptions": "题面没有给工程文件；示例假定 llm.py 导出 llm(messages, tools)，返回统一字典协议，工具仅开放纯函数 add。",
+  "analysis": [
+    "最小 Agent 必须把工具请求与工具结果关联后再调用模型。",
+    "循环上限、输入校验和工具白名单比框架选择更关键。"
+  ],
+  "answer": "先用适配器将已有 LLM 函数的返回值统一为 content 和 tool_calls。下面给出可运行的核心循环，生产调用还需为模型和工具设置独立超时；示例不包含外部写操作，因此不涉及持久幂等账本。\n\n```python\nfrom llm import llm\n\nTOOLS = [{\"name\": \"add\", \"parameters\": {\n    \"type\": \"object\",\n    \"properties\": {\"a\": {\"type\": \"number\"}, \"b\": {\"type\": \"number\"}},\n    \"required\": [\"a\", \"b\"], \"additionalProperties\": False}}]\n\ndef run(question, max_rounds=6):\n    if not isinstance(question, str) or not question.strip():\n        raise ValueError(\"empty question\")\n    messages = [{\"role\": \"user\", \"content\": question}]\n    seen = set()\n    for _ in range(max_rounds):\n        reply = llm(messages, TOOLS)\n        calls = reply.get(\"tool_calls\", [])\n        messages.append({\"role\": \"assistant\", **reply})\n        if not calls:\n            return reply.get(\"content\", \"\")\n        if len(calls) > 8:\n            raise ValueError(\"too many tool calls\")\n        for call in calls:\n            cid = call[\"id\"]\n            if cid in seen:\n                raise ValueError(\"duplicate call id\")\n            seen.add(cid)\n            args = call.get(\"arguments\", {})\n            valid = (call.get(\"name\") == \"add\"\n                     and isinstance(args, dict)\n                     and set(args) == {\"a\", \"b\"}\n                     and all(type(v) in (int, float) for v in args.values()))\n            result = str(args[\"a\"] + args[\"b\"]) if valid else \"ERROR: invalid tool or arguments\"\n            messages.append({\"role\": \"tool\", \"tool_call_id\": cid, \"content\": result})\n    raise RuntimeError(\"step budget exhausted\")\n```\n\n不使用 eval 或动态导入模型指定的函数。设轮数 R、每轮至多 K 个工具、历史总长度 L，循环管理 O(RK)，消息存储 O(L)；若每轮重发完整历史，累计传输成本可随轮数平方增长，真实延迟由模型与工具决定。协议格式需按实际提供函数适配。",
+  "pitfalls": [
+    "只执行工具并直接返回结果，遗漏模型根据观察生成最终答案。",
+    "允许模型给出任意 Python 函数名或无限调用工具。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "OpenAI: Function calling",
+      "url": "https://developers.openai.com/api/docs/guides/function-calling",
+      "supports": "模型提出工具调用、应用执行、工具结果回传后继续生成的循环；代码中的字典协议为自定义适配约定。"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "question_id": "Q103",
+  "title": "怎样定义领域本体与Action，并在存量系统中权衡领域建模和直接用CLI加Skill开放能力？",
+  "updated": "2026-12-08",
+  "assumptions": "题面未给行业；以订单系统为领域建模示例。",
+  "analysis": [
+    "本体刻画对象和关系，Action 刻画受约束的状态变化。",
+    "是否建模取决于跨系统语义复用价值及迁移成本。"
+  ],
+  "answer": "领域本体可以定义订单、客户、商品等实体及关联，并明确字段含义、身份与生命周期；Action 如取消订单，包含输入、权限、前置条件、状态变化和后置条件。模型基于这些语义提出动作，应用服务校验后执行，而不是直接修改任意表字段。\n\n存量系统已有稳定接口时，可先以 CLI 加 Skill 暴露查询和有限操作，把规则留在原业务服务；不要为了接 Agent 全面重建数据模型。当多个工具对同一对象含义不同、跨系统编排频繁或权限难统一时，再抽取高价值的语义层和 Action 契约。用一个业务闭环逐步验证，保留旧接口兼容和对账，避免把本体做成庞大但没人维护的术语图。",
+  "pitfalls": [
+    "只给表和字段改名就宣称完成领域建模。",
+    "让 Action 绕过存量服务的事务、权限和状态检查。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "JSON Schema: Understanding JSON Schema",
+      "url": "https://json-schema.org/understanding-json-schema/",
+      "supports": "结构化字段、类型、必填项和约束的表达机制；不能单靠结构校验证明业务事实正确。"
+    },
+    {
+      "title": "MCP: Architecture",
+      "url": "https://modelcontextprotocol.io/docs/learn/architecture",
+      "supports": "MCP 客户端、服务器与能力发现/调用的架构，不保证自动授权或更低延迟。"
+    }
+  ]
+}

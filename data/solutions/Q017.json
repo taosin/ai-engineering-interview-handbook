@@ -1,0 +1,22 @@
+{
+  "question_id": "Q017",
+  "title": "如何适配 stdio、SSE 和 Streamable HTTP 等通信方式？",
+  "updated": "2026-12-08",
+  "assumptions": "按已发布的 2025-11-25 传输规范讨论；旧 HTTP+SSE 仅作为兼容路径。",
+  "analysis": [
+    "传输适配不应改变业务工具语义，但生命周期和连接管理不同。",
+    "不能把普通网页 SSE 接口直接当作完整 MCP 会话。"
+  ],
+  "answer": "stdio 适合本机子进程：客户端负责启动、退出、超时及管道读写，标准输出只写协议消息，日志走标准错误，避免污染 JSON-RPC。远程连接优先采用 Streamable HTTP：客户端向统一端点 POST 消息，服务端可返回 JSON 或 SSE 流，并按实现处理会话 ID、协议版本和可选的服务端事件连接。\n\n旧 HTTP+SSE 实现通常具有独立事件流与消息提交端点，应通过单独适配器支持并限定兼容范围，不假设所有远端都采用该模式。统一接口向上提供请求 ID、取消、错误和超时；向下分别实现认证、断线和资源清理。重连后先判断会话是否仍有效以及操作是否已完成，写工具不能因为网络断开就无条件重放；远程端点还需验证 Origin 和访问身份。",
+  "pitfalls": [
+    "把业务日志写到 stdio 的 stdout 导致解析失败。",
+    "连接重建后盲目重发有副作用的调用。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "MCP: Transports",
+      "url": "https://modelcontextprotocol.io/specification/2025-11-25/basic/transports"
+    }
+  ]
+}

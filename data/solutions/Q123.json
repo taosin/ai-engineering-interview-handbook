@@ -1,0 +1,23 @@
+{
+  "question_id": "Q123",
+  "title": "一个数组包含 10^5 个带颜色编号的球，每次可消除三个同色球，并可补充任意颜色的球参与后续消除。要消除全部球，最少需要补充多少个球？",
+  "updated": "2026-12-08",
+  "assumptions": "假设可以任选三个同色球消除，不要求位置相邻；补入的球也必须最终全部消除。若题意限制相邻，需另行求解。",
+  "analysis": [
+    "每种颜色独立保持数量模3的不变量，消除顺序不影响答案。",
+    "先证明每种颜色必须补到3的倍数，再构造分组消除达到下界。"
+  ],
+  "answer": "设颜色 c 出现 n_c 次，补入 x_c 个，则 n_c+x_c 必须被3整除。最小非负解为 `(3-n_c%3)%3`，对全部颜色求和就是答案。余数为0、1、2时分别补0、2、1个，不能将不同颜色的余数相互抵消。例如计数为4和5时需要2+1=3个。\n\n```python\nfrom collections import Counter\ndef min_added(colors):\n    return sum((-count) % 3 for count in Counter(colors).values())\n```\n\n哈希计数期望时间 O(N)，空间 O(C)，C为颜色种类数；无需排序，也无需模拟每次删除。空数组返回0。所有球同色时只看总数余数，全部颜色不同则补2N个。下界来自每色的同余约束，上界来自补齐后逐色分组三个，因此不是仅凭直觉的贪心。",
+  "pitfalls": [
+    "仅用总球数模3会忽略颜色约束。",
+    "把可任选消除误读成相邻三消，算法会回答另一道题。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "Python collections.Counter",
+      "url": "https://docs.python.org/3/library/collections.html#collections.Counter",
+      "supports": "支持按颜色频次统计的数据结构；模3最优性证明为本题原创推导。"
+    }
+  ]
+}

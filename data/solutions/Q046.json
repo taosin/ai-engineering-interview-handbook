@@ -1,0 +1,23 @@
+{
+  "question_id": "Q046",
+  "title": "用数组实现映射结构，解释冲突与扩容。",
+  "updated": "2026-12-08",
+  "assumptions": "键可哈希且哈希稳定；使用数组桶加拉链解决冲突，以下给出明确伪代码。",
+  "analysis": [
+    "数组下标由哈希决定，但键相等仍需单独比较。",
+    "扩容后桶下标变化，必须重哈希而不是仅复制旧数组。"
+  ],
+  "answer": "维护长度 m 的桶数组，每桶存 (key,value) 列表，初始 m 为正数。伪代码：\n\n```text\nget(k):\n  b = buckets[hash(k) mod m]\n  for (key,value) in b: if key == k: return value\n  raise MissingKey\nput(k,v):\n  b = buckets[hash(k) mod m]\n  if b has equal key: replace its value; return\n  append (k,v) to b; size += 1\n  if size > 0.75*m:\n    old = buckets; m *= 2; buckets = m empty lists\n    for every (k,v) in old:\n      append to buckets[hash(k) mod m]\ndelete(k):\n  find equal key in its bucket; remove; size -= 1\n  if absent: raise MissingKey\n```\n\n均匀哈希假设下查找、删除平均 O(1)，插入摊还 O(1)，一次扩容 O(n+m)，空间 O(n+m)。最坏所有键冲突时单次操作 O(n)。扩容时不要再次计入 size，也不要调用会递归触发扩容的公共 put。多线程需要锁保护桶结构和扩容，分段锁方案还必须协调全表迁移。",
+  "pitfalls": [
+    "只比较 hash 值，碰撞时覆盖不同的键。",
+    "扩容复制原桶位置，查询用新模数后找不到旧元素。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "Python: hashable",
+      "url": "https://docs.python.org/3/glossary.html#term-hashable",
+      "supports": "支持哈希稳定及相等键哈希一致的约束；桶数组和扩容为本题伪代码设计。"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "question_id": "Q035",
+  "title": "多个请求同时修改同一业务状态，怎样保证判断与更新的一致性？",
+  "updated": "2026-12-08",
+  "assumptions": "假设多个请求修改同一库存或状态，数据库支持事务和唯一约束。",
+  "analysis": [
+    "先读后写分成两步会产生竞争，业务不变量必须落到原子操作。",
+    "锁只解决受保护范围内的并发，不能替代数据库最终约束。"
+  ],
+  "answer": "简单库存扣减可以执行 UPDATE stock SET remaining=remaining-1 WHERE id=? AND remaining>0，并检查受影响行数；同一用户只能领取一次，则在领取表建立 campaign_id+user_id 唯一约束，并让领取记录和库存更新处于同一事务。失败回滚整个事务，不能先扣库存再独立写领取记录。\n\n复杂多行判断可用 SELECT FOR UPDATE 或可串行化事务，并处理死锁与序列化失败的有限重试。乐观锁适用于冲突较低场景：带 version 条件更新，失败后重读。若使用 Redis Lua 原子检查与预扣，原子性仅在 Redis 内，仍需持久化、对账和幂等落库。选择方案时先明确一致性边界、吞吐和故障恢复要求，避免只比较锁速度。",
+  "pitfalls": [
+    "在事务外先查剩余量再无条件减一。",
+    "锁过期后旧持有者仍写入，没有版本或 fencing 保护。"
+  ],
+  "follow_up_answers": [
+    {
+      "question": "同一用户并发领取优惠券时，如何避免重复领取和超卖，为什么调整分布式锁与Lua方案？",
+      "answer": "最终约束可放在 MySQL：活动与用户唯一索引防重复，带剩余库存条件的原子更新防超卖，并同事务提交。Redis Lua 可原子判断领取资格并预扣，降低热点数据库压力；分布式锁涉及租期、续期和旧持有者写入问题。切换方案必须说明吞吐瓶颈和故障模型，Lua 不会自动让 Redis 与 MySQL 跨库原子一致。"
+    }
+  ],
+  "references": [
+    {
+      "title": "PostgreSQL: Transaction isolation",
+      "url": "https://www.postgresql.org/docs/18/transaction-iso.html"
+    }
+  ]
+}

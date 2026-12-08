@@ -1,0 +1,27 @@
+{
+  "question_id": "Q146",
+  "title": "由 DaemonSet 中的系统代理安装容器运行时，怎样保证执行可靠，并控制常驻特权容器的攻击风险？",
+  "updated": "2026-12-08",
+  "assumptions": "DaemonSet只能在已有可运行容器的基础运行时的节点上启动，本方案适用于升级、修复或安装另一运行时；从零安装唯一运行时必须使用节点镜像、cloud-init或主机安装器。",
+  "analysis": [
+    "安装可靠性依赖幂等状态机与健康验证，不能仅靠脚本退出码。",
+    "常驻特权代理会扩大攻击面，应缩小授权时间、对象及操作集合。"
+  ],
+  "answer": "先明确自举边界：没有容器运行时就无法启动DaemonSet，首次安装不能依赖它。已有基础运行时后，才可用节点代理完成另一运行时安装或受控升级。\n\n先将安装写成版本化状态机：探测已有版本、校验包签名、检查磁盘与系统兼容、安装、启动、验证CRI接口、标记节点就绪。每一步可重试且保留检查点，升级失败能回退；滚动批次限制不可用节点数，避免同时破坏整集群。依赖清单和校验和随安装版本固定，日志回传但不包含密钥。\n\n若必须使用DaemonSet，控制面只下发签名的声明式任务，代理不接受任意shell。最小RBAC、专用ServiceAccount、网络白名单、受限hostPath及短期凭据共同限制权限。能在安装后退出或降权就不要永久保留特权进程；额外记录谁授权、安装何版本及结果。节点失联和半安装状态由控制器对账，不能盲目再次覆盖。",
+  "pitfalls": [
+    "只看Pod Running就认为容器运行时可用。",
+    "特权代理允许任意远程命令并长期持有集群管理员凭据。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "Kubernetes Security",
+      "url": "https://kubernetes.io/docs/concepts/security/"
+    },
+    {
+      "title": "Kubernetes Container runtimes",
+      "url": "https://kubernetes.io/docs/setup/production-environment/container-runtimes/",
+      "supports": "Kubernetes节点运行Pod需要容器运行时；因此DaemonSet不能凭空引导其自身所需的唯一运行时。"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "question_id": "Q109",
+  "title": "React Native Web 页面适配遇到过什么问题？怎样支持从站外页面拉起客户端？",
+  "updated": "2026-12-08",
+  "assumptions": "没有给出真实项目经历，以下是常见问题排查方案而非个人经历陈述。",
+  "analysis": [
+    "Web 适配要处理浏览器语义与原生布局的差异。",
+    "拉起客户端依赖平台链接配置，不能仅靠一个自定义 scheme。"
+  ],
+  "answer": "适配时检查窄屏与桌面布局、字体度量、滚动容器、鼠标悬停与键盘焦点、文件选择、SSR 和依赖库是否访问原生 API。把平台差异集中在适配层，使用响应式容器并在真实浏览器测试，不能假设手机模拟器正确就代表 Web 正确。\n\n站外唤起优先使用平台验证的 HTTPS 链接：iOS Universal Links 和 Android App Links，服务端提供关联文件，客户端配置域名及路由，并处理冷启动和已运行时的链接事件。未安装时回退到对应网页或明确的下载入口，自定义 scheme 仅作受控补充。所有深链参数视为不可信，校验路径和资源权限；登录后需恢复目标路由，不能把令牌放进 URL。",
+  "pitfalls": [
+    "只测试已安装且应用正在前台的场景。",
+    "用隐藏 iframe 加定时器猜测是否拉起成功，兼容性脆弱。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "React Native: Linking",
+      "url": "https://reactnative.dev/docs/linking",
+      "supports": "原生深链事件及冷启动 URL 处理机制；域名验证和网页回退还需平台配置。"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "question_id": "Q083",
+  "title": "项目为什么选择 Markdown 文件保存记忆，而不是通过 RAG 召回？两种方案怎样取舍？",
+  "updated": "2026-12-08",
+  "assumptions": "题面未给记忆规模；以下按少量长期偏好与大量历史资料区分。",
+  "analysis": [
+    "Markdown 是存储形式，RAG 是检索方式，二者不互斥。",
+    "记忆取舍取决于规模、更新方式和可审计要求。"
+  ],
+  "answer": "少量稳定的偏好、项目约定和明确决策适合用 Markdown：容易阅读、审查、版本追踪，启动时能按目录加载。但文件越长，整份加载成本越高，过期内容也容易占据上下文；需维护来源、适用范围和失效日期，控制大小。\n\n大量历史对话或文档适合按权限建立检索索引，按当前任务召回相关片段，再用来源与时间过滤。RAG 会有漏召回、相似但不适用和索引延迟，不能保证所有硬性约束都能找到。实际可混合：短小权威规则直接加载，历史事实按需检索，原始 Markdown 同时作为可追溯存储。通过记忆命中、错误引用、更新延迟和 token 开销判断，不把“用了向量库”当作记忆架构成熟。",
+  "pitfalls": [
+    "将 RAG 与文件格式对立，忽略文件也可以被索引。",
+    "把模型总结的猜测长期保存成用户确认的事实。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "Anthropic: Effective context engineering for AI agents",
+      "url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+      "supports": "上下文筛选、结构化组织及按需检索的工程机制；具体模型的位置敏感性仍需实验。"
+    },
+    {
+      "title": "LangGraph: Persistence",
+      "url": "https://docs.langchain.com/oss/python/langgraph/persistence",
+      "supports": "任务状态检查点、线程与长期存储的持久化机制；实际故障恢复仍需业务幂等。"
+    }
+  ]
+}

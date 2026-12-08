@@ -1,0 +1,23 @@
+{
+  "question_id": "Q048",
+  "title": "从给定数字集合构造小于指定整数的最大数。",
+  "updated": "2026-12-08",
+  "assumptions": "数字可重复使用，取值 0–9，构造非负整数且不允许前导零；无解返回 None。上界 bound 为整数，digits 元素为真正整数而非布尔值；输入规模不超过 Python 的整数转换与递归限制。",
+  "analysis": [
+    "最优答案要么与上界等长，要么是位数少一位的最大可构造数。",
+    "同长度按高位优先搜索，末尾必须严格小于上界；不能把等于上界作为答案。"
+  ],
+  "answer": "用记忆化数位搜索，状态为位置 i 和前缀是否已小于上界 less。每位从大到小尝试合法数字，第一个成功的后缀就是最大值；首位不能为零，单个零例外。\n\n```python\nfrom functools import lru_cache\ndef max_below(digits, bound):\n    ds = sorted(set(digits), reverse=True)\n    if any(not isinstance(d, int) or d < 0 or d > 9 for d in ds):\n        raise ValueError(\"digits\")\n    if bound <= 0 or not ds: return None\n    s = str(bound); n = len(s)\n    @lru_cache(None)\n    def go(i, less):\n        if i == n: return \"\" if less else None\n        for d in ds:\n            if i == 0 and n > 1 and d == 0: continue\n            if not less and d > int(s[i]): continue\n            tail = go(i+1, less or d < int(s[i]))\n            if tail is not None: return str(d) + tail\n        return None\n    ans = go(0, False)\n    if ans is not None: return int(ans)\n    if n > 1:\n        nonzero = [d for d in ds if d]\n        if nonzero: return int(str(nonzero[0]) + str(ds[0])*(n-2))\n    return 0 if 0 in ds else None\n```\n\n状态数 O(n)，至多十个转移；此实现拼接和缓存后缀字符串，时间与空间保守计 O(n²)，递归深度 O(n)。改为保存选择再还原可压到 O(n) 状态空间。若每个数字只能用一次，状态必须增加剩余次数，不能直接复用本解。",
+  "pitfalls": [
+    "贪心选相等前缀后遇到死路却不回退。",
+    "忽略严格小于、前导零以及只有数字零的情况。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "Python: functools.lru_cache",
+      "url": "https://docs.python.org/3/library/functools.html#functools.lru_cache",
+      "supports": "支持记忆化缓存；数位构造与复杂度为本题原创推导。"
+    }
+  ]
+}

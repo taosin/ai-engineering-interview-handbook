@@ -1,0 +1,22 @@
+{
+  "question_id": "Q161",
+  "title": "实现并查集的基本操作。",
+  "updated": "2026-12-08",
+  "assumptions": "假设元素编号为0到n-1，只需要合并、查找及连通判断，不支持删除边。",
+  "analysis": [
+    "路径压缩缩短查找路径，按集合大小合并限制树增长。",
+    "根节点相同才能表示同一集合，不能只比较直接父节点。"
+  ],
+  "answer": "维护parent和size两个数组，初始化每个元素单独成集。查找时使用路径减半，合并时让小树挂到大树根上。\n\n```python\nclass DSU:\n    def __init__(self, n):\n        self.parent = list(range(n))\n        self.size = [1] * n\n    def find(self, x):\n        while x != self.parent[x]:\n            self.parent[x] = self.parent[self.parent[x]]\n            x = self.parent[x]\n        return x\n    def union(self, a, b):\n        a, b = self.find(a), self.find(b)\n        if a == b: return False\n        if self.size[a] < self.size[b]: a, b = b, a\n        self.parent[b] = a\n        self.size[a] += self.size[b]\n        return True\n    def connected(self, a, b):\n        return self.find(a) == self.find(b)\n```\n\n初始化 O(n)，m次操作摊还 O(mα(n))，空间 O(n)。调用者须验证编号，Python负下标尤其不能默默接受。union返回False可用于无向图成环检测；重复合并不能再次增加size。普通并查集不能直接处理删除，需换离线回滚或动态连通算法。",
+  "pitfalls": [
+    "合并非根节点会破坏结构或使size错误。",
+    "把接近常数的摊还复杂度写成每次严格O(1)。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "Boost Disjoint Sets",
+      "url": "https://www.boost.org/doc/libs/release/libs/disjoint_sets/index.html"
+    }
+  ]
+}

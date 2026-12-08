@@ -1,0 +1,22 @@
+{
+  "question_id": "Q174",
+  "title": "Spring AOP代理在什么情况下会失效？",
+  "updated": "2026-12-08",
+  "assumptions": "讨论Spring基于代理的AOP，不把AspectJ织入行为混为一谈。",
+  "analysis": [
+    "切面生效需要调用经过代理对象，且方法满足代理机制限制。",
+    "先确认代理类型与调用路径，再排查注解和切点表达式。"
+  ],
+  "answer": "最常见是类内部通过this调用另一个带切面的方法，调用未经过代理，因此事务、缓存等增强可能不生效。自行new对象、绕过容器获得目标实例、切点未匹配或Bean未扫描也会造成问题。JDK动态代理围绕接口调用工作；基于子类的代理不能覆写final或private方法，final类也限制子类代理，具体可见性需结合代理类型检查。\n\n定位时检查对象是否为代理、实际调用入口和切点匹配，编写从容器取Bean的集成测试，不只直接调用实现类。优先把需要独立事务或增强的方法拆到另一个Bean，通过注入的代理调用；也可选择明确的编程式事务。自注入或暴露当前代理会增加耦合，需要谨慎。若采用AspectJ织入则边界不同，应明确技术路径。",
+  "pitfalls": [
+    "以为方法上有@Transactional就一定开启新事务。",
+    "直接new对象做单元测试后据此判断代理配置正确。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "Spring AOP Proxying mechanisms",
+      "url": "https://docs.spring.io/spring-framework/reference/core/aop/proxying.html"
+    }
+  ]
+}

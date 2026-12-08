@@ -1,0 +1,28 @@
+{
+  "question_id": "Q074",
+  "title": "Java虚拟线程适合什么任务？使用它是否一定能降低单个请求的延迟？",
+  "updated": "2026-12-08",
+  "assumptions": "以支持虚拟线程的 Java 运行时为前提；具体版本未给出。",
+  "analysis": [
+    "虚拟线程主要降低等待期间的线程资源成本。",
+    "吞吐提升与单请求服务时间缩短不是同一个指标。"
+  ],
+  "answer": "虚拟线程适合大量并发、经常阻塞等待网络或数据库的任务，让同步编程风格承载更多等待中的请求。CPU 密集计算仍受可用核心限制，换成虚拟线程不会让算法更快；单请求只有一个慢 SQL 时，SQL 本身耗时也不会下降。负载高时减少平台线程排队可能改善尾延迟，但要实测。\n\n通常按任务创建虚拟线程，不用把它们当昂贵线程再做固定池复用；下游并发另用 semaphore 或连接池约束，防止把瓶颈推向数据库。关注 ThreadLocal 占用、取消和截止时间、阻塞库及运行时版本的 pinning 行为。用相同负载比较吞吐、p95/p99、CPU、连接池等待和内存；JDK 不同版本对同步块相关 pinning 的处理不同，应按目标版本验证。",
+  "pitfalls": [
+    "认为虚拟线程适用于无限并发，下游资源因此被耗尽。",
+    "用更多线程加速纯 CPU 工作，造成调度和内存压力。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "OpenJDK JEP 444: Virtual Threads",
+      "url": "https://openjdk.org/jeps/444",
+      "supports": "虚拟线程面向高并发等待任务的设计及平台线程资源约束；新版本同步行为另见 JEP 491。"
+    },
+    {
+      "title": "OpenJDK JEP 491: Synchronize Virtual Threads without Pinning",
+      "url": "https://openjdk.org/jeps/491",
+      "supports": "同步块相关的虚拟线程 pinning 行为随 JDK 版本变化，需按目标运行时验证。"
+    }
+  ]
+}

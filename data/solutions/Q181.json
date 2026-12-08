@@ -1,0 +1,23 @@
+{
+  "question_id": "Q181",
+  "title": "合并两个有序数组。",
+  "updated": "2026-12-08",
+  "assumptions": "假设两个数组均升序，可有重复；先给返回新数组的版本，再说明有预留容量时的原地写法。",
+  "analysis": [
+    "双指针每次选择剩余元素中较小者，保证输出有序且不漏元素。",
+    "是否允许额外空间取决于目标数组容量条件，不能凭空原地扩容。"
+  ],
+  "answer": "两个索引分别扫描数组，较小值追加到结果；一侧耗尽后追加另一侧剩余元素。\n\n```python\ndef merge_sorted(a, b):\n    i = j = 0\n    out = []\n    while i < len(a) and j < len(b):\n        if a[i] <= b[j]:\n            out.append(a[i]); i += 1\n        else:\n            out.append(b[j]); j += 1\n    out.extend(a[i:])\n    out.extend(b[j:])\n    return out\n```\n\n时间 O(m+n)，结果空间 O(m+n)，切片还会产生临时空间，可换逐项追加。相等时先取a保证跨输入的稳定约定。若a已预留m+n容量且只有前m项有效，则i=m-1、j=n-1、w=m+n-1，从后向前放较大者，直到b耗尽，辅助空间 O(1)。正向写入a会覆盖尚未读取的数据。测试两边为空、一边为空、重复值、负数及两个数组范围完全不相交。",
+  "pitfalls": [
+    "原地合并从头覆盖，丢失a中尚未比较的值。",
+    "把容量尾部的占位零当成有效输入元素。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "Python 数据结构",
+      "url": "https://docs.python.org/3/tutorial/datastructures.html",
+      "supports": "支持列表访问与追加操作；双指针归并及正确性为原创推导。"
+    }
+  ]
+}

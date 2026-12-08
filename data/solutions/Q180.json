@@ -1,0 +1,22 @@
+{
+  "question_id": "Q180",
+  "title": "Java I/O有哪些处理方式，什么情况下使用BIO？怎样理解连接与线程的关系？",
+  "updated": "2026-12-08",
+  "assumptions": "以Java网络I/O为主要场景，区分传统平台线程与虚拟线程，不把NIO名字等同于永远非阻塞。",
+  "analysis": [
+    "BIO、非阻塞I/O、多路复用和异步完成通知分别描述不同机制。",
+    "连接与线程关系是服务器架构选择，不是TCP协议固有规定。"
+  ],
+  "answer": "BIO中read等操作会阻塞调用线程，传统每连接一平台线程实现直观，适合连接较少、交互简单或并发可控的服务。若大量连接长时间空闲，线程栈和调度开销会很高。NIO提供Channel和Buffer，可配合Selector让少量线程管理多个非阻塞连接；事件就绪后才读写，必须处理半包、部分写入和背压。\n\nAIO采用完成回调或Future表达异步结果，底层实现依平台而异。Java虚拟线程可降低大量阻塞任务的线程成本，但仍需限制下游并发与资源，不能认为可以无限连接。BIO也可将连接任务交给有界线程池，NIO业务处理也可能切到工作池，因此并非一个连接永远固定一线程。选型用连接数、活跃比例、服务耗时、团队复杂度和压测结果说明。",
+  "pitfalls": [
+    "认为使用java.nio包的所有操作都是非阻塞。",
+    "使用虚拟线程后取消连接池和并发限制，压垮数据库。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "Java NIO channels",
+      "url": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/nio/channels/package-summary.html"
+    }
+  ]
+}

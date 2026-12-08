@@ -23,6 +23,23 @@ UTF-8 JSON 文件是题目、来源、分类、研习、成长、自检、逐题
 
 每个 follow_up 包含 `question`、`source_id`、`locator`、`origin`，其中 origin 固定为“来源支持的追问变体”。这不一定是同一次面试的追问。
 
+## solutions/Qxxx.json
+
+每个 Q 题必须有一份同名 JSON，生成 `questions/by-id/Qxxx.md`。首页、公司索引、岗位路线中的题号直接进入独立题解页；原主题页及稳定锚点继续保留。
+
+| 字段 | 含义 |
+| --- | --- |
+| question_id / title | 题号及与 questions.json 完全一致的题干 |
+| updated | 答案整理日期，不刷新面经来源核实时间 |
+| assumptions | 原帖未给条件、解答适用边界及明确标注的补充假设 |
+| analysis | 至少两条针对本题的考察点和推理 |
+| answer | 自带完整参考答案的 Markdown；编码题包含代码或明确伪代码、复杂度及边界 |
+| pitfalls | 至少两条具体易错点 |
+| follow_up_answers | 与题目 follow_ups 同顺序、同问法的 question/answer 对；没有追问则为空数组 |
+| references | 至少一条 title/url 技术依据，可用 supports 说明支持范围，不作公司出题证据 |
+
+构建和校验要求覆盖所有题号，拒绝重复题号、题干漂移、缺失答案与追问解答。这里提供全量学习入口，`answers.json` 保留精选题的深度展开、评分判据及练习。结构通过只证明字段和关联完整，不证明所有技术结论已经获得独立审校。
+
 ## sources.json
 
 顶层是数组。每个来源可支持多题；每题也可以引用多源。

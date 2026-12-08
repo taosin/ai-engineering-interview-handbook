@@ -1,0 +1,28 @@
+{
+  "question_id": "Q079",
+  "title": "从传统CRUD转向Agent应用开发，核心工程差异有哪些？",
+  "updated": "2026-12-08",
+  "assumptions": "比较普通业务 CRUD 与包含模型决策和工具循环的应用。",
+  "analysis": [
+    "非确定性进入决策层后，测试与执行边界必须改变。",
+    "数据库事务仍然重要，但不足以覆盖跨工具长任务。"
+  ],
+  "answer": "CRUD 通常按明确输入执行确定业务规则，Agent 则会选择下一步、生成参数并处理不完整信息，因此需要把模型建议与可执行动作分开。工具入口负责类型、身份、权限、幂等与后置条件，模型不能绕过这些约束。请求也可能变成长任务，需要状态机、checkpoint、取消和人工介入。\n\n测试从接口用例扩展到任务成功率、错误类别、攻击与分布漂移；同一输入可能多次得到不同轨迹，需固定评测集并记录模型、提示和工具版本。监控还要分解检索、推理、工具、等待的延迟和费用。工程目标仍是可解释的业务交付：能证明完成什么、失败在哪里、能否恢复，而不是单纯接入聊天框。",
+  "pitfalls": [
+    "认为模型更强就可以删除业务校验。",
+    "把流畅的最终答复等同于数据库或外部系统确已更新。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "LangGraph: Workflows and agents",
+      "url": "https://docs.langchain.com/oss/python/langgraph/workflows-agents",
+      "supports": "预定流程与模型动态决策的组织方式及组合模式，不证明特定方案在本题业务上的实际收益。"
+    },
+    {
+      "title": "LangGraph: Persistence",
+      "url": "https://docs.langchain.com/oss/python/langgraph/persistence",
+      "supports": "任务状态检查点、线程与长期存储的持久化机制；实际故障恢复仍需业务幂等。"
+    }
+  ]
+}

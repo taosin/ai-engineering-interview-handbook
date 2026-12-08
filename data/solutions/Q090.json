@@ -1,0 +1,28 @@
+{
+  "question_id": "Q090",
+  "title": "考察一个新的 Agent Harness 时，你会怎样判断它能否融入现有系统，以及是否值得替换现有方案？",
+  "updated": "2026-12-08",
+  "assumptions": "假设已有运行中的 Agent 系统，新 Harness 只是候选替代。",
+  "analysis": [
+    "替换价值需要与现有系统基线比较，而不只是看演示。",
+    "集成风险集中在状态、工具协议与运行时控制。"
+  ],
+  "answer": "先列必须兼容的接口：模型适配、工具 schema、身份权限、消息格式、checkpoint、日志与部署环境。选真实代表任务做最小适配，覆盖成功、工具超时、断连、取消、审批和重启恢复，检查是否能保留原系统的安全边界与可观测性。\n\n再用同一模型、预算和任务集对比成功率、延迟、费用、定位故障所需时间及维护复杂度。检查状态是否可导出、插件是否稳定、许可证与升级路径，避免引入无法回滚的锁定。若收益只是少写少量代码而迁移风险很大，可先将候选放在独立任务域灰度。用证据回答“解决了哪个现有痛点”，没有明确收益就不急于全面替换。",
+  "pitfalls": [
+    "更换 Harness 时同时更换模型，无法判断收益来源。",
+    "只测正常回答，不测取消、持久化和副作用重复执行。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "LangGraph: Workflows and agents",
+      "url": "https://docs.langchain.com/oss/python/langgraph/workflows-agents",
+      "supports": "预定流程与模型动态决策的组织方式及组合模式，不证明特定方案在本题业务上的实际收益。"
+    },
+    {
+      "title": "LangGraph: Persistence",
+      "url": "https://docs.langchain.com/oss/python/langgraph/persistence",
+      "supports": "任务状态检查点、线程与长期存储的持久化机制；实际故障恢复仍需业务幂等。"
+    }
+  ]
+}

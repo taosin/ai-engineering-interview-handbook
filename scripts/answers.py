@@ -147,7 +147,8 @@ def render_answers(data, qlink, glink, llink):
 
     file = 'learning/answers/README.md'
     lines = ['# 原创逐题解析', '', provenance, '',
-             f"首批 {len(data['answers'])} 题 · {len(data['references'])} 条技术资料 · 更新：{data['updated']}", '',
+             f"精选深度解析 {len(data['answers'])} 题 · {len(data['references'])} 条技术资料 · 更新：{data['updated']}", '',
+             '全部面经题均已有[独立题面、分析与参考答案](../../questions/README.md)；本目录另提供更长的机制展开、反例、判据和动手练习。', '',
              '先用自己的语言口述，再看解析中的边界与反例；最后按练习留下可检查的证据。解析补充学习材料，不增加面经题目或面经来源数量。', '',
              '| 题目 | 编者建议 | 解析 |', '| --- | --- | --- |']
     for answer in data['answers']:

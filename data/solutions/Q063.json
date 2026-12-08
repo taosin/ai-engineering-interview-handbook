@@ -1,0 +1,28 @@
+{
+  "question_id": "Q063",
+  "title": "输入PRD质量和写法不一，如何稳定生成正确的研发文档？",
+  "updated": "2026-12-08",
+  "assumptions": "题面未给文档类型；以 PRD 转接口设计和研发任务为例。",
+  "analysis": [
+    "稳定生成需要先消除输入歧义，再控制输出约束。",
+    "正确性应检查需求覆盖和证据一致性，而不只是 Markdown 格式。"
+  ],
+  "answer": "先把 PRD 提取成带来源段落的结构化需求：角色、目标、流程、实体、业务规则、异常路径和验收条件。缺失字段标 unknown，冲突要求列为待确认，不能让模型自行补成产品承诺。下一步结合仓库现状和团队模板生成接口、数据变更及任务拆分，每个设计项关联需求 ID；对未确认假设单独成表。\n\n校验层检查必填章节、接口字段类型、需求覆盖率以及相互矛盾的权限和状态转换。示例中“订单可取消”必须明确可取消状态、重复请求语义和失败提示，不能只生成一个 cancel 接口。先由人确认关键缺口，再增量生成，避免整个文档反复漂移。用不同写法但相同需求的样本做一致性回归，统计漏项、无依据新增项和人工修改量。",
+  "pitfalls": [
+    "模板齐全不等于需求正确。",
+    "把业务常识当作用户已确认的约束，会生成貌似完整的错误设计。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "JSON Schema: Understanding JSON Schema",
+      "url": "https://json-schema.org/understanding-json-schema/",
+      "supports": "结构化字段、类型、必填项和约束的表达机制；不能单靠结构校验证明业务事实正确。"
+    },
+    {
+      "title": "OpenAI: Evaluation best practices",
+      "url": "https://platform.openai.com/docs/guides/evaluation-best-practices",
+      "supports": "基于任务目标、代表性数据、明确判定及持续回归的评测方法，不提供本题项目的实测结果。"
+    }
+  ]
+}

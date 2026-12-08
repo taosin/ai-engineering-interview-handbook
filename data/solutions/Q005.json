@@ -1,0 +1,22 @@
+{
+  "question_id": "Q005",
+  "title": "多个 Agent 同时执行时，瓶颈可能在哪？如何限制并发？",
+  "updated": "2026-12-08",
+  "assumptions": "题面没有并发规模与资源配额；以下给出容量控制方法，不给固定线程数。",
+  "analysis": [
+    "并发上限由最紧张的下游资源决定，增加 Agent 数不必然提高吞吐。",
+    "区分队列等待、模型调用和工具执行耗时，防止把限流误判为模型慢。"
+  ],
+  "answer": "先画依赖与资源图：模型 token 配额、请求配额、数据库连接池、检索吞吐、CPU/GPU、共享锁和网络都可能成为瓶颈。为独立任务建立有界队列，按模型、工具和租户分别设置 semaphore；用 token bucket 控制速率，用最大在途数约束并发，二者不能互相替代。\n\n测量各阶段 p95 延迟、排队长度、429 比例和资源利用率，再逐步提高并发直到吞吐收益变小。对长任务设置公平调度、取消和截止时间；重试采用退避与随机抖动并共享预算，避免失败风暴。存在依赖的子任务只在前置完成后启动，结果合并集中到受控节点；必要时对低优先级任务拒绝或延后，保持系统可用。",
+  "pitfalls": [
+    "无限 Promise.all 导致下游连接耗尽。",
+    "每个 Agent 独立重试，使全局请求量成倍增加。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "LangGraph: Workflows and agents",
+      "url": "https://docs.langchain.com/oss/python/langgraph/workflows-agents"
+    }
+  ]
+}
