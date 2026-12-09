@@ -1,0 +1,30 @@
+{
+  "question_id": "Q191",
+  "title": "MoE 模型做 SFT 或强化学习时，Router 是否应该参与训练？",
+  "updated": "2026-12-10",
+  "assumptions": "假设是稀疏Top-k路由MoE。是否更新Router取决于模型实现、微调方式、数据量与训练目标，不设统一开关。",
+  "analysis": [
+    "Router决定哪些专家接收Token；更新它和更新专家权重改变的是不同部分。",
+    "SFT主要权衡领域适配与稳定性；RL还需核对采样端和训练端的策略、路由一致性。",
+    "冻结Router参数不等于所有输入的专家选择永远不变。"
+  ],
+  "answer": "SFT可以先用冻结Router、只微调部分专家或适配器的方案作为稳定基线，尤其在数据少时；若新领域确实需要调整专家分工，再比较联合微调或较小Router学习率。先核对LoRA实际命中的模块，不能口头说“全量训练Router”而配置根本没有它。监控每层专家负载、溢出或丢Token、路由分布变化和分任务效果，是否加入均衡损失及其权重按模型实现验证。\n\nRL中先保证采样策略与训练概率计算可对应，包括参数版本、精度、Top-k选择和路由实现。MoE的训练/推理路由不一致可能扭曲重要性采样比，导致不稳定；冻结Router不能修复所有这种问题，因为输入隐藏状态仍会随其他参数变化，数值实现也可能不同。对支持的系统，可评估记录并重放采样路由等方法，但它和“永远固定路由参数”是不同机制。\n\n决策实验至少比较冻结与解冻两组，保持专家更新方式、数据和算力预算一致，记录任务成功率、遗忘、专家负载、训练/推理log-prob差异、KL、梯度与吞吐。若解冻仅提高训练奖励却加剧概率不一致或验证退化，应先修一致性或回退。原帖没有指定模型，不能声称面试官期待统一的“必须训练”或“必须冻结”。",
+  "pitfalls": [
+    "只看平均loss，不检查专家过载与弱任务退化。",
+    "把冻结Router误解为冻结专家，或认为隐藏状态改变不会影响路由。",
+    "将路由重放、负载均衡和Router冻结当作同一种措施。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "ST-MoE: Designing Stable and Transferable Sparse Expert Models",
+      "url": "https://arxiv.org/abs/2202.08906",
+      "supports": "支持MoE稳定性与微调取舍；具体冻结实验配置需按目标模型重新验证。 核实于2026-12-10。"
+    },
+    {
+      "title": "Stabilizing MoE Reinforcement Learning by Aligning Training and Inference Routers",
+      "url": "https://arxiv.org/html/2510.11370v3",
+      "supports": "支持训练/推理路由不一致与Rollout Routing Replay，不证明冻结能解决所有问题。 核实于2026-12-10。"
+    }
+  ]
+}

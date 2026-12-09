@@ -169,10 +169,15 @@ AG-1通过后，用可读轨迹和授权证据参加主线验收；后续是否�
 - [Q177](../questions/by-id/Q177.md) 实现链表反转。
 - [Q181](../questions/by-id/Q181.md) 合并两个有序数组。
 - [Q182](../questions/by-id/Q182.md) 最多调用12次工具，并希望60秒内返回时，怎样设计排障Agent，组织指标、日志和知识库查询？
+- [Q187](../questions/by-id/Q187.md) 长程 Agent 强化学习怎样拆分任务、设计奖励，并在轨迹与 Token 层面分配信用？
+- [Q188](../questions/by-id/Q188.md) GRPO 的组内奖励几乎没有差异时，为什么训练信号会变弱，应怎样排查和处理？
+- [Q189](../questions/by-id/Q189.md) 强化学习训练中的策略熵崩塌是什么，怎样识别并缓解？
+- [Q190](../questions/by-id/Q190.md) 面对多个任务，怎样选择单个或多个 Teacher 蒸馏，并处理任务训练不均衡？
+- [Q191](../questions/by-id/Q191.md) MoE 模型做 SFT 或强化学习时，Router 是否应该参与训练？
 
 ## 全部适用题
 
-共 143 道。这里包含新增题，按主题定位，避免重复阅读多份题目正文。
+共 148 道。这里包含新增题，按主题定位，避免重复阅读多份题目正文。
 
 - **Agent 架构与编排**：[Q001](../questions/by-id/Q001.md) · [Q002](../questions/by-id/Q002.md) · [Q003](../questions/by-id/Q003.md) · [Q004](../questions/by-id/Q004.md) · [Q005](../questions/by-id/Q005.md) · [Q006](../questions/by-id/Q006.md) · [Q052](../questions/by-id/Q052.md) · [Q053](../questions/by-id/Q053.md) · [Q079](../questions/by-id/Q079.md) · [Q080](../questions/by-id/Q080.md) · [Q084](../questions/by-id/Q084.md) · [Q090](../questions/by-id/Q090.md) · [Q092](../questions/by-id/Q092.md) · [Q095](../questions/by-id/Q095.md) · [Q096](../questions/by-id/Q096.md) · [Q103](../questions/by-id/Q103.md) · [Q104](../questions/by-id/Q104.md) · [Q116](../questions/by-id/Q116.md) · [Q124](../questions/by-id/Q124.md) · [Q153](../questions/by-id/Q153.md)
 - **记忆与上下文**：[Q007](../questions/by-id/Q007.md) · [Q008](../questions/by-id/Q008.md) · [Q009](../questions/by-id/Q009.md) · [Q010](../questions/by-id/Q010.md) · [Q011](../questions/by-id/Q011.md) · [Q012](../questions/by-id/Q012.md) · [Q083](../questions/by-id/Q083.md) · [Q088](../questions/by-id/Q088.md) · [Q093](../questions/by-id/Q093.md) · [Q098](../questions/by-id/Q098.md) · [Q099](../questions/by-id/Q099.md) · [Q117](../questions/by-id/Q117.md) · [Q140](../questions/by-id/Q140.md)
@@ -182,8 +187,8 @@ AG-1通过后，用可读轨迹和授权证据参加主线验收；后续是否�
 - **全栈交互与后端工程**：[Q031](../questions/by-id/Q031.md) · [Q032](../questions/by-id/Q032.md) · [Q033](../questions/by-id/Q033.md) · [Q034](../questions/by-id/Q034.md) · [Q035](../questions/by-id/Q035.md) · [Q036](../questions/by-id/Q036.md) · [Q065](../questions/by-id/Q065.md) · [Q073](../questions/by-id/Q073.md) · [Q113](../questions/by-id/Q113.md) · [Q121](../questions/by-id/Q121.md) · [Q131](../questions/by-id/Q131.md) · [Q138](../questions/by-id/Q138.md) · [Q184](../questions/by-id/Q184.md) · [Q185](../questions/by-id/Q185.md)
 - **AI Coding 与研发交付**：[Q037](../questions/by-id/Q037.md) · [Q038](../questions/by-id/Q038.md) · [Q039](../questions/by-id/Q039.md) · [Q040](../questions/by-id/Q040.md) · [Q057](../questions/by-id/Q057.md) · [Q063](../questions/by-id/Q063.md) · [Q064](../questions/by-id/Q064.md) · [Q070](../questions/by-id/Q070.md) · [Q072](../questions/by-id/Q072.md) · [Q149](../questions/by-id/Q149.md) · [Q162](../questions/by-id/Q162.md) · [Q183](../questions/by-id/Q183.md)
 - **现场编码与数据结构**：[Q043](../questions/by-id/Q043.md) · [Q044](../questions/by-id/Q044.md) · [Q045](../questions/by-id/Q045.md) · [Q046](../questions/by-id/Q046.md) · [Q047](../questions/by-id/Q047.md) · [Q048](../questions/by-id/Q048.md) · [Q111](../questions/by-id/Q111.md) · [Q154](../questions/by-id/Q154.md) · [Q161](../questions/by-id/Q161.md) · [Q163](../questions/by-id/Q163.md) · [Q164](../questions/by-id/Q164.md) · [Q166](../questions/by-id/Q166.md) · [Q167](../questions/by-id/Q167.md) · [Q172](../questions/by-id/Q172.md) · [Q177](../questions/by-id/Q177.md) · [Q179](../questions/by-id/Q179.md) · [Q181](../questions/by-id/Q181.md) · [Q186](../questions/by-id/Q186.md)
-- **模型基础与推理性能**：[Q049](../questions/by-id/Q049.md) · [Q055](../questions/by-id/Q055.md) · [Q102](../questions/by-id/Q102.md) · [Q119](../questions/by-id/Q119.md) · [Q129](../questions/by-id/Q129.md) · [Q130](../questions/by-id/Q130.md)
-- **评测与效果验证**：[Q041](../questions/by-id/Q041.md) · [Q042](../questions/by-id/Q042.md) · [Q071](../questions/by-id/Q071.md) · [Q085](../questions/by-id/Q085.md) · [Q100](../questions/by-id/Q100.md) · [Q107](../questions/by-id/Q107.md) · [Q112](../questions/by-id/Q112.md) · [Q115](../questions/by-id/Q115.md) · [Q150](../questions/by-id/Q150.md) · [Q151](../questions/by-id/Q151.md) · [Q152](../questions/by-id/Q152.md) · [Q160](../questions/by-id/Q160.md) · [Q169](../questions/by-id/Q169.md)
+- **模型基础与推理性能**：[Q049](../questions/by-id/Q049.md) · [Q055](../questions/by-id/Q055.md) · [Q102](../questions/by-id/Q102.md) · [Q119](../questions/by-id/Q119.md) · [Q129](../questions/by-id/Q129.md) · [Q130](../questions/by-id/Q130.md) · [Q188](../questions/by-id/Q188.md) · [Q189](../questions/by-id/Q189.md) · [Q190](../questions/by-id/Q190.md) · [Q191](../questions/by-id/Q191.md)
+- **评测与效果验证**：[Q041](../questions/by-id/Q041.md) · [Q042](../questions/by-id/Q042.md) · [Q071](../questions/by-id/Q071.md) · [Q085](../questions/by-id/Q085.md) · [Q100](../questions/by-id/Q100.md) · [Q107](../questions/by-id/Q107.md) · [Q112](../questions/by-id/Q112.md) · [Q115](../questions/by-id/Q115.md) · [Q150](../questions/by-id/Q150.md) · [Q151](../questions/by-id/Q151.md) · [Q152](../questions/by-id/Q152.md) · [Q160](../questions/by-id/Q160.md) · [Q169](../questions/by-id/Q169.md) · [Q187](../questions/by-id/Q187.md)
 
 ## 回答与验证
 

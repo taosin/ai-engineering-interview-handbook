@@ -2044,5 +2044,34 @@
     "edited_at": "2026-12-07T11:15:07+08:00",
     "reported_role": "后端开发，中国交易与广告；含Agent工程提问",
     "recruitment_type": "二面；招聘类型未明确"
+  },
+  {
+    "id": "S74",
+    "title": "腾讯TEG Agent开发面经",
+    "company": "腾讯",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/feed/main/detail/bd069489487a41e7a43191a0faba6c90",
+    "date_label": "2026-12-06",
+    "date_kind": "原帖公开SSR创建时间",
+    "notes": "主帖公开列出12项问题；只采纳含义可核实的问法。第1项MOPD未展开定义，暂不归纳。",
+    "last_checked": "2026-12-10",
+    "evidence": "个人面经，未经企业独立确认。",
+    "date_caveat": "发布时间和编辑时间均为12月6日；未披露实际面试日期与轮次，不以发布日期替代。",
+    "verification": {
+      "status": "original",
+      "checked_on": "2026-12-10",
+      "evidence_url": "https://www.nowcoder.com/feed/main/detail/bd069489487a41e7a43191a0faba6c90",
+      "note": "直接读取公开SSR主帖及其createdAt/editTime，均为1796553188000；排除相关推荐和评论。"
+    },
+    "date_evidence": {
+      "raw_label": "createdAt=1796553188000; editTime=1796553188000",
+      "year_basis": "按Asia/Shanghai换算为2026-12-06T18:33:08+08:00。",
+      "precision": "day"
+    },
+    "interview_date": null,
+    "published_at": "2026-12-06T18:33:08+08:00",
+    "edited_at": "2026-12-06T18:33:08+08:00",
+    "reported_role": "TEG Agent开发",
+    "recruitment_type": "轮次与招聘类型未披露"
   }
 ]

@@ -2,7 +2,7 @@
 
 # 来源档案
 
-73 个来源条目。来源条目数不是公司数、作者数或独立面试场次数。
+74 个来源条目。来源条目数不是公司数、作者数或独立面试场次数。
 
 核实状态区分原帖正文、平台展示、搜索索引和首版历史记录。原帖真实性未获企业独立确认；日期始终按标注口径读取。
 
@@ -1153,6 +1153,22 @@
 - 应聘公司（原帖自述）：字节跳动
 - 日期边界：创建与编辑同为12月7日；具体面试日期未披露，不用发布日期替代面试日期。
 - 对应题目：[Q014](questions/by-id/Q014.md) · [Q039](questions/by-id/Q039.md) · [Q059](questions/by-id/Q059.md) · [Q067](questions/by-id/Q067.md) · [Q101](questions/by-id/Q101.md) · [Q117](questions/by-id/Q117.md) · [Q184](questions/by-id/Q184.md) · [Q185](questions/by-id/Q185.md) · [Q186](questions/by-id/Q186.md)
+
+## S74
+
+**[腾讯TEG Agent开发面经](https://www.nowcoder.com/feed/main/detail/bd069489487a41e7a43191a0faba6c90)**
+
+- 发布平台：牛客
+- 时间记录：2026-12-06（原帖公开SSR创建时间）
+- 原始时间显示：createdAt=1796553188000; editTime=1796553188000
+- 年份依据：按Asia/Shanghai换算为2026-12-06T18:33:08+08:00。
+- 核实状态：本轮原帖正文；检查日期 2026-12-10
+- 阅读位置：[公开链接](https://www.nowcoder.com/feed/main/detail/bd069489487a41e7a43191a0faba6c90)；直接读取公开SSR主帖及其createdAt/editTime，均为1796553188000；排除相关推荐和评论。
+- 说明：主帖公开列出12项问题；只采纳含义可核实的问法。第1项MOPD未展开定义，暂不归纳。
+- 原帖岗位／招聘信息：TEG Agent开发；轮次与招聘类型未披露
+- 应聘公司（原帖自述）：腾讯
+- 日期边界：发布时间和编辑时间均为12月6日；未披露实际面试日期与轮次，不以发布日期替代。
+- 对应题目：[Q090](questions/by-id/Q090.md) · [Q100](questions/by-id/Q100.md) · [Q187](questions/by-id/Q187.md) · [Q188](questions/by-id/Q188.md) · [Q189](questions/by-id/Q189.md) · [Q190](questions/by-id/Q190.md) · [Q191](questions/by-id/Q191.md)
 
 ## 平台覆盖与访问限制
 

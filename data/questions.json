@@ -2235,8 +2235,16 @@
     "type": "面经问题归纳",
     "question_type": "project",
     "temporal_scope": "检索范围内材料",
-    "last_curated": "2026-10-11",
-    "metadata_updated": "2026-10-11"
+    "last_curated": "2026-12-10",
+    "metadata_updated": "2026-12-10",
+    "follow_ups": [
+      {
+        "question": "手写 Agent Loop 与采用现成框架，各自需要承担哪些工程工作？",
+        "source_id": "S74",
+        "locator": "主帖第8项：手写Loop与框架差异",
+        "origin": "来源支持的追问变体"
+      }
+    ]
   },
   {
     "id": "Q091",
@@ -2453,13 +2461,19 @@
     "type": "面经问题归纳",
     "question_type": "evaluation",
     "temporal_scope": "检索范围内材料",
-    "last_curated": "2026-12-02",
-    "metadata_updated": "2026-12-02",
+    "last_curated": "2026-12-10",
+    "metadata_updated": "2026-12-10",
     "follow_ups": [
       {
         "question": "生成与审核Agent使用同一模型时，如何识别共同盲点并建立独立评测？",
         "source_id": "S57",
         "locator": "正文第8、10题",
+        "origin": "来源支持的追问变体"
+      },
+      {
+        "question": "怎样制定稳定的 Rubric 评分，并减少模型利用评分漏洞刷分？",
+        "source_id": "S74",
+        "locator": "主帖第7项：Rubric稳定性与刷分漏洞",
         "origin": "来源支持的追问变体"
       }
     ]
@@ -4339,5 +4353,126 @@
       "S73": "第16题：仅披露埃氏筛及可能使用欧拉筛，范围与返回格式未给出"
     },
     "metadata_updated": "2026-12-09"
+  },
+  {
+    "id": "Q187",
+    "topic": "evaluation",
+    "question": "长程 Agent 强化学习怎样拆分任务、设计奖励，并在轨迹与 Token 层面分配信用？",
+    "roles": [
+      "Agent 工程师",
+      "LLM 应用开发",
+      "Agent Infra"
+    ],
+    "source_ids": [
+      "S74"
+    ],
+    "type": "面经问题归纳",
+    "temporal_scope": "检索范围内材料",
+    "last_curated": "2026-12-10",
+    "question_type": "design",
+    "source_locators": {
+      "S74": "主帖第6、10项：任务拆分、奖励及长程信用分配"
+    },
+    "metadata_updated": "2026-12-10"
+  },
+  {
+    "id": "Q188",
+    "topic": "llm-foundations",
+    "question": "GRPO 的组内奖励几乎没有差异时，为什么训练信号会变弱，应怎样排查和处理？",
+    "roles": [
+      "Agent 工程师",
+      "LLM 应用开发",
+      "Agent Infra"
+    ],
+    "source_ids": [
+      "S74"
+    ],
+    "type": "面经问题归纳",
+    "temporal_scope": "检索范围内材料",
+    "last_curated": "2026-12-10",
+    "question_type": "debugging",
+    "source_locators": {
+      "S74": "主帖第9项；第12项作为概率比与Clip追问"
+    },
+    "metadata_updated": "2026-12-10",
+    "follow_ups": [
+      {
+        "question": "GRPO 中重要性采样比与 Clip 分别起什么作用？",
+        "source_id": "S74",
+        "locator": "主帖第12项：重要性采样和Clip",
+        "origin": "来源支持的追问变体"
+      }
+    ]
+  },
+  {
+    "id": "Q189",
+    "topic": "llm-foundations",
+    "question": "强化学习训练中的策略熵崩塌是什么，怎样识别并缓解？",
+    "roles": [
+      "Agent 工程师",
+      "LLM 应用开发",
+      "Agent Infra"
+    ],
+    "source_ids": [
+      "S74"
+    ],
+    "type": "面经问题归纳",
+    "temporal_scope": "检索范围内材料",
+    "last_curated": "2026-12-10",
+    "question_type": "debugging",
+    "source_locators": {
+      "S74": "主帖第11项：熵崩塌的识别和缓解"
+    },
+    "metadata_updated": "2026-12-10"
+  },
+  {
+    "id": "Q190",
+    "topic": "llm-foundations",
+    "question": "面对多个任务，怎样选择单个或多个 Teacher 蒸馏，并处理任务训练不均衡？",
+    "roles": [
+      "Agent 工程师",
+      "LLM 应用开发",
+      "Agent Infra"
+    ],
+    "source_ids": [
+      "S74"
+    ],
+    "type": "面经问题归纳",
+    "temporal_scope": "检索范围内材料",
+    "last_curated": "2026-12-10",
+    "question_type": "design",
+    "source_locators": {
+      "S74": "主帖第2、3项；第4项作为闭源API追问"
+    },
+    "metadata_updated": "2026-12-10",
+    "follow_ups": [
+      {
+        "question": "为什么不能默认直接调用闭源 API 就适合做蒸馏？",
+        "source_id": "S74",
+        "locator": "主帖第4项：直接使用闭源API蒸馏的限制",
+        "origin": "来源支持的追问变体"
+      }
+    ]
+  },
+  {
+    "id": "Q191",
+    "topic": "llm-foundations",
+    "question": "MoE 模型做 SFT 或强化学习时，Router 是否应该参与训练？",
+    "roles": [
+      "Agent 工程师",
+      "LLM 应用开发",
+      "Agent Infra"
+    ],
+    "source_ids": [
+      "S74"
+    ],
+    "type": "面经问题归纳",
+    "temporal_scope": "检索范围内材料",
+    "last_curated": "2026-12-10",
+    "question_type": "design",
+    "source_locators": {
+      "S74": "主帖第5项：SFT与RL阶段的Router训练"
+    },
+    "metadata_updated": "2026-12-10"
   }
 ]
