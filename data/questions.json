@@ -3458,8 +3458,16 @@
     "type": "面经问题归纳",
     "question_type": "project",
     "temporal_scope": "检索范围内材料",
-    "last_curated": "2026-12-02",
-    "metadata_updated": "2026-12-02"
+    "last_curated": "2026-12-13",
+    "metadata_updated": "2026-12-13",
+    "follow_ups": [
+      {
+        "question": "上千条告警怎样归因和分派？聚合后研发仍收到大量告警，应怎样评估与改进？",
+        "source_id": "S75",
+        "locator": "主帖第11、12题",
+        "origin": "来源支持的追问变体"
+      }
+    ]
   },
   {
     "id": "Q145",
@@ -3498,8 +3506,16 @@
     "type": "面经问题归纳",
     "question_type": "design",
     "temporal_scope": "检索范围内材料",
-    "last_curated": "2026-12-02",
-    "metadata_updated": "2026-12-02"
+    "last_curated": "2026-12-13",
+    "metadata_updated": "2026-12-13",
+    "follow_ups": [
+      {
+        "question": "DaemonSet 如何应对节点增删，Controller 与 Scheduler 怎样协同？节点 systemd 服务启动失败如何处理？",
+        "source_id": "S75",
+        "locator": "主帖第8—10题",
+        "origin": "来源支持的追问变体"
+      }
+    ]
   },
   {
     "id": "Q147",
@@ -4078,8 +4094,16 @@
     "type": "面经问题归纳",
     "question_type": "design",
     "temporal_scope": "检索范围内材料",
-    "last_curated": "2026-12-05",
-    "metadata_updated": "2026-12-05"
+    "last_curated": "2026-12-13",
+    "metadata_updated": "2026-12-13",
+    "follow_ups": [
+      {
+        "question": "断点续传的分片大小与本地远端一致性怎样保证？机房成为数据孤岛、持续上传失败时怎么办？",
+        "source_id": "S75",
+        "locator": "主帖第14、15题",
+        "origin": "来源支持的追问变体"
+      }
+    ]
   },
   {
     "id": "Q174",
@@ -4474,5 +4498,25 @@
       "S74": "主帖第5项：SFT与RL阶段的Router训练"
     },
     "metadata_updated": "2026-12-10"
+  },
+  {
+    "id": "Q192",
+    "topic": "fullstack",
+    "question": "TCP 关闭连接为什么通常称为四次挥手？是否可能只交换三个报文段？",
+    "roles": [
+      "AI 全栈",
+      "Agent Infra"
+    ],
+    "source_ids": [
+      "S75"
+    ],
+    "source_locators": {
+      "S75": "主帖第20题：四次挥手与三次关闭是否可行"
+    },
+    "type": "面经问题归纳",
+    "temporal_scope": "检索范围内材料",
+    "last_curated": "2026-12-13",
+    "metadata_updated": "2026-12-13",
+    "question_type": "concept"
   }
 ]

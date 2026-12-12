@@ -2073,5 +2073,34 @@
     "edited_at": "2026-12-06T18:33:08+08:00",
     "reported_role": "TEG Agent开发",
     "recruitment_type": "轮次与招聘类型未披露"
+  },
+  {
+    "id": "S75",
+    "title": "字节中交广后端一面",
+    "company": "字节跳动",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/feed/main/detail/a7b413d08a5c45f1aee0a42391e282b8",
+    "date_label": "2026-12-07",
+    "date_kind": "原帖公开SSR创建时间",
+    "notes": "与S73为同一作者的一二面，不能按两个独立候选人统计。腾讯为实习经历，不是本场应聘公司。",
+    "last_checked": "2026-12-13",
+    "evidence": "个人面经，未经企业独立确认。",
+    "date_caveat": "发布时间与编辑时间相同；具体面试日期未披露。",
+    "verification": {
+      "status": "original",
+      "checked_on": "2026-12-13",
+      "evidence_url": "https://www.nowcoder.com/feed/main/detail/a7b413d08a5c45f1aee0a42391e282b8",
+      "note": "公开SSR主帖createdAt与editTime均为1796613237000，核对主帖编号8—15及20。"
+    },
+    "date_evidence": {
+      "raw_label": "createdAt=1796613237000; editTime=1796613237000",
+      "year_basis": "Asia/Shanghai换算为2026-12-07T11:13:57+08:00",
+      "precision": "day"
+    },
+    "interview_date": null,
+    "published_at": "2026-12-07T11:13:57+08:00",
+    "edited_at": "2026-12-07T11:13:57+08:00",
+    "reported_role": "中国交易与广告，后端；包含Agent应用问题",
+    "recruitment_type": "一面；具体招聘类型未明确"
   }
 ]

@@ -1,7 +1,7 @@
 {
   "question_id": "Q146",
   "title": "由 DaemonSet 中的系统代理安装容器运行时，怎样保证执行可靠，并控制常驻特权容器的攻击风险？",
-  "updated": "2026-12-08",
+  "updated": "2026-12-13",
   "assumptions": "DaemonSet只能在已有可运行容器的基础运行时的节点上启动，本方案适用于升级、修复或安装另一运行时；从零安装唯一运行时必须使用节点镜像、cloud-init或主机安装器。",
   "analysis": [
     "安装可靠性依赖幂等状态机与健康验证，不能仅靠脚本退出码。",
@@ -12,7 +12,12 @@
     "只看Pod Running就认为容器运行时可用。",
     "特权代理允许任意远程命令并长期持有集群管理员凭据。"
   ],
-  "follow_up_answers": [],
+  "follow_up_answers": [
+    {
+      "question": "DaemonSet 如何应对节点增删，Controller 与 Scheduler 怎样协同？节点 systemd 服务启动失败如何处理？",
+      "answer": "DaemonSet Controller根据节点选择条件和期望状态创建或清理对应Pod；默认调度器依据Pod的节点亲和性和调度约束完成绑定。新增合格节点会触发协调，但资源不足、镜像拉取失败、污点或节点故障都可能让Pod无法就绪。节点移除时应回收对应状态，不能承诺已移除节点上的代理继续成功运行。\n\n区分Pod存在、Pod就绪与宿主机目标服务健康三层状态。代理应核对systemd服务状态、退出码与日志，并执行幂等的安装/启动步骤；仅对可恢复故障进行有上限的退避重试，配置错误进入失败状态并上报。上报包含节点、操作ID、版本、阶段和错误类别，不能泄露凭据；通信断开时本地持久化待报事件，同时由中心监控心跳缺失，避免“没收到失败”被解释为健康。\n\n用新增节点、删除节点、镜像不可用、资源不足、服务启动失败和控制面失联分别验收。检查每个合格节点的期望与实际状态差异，以及失败能否被及时发现；DaemonSet负责协调Pod，不替业务验证宿主机服务安装成功。"
+    }
+  ],
   "references": [
     {
       "title": "Kubernetes Security",
@@ -22,6 +27,11 @@
       "title": "Kubernetes Container runtimes",
       "url": "https://kubernetes.io/docs/setup/production-environment/container-runtimes/",
       "supports": "Kubernetes节点运行Pod需要容器运行时；因此DaemonSet不能凭空引导其自身所需的唯一运行时。"
+    },
+    {
+      "title": "Kubernetes: DaemonSet",
+      "url": "https://kubernetes.io/docs/concepts/workloads/controllers/daemonset/",
+      "supports": "支持相应机制；具体故障处置与验收为编者方案，核实于2026-12-13。"
     }
   ]
 }

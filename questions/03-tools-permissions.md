@@ -211,6 +211,10 @@ Computer Use 如何把模型决策转为电脑操作？操控本地电脑与云�
 
 - [S52 · minimax ai infra平台研发二面](../SOURCES.md#s52) — 正文第3题。
 
+**来源支持的追问变体（不单独计题）**：DaemonSet 如何应对节点增删，Controller 与 Scheduler 怎样协同？节点 systemd 服务启动失败如何处理？
+
+来源：[S75](../SOURCES.md#s75) — 主帖第8—10题。
+
 ## Q147
 
 把命令重定向到虚拟机沙箱后，怎样验证与本机执行语义一致，并排查重定向错误？
