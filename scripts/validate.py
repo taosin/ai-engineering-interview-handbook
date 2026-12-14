@@ -41,6 +41,9 @@ def validate_data(questions, sources, catalog):
     for s in sources:
         if 'company' in s:
             require(isinstance(s['company'], str) and s['company'].strip(), f"{s['id']}: invalid company")
+    for s in sources:
+        if s.get('evidence_status') == 'pending':
+            require(not s.get('company'), f"{s['id']}: pending source cannot claim a company")
     known_companies = {s['company'] for s in sources if s.get('company')}
     for company in set(focus) - known_companies:
         require(catalog.get('company_pending', {}).get(company, '').strip(), f'{company}: missing pending reason')
@@ -61,8 +64,10 @@ def validate_data(questions, sources, catalog):
         require(q['question_type'] in catalog['question_types'], f'{label}: unknown question type')
         require(q['roles'] and set(q['roles']) <= roles, f'{label}: unknown or missing roles')
         require(len(q['roles']) == len(set(q['roles'])), f'{label}: duplicate role')
-        require(q['type'] == '面经问题归纳', f'{label}: unsupported provenance; update schema before adding original exercises')
+        require(q['type'] in {'面经问题归纳', '出处待核实'}, f'{label}: unsupported provenance; update schema before adding original exercises')
         require(q['temporal_scope'] in {'检索范围内材料', '边界补充'}, f'{label}: invalid temporal scope')
+        if any(source_map[sid].get('evidence_status') == 'pending' for sid in q['source_ids'] if sid in source_map):
+            require(q['type'] == '出处待核实', f'{label}: pending provenance must be visible')
         require(q['source_ids'] and set(q['source_ids']) <= source_map.keys(), f'{label}: missing source')
         require(len(q['source_ids']) == len(set(q['source_ids'])), f'{label}: duplicate source')
         require(set(q['source_locators']) == set(q['source_ids']), f'{label}: source locator mismatch')
@@ -75,8 +80,10 @@ def validate_data(questions, sources, catalog):
         require(iso_date(q['metadata_updated']) <= iso_date(catalog['curated_through']), f'{label}: future metadata update')
         for follow_up in q.get('follow_ups', []):
             require(follow_up['source_id'] in source_map, f'{label}: unknown follow-up source')
+            if source_map[follow_up['source_id']].get('evidence_status') == 'pending':
+                require(follow_up['origin'] == '出处待核实的练习变体', f'{label}: pending follow-up must be visible')
             require(follow_up['question'].strip() and follow_up['locator'].strip(), f'{label}: empty follow-up')
-            require(follow_up['origin'] == '来源支持的追问变体', f'{label}: unsupported follow-up provenance')
+            require(follow_up['origin'] in {'来源支持的追问变体', '出处待核实的练习变体'}, f'{label}: unsupported follow-up provenance')
     for s in sources:
         label = s['id']
         require(s['url'].startswith('https://'), f'{label}: source must use HTTPS')

@@ -83,6 +83,8 @@ def render_solutions(solutions, questions, sources, deep_answers):
                  '## 题面', '', q['question'], '',
                  '**适用岗位（编者建议）**：' + '、'.join(q['roles']), '',
                  '**条件与边界**：' + item['assumptions'], '']
+        if q.get('type') == '出处待核实':
+            lines[4] = '**出处待核实**：本页仅作研习参考，不能证明公司实际出题。保留题面和原创答案，无需登录外站。'
         if q.get('temporal_scope') == '边界补充':
             lines += [
                 '**时间边界**：该题保留为历史边界补充，不能确认实际面试发生在当前半年窗口内。', '']
@@ -91,7 +93,7 @@ def render_solutions(solutions, questions, sources, deep_answers):
         lines += ['', '## 参考答案', '', item['answer'], '', '## 易错点', '']
         lines += ['- ' + point for point in item['pitfalls']]
         if item['follow_up_answers']:
-            lines += ['', '## 来源支持的追问与解答', '', '以下问法有面经来源支持；解答为编者撰写，不增加题目数量。', '']
+            lines += ['', '## 来源支持的追问与解答', '', ('各问法的出处状态分别标注；解答为编者撰写，不增加题目数量。' if any(f.get('origin') == '出处待核实的练习变体' for f in q['follow_ups']) else '以下问法有面经来源支持；解答为编者撰写，不增加题目数量。'), '']
             for index, (answer, evidence) in enumerate(zip(item['follow_up_answers'], q['follow_ups']), 1):
                 sid = evidence['source_id']
                 lines += [f"### {index}. {answer['question']}", '', answer['answer'], '',
