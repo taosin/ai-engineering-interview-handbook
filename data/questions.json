@@ -683,13 +683,13 @@
     ],
     "type": "面经问题归纳",
     "temporal_scope": "检索范围内材料",
-    "last_curated": "2026-12-08",
+    "last_curated": "2026-12-14",
     "question_type": "design",
     "source_locators": {
       "S09": "第 4 项：外部任务成功、checkpoint 前宕机",
       "S33": "一、技术问题第3项：工具调用成功后、结果未保存到检查点之前进程崩溃；如何恢复并避免重复副作用。"
     },
-    "metadata_updated": "2026-12-08",
+    "metadata_updated": "2026-12-14",
     "follow_ups": [
       {
         "question": "为什么选择 Outbox？如何处理重复发送、重复消费，以及后续失败的补偿？",
@@ -707,6 +707,12 @@
         "question": "生产工具需要审批时，如何管理等待、审批、超时和取消状态？进程重启后从哪里恢复，如何避免重复副作用？",
         "source_id": "S72",
         "locator": "四、第2—3题；九、Agent设计第3—5题",
+        "origin": "来源支持的追问变体"
+      },
+      {
+        "question": "商品审核重复提交时，业务操作标识与内容哈希如何选择？文件改名、规则升级和幂等记录过期应怎样处理？",
+        "source_id": "S76",
+        "locator": "二面第6—9项（网页连续编号36—39）：重复提交、业务单号/内容哈希、改名和保留时间；规则版本为解答补充边界。",
         "origin": "来源支持的追问变体"
       }
     ]
@@ -2283,13 +2289,19 @@
     "type": "面经问题归纳",
     "question_type": "design",
     "temporal_scope": "检索范围内材料",
-    "last_curated": "2026-11-29",
-    "metadata_updated": "2026-11-29",
+    "last_curated": "2026-12-14",
+    "metadata_updated": "2026-12-14",
     "follow_ups": [
       {
         "question": "确定性规则与 LLM 给出的标签冲突时，如何处理并校准？",
         "source_id": "S45",
         "locator": "十、完整问题清单第9项：规则标签与LLM标签冲突。",
+        "origin": "来源支持的追问变体"
+      },
+      {
+        "question": "图片与文本证据矛盾、规则互相冲突或模型无法判断时如何裁决？新规则如何验证不会误伤旧商品？",
+        "source_id": "S76",
+        "locator": "一面第7—14项：图文冲突、规则优先级、新规则回归及不确定结果。",
         "origin": "来源支持的追问变体"
       }
     ]
@@ -3598,8 +3610,16 @@
     "type": "面经问题归纳",
     "question_type": "evaluation",
     "temporal_scope": "检索范围内材料",
-    "last_curated": "2026-12-02",
-    "metadata_updated": "2026-12-02"
+    "last_curated": "2026-12-14",
+    "metadata_updated": "2026-12-14",
+    "follow_ups": [
+      {
+        "question": "审核系统报出92.3%的效果时，应怎样说明分母、标注质量，拆开规则与模型贡献，并证明提升来自本次改动？",
+        "source_id": "S76",
+        "locator": "一面第23—27项：指标口径、测试集、标注一致性、规则兜底与模型/方案归因。",
+        "origin": "来源支持的追问变体"
+      }
+    ]
   },
   {
     "id": "Q151",
@@ -4518,5 +4538,26 @@
     "last_curated": "2026-12-13",
     "metadata_updated": "2026-12-13",
     "question_type": "concept"
+  },
+  {
+    "id": "Q193",
+    "topic": "coding",
+    "question": "实现按 key 保序的任务执行器：同 key 依次执行，不同 key 可并发；怎样支持任务取消和优雅停机？",
+    "roles": [
+      "AI 全栈",
+      "Agent 工程师",
+      "Agent Infra"
+    ],
+    "source_ids": [
+      "S76"
+    ],
+    "source_locators": {
+      "S76": "公开正文“手撕”段题面；付费提示之前。不采用截断后的作者代码。"
+    },
+    "type": "面经问题归纳",
+    "temporal_scope": "检索范围内材料",
+    "last_curated": "2026-12-14",
+    "metadata_updated": "2026-12-14",
+    "question_type": "coding"
   }
 ]

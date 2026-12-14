@@ -2102,5 +2102,34 @@
     "edited_at": "2026-12-07T11:13:57+08:00",
     "reported_role": "中国交易与广告，后端；包含Agent应用问题",
     "recruitment_type": "一面；具体招聘类型未明确"
+  },
+  {
+    "id": "S76",
+    "title": "京东零售商品审核 Agent 两面：他第一句就问我 92.3% 怎么算的",
+    "company": "京东",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/discuss/949423805343035392",
+    "date_label": "2026-11-09",
+    "date_kind": "原帖公开SSR创建时间",
+    "notes": "只采纳付费提示之前可见的问句；隐藏代码和后续正文未读取、未复原。个人自述，非企业官方确认。",
+    "last_checked": "2026-12-14",
+    "evidence": "个人面经，未经企业独立确认。",
+    "date_caveat": "公开正文称11.03一面、11.05二面；年份由2026年发布时间及上下文推定，不是独立核实的面试日期。",
+    "verification": {
+      "status": "original",
+      "checked_on": "2026-12-14",
+      "evidence_url": "https://www.nowcoder.com/discuss/949423805343035392",
+      "note": "公开SSR主帖createTime与editTime均为1794232275000。核对一面第7—14、23—27项，二面第6—9项及手撕题面；页面提示剩余60%付费。"
+    },
+    "date_evidence": {
+      "raw_label": "11-09 21:51; createTime=1794232275000; editTime=1794232275000",
+      "year_basis": "Asia/Shanghai换算为2026-11-09T21:51:15+08:00",
+      "precision": "day"
+    },
+    "interview_date": "11.03一面、11.05二面（作者自述，年份由发布时间推定为2026）",
+    "published_at": "2026-11-09T21:51:15+08:00",
+    "edited_at": "2026-11-09T21:51:15+08:00",
+    "reported_role": "京东零售商品审核Agent；具体职级与职位名称未披露",
+    "recruitment_type": "一面及二面合帖；校招/社招未明确"
   }
 ]

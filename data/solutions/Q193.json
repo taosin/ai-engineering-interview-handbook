@@ -1,0 +1,31 @@
+{
+  "question_id": "Q193",
+  "title": "实现按 key 保序的任务执行器：同 key 依次执行，不同 key 可并发；怎样支持任务取消和优雅停机？",
+  "updated": "2026-12-14",
+  "assumptions": "题面为公开面经归纳，并非逐字原文。以下契约和伪代码为编者独立参考方案：单进程、固定W个worker，W≥1；key可哈希且提交后不变，提交顺序以持锁入队为准。任务接收线程安全的停止事件，必须有超时或协作退出点；不承诺强杀任意线程，也不承诺进程崩溃后内存任务不丢失。",
+  "analysis": [
+    "每个key的FIFO队列负责顺序，一个busy集合确保同一key在就绪队列或worker中最多占一个位置；每次执行一项再轮转，避免热key独占所有调度机会。",
+    "提交、关闭入口、状态迁移及key释放都在同一互斥锁下完成，消除停机时漏接任务和两个worker同时处理一个key的竞态。用户任务在锁外运行。",
+    "取消排队任务可以保证其函数不会启动；取消正在执行的任务只发送请求。收到请求不等于已停止，更不等于外部副作用已撤销。"
+  ],
+  "answer": "先说明可实现的保证：每个被接受的任务都有句柄和成功、失败或取消结果；默认停机拒绝新提交，排空已接受任务。有限时间内停机依赖任务能终止；任务无限阻塞时，既不能凭空保证“不丢任务”，也不能安全地强制回收任意线程。\n\n下面是明确伪代码，queue均为双端队列，CV为绑定同一互斥锁的条件变量。handle保存state、result、error、stop_event；只能提交给创建它的执行器，终态通知不调用用户回调。outstanding包含已接受但尚未被worker收尾的任务，包括队列中的取消占位项。\n\n```text\n初始化：closing=false\nqueues={}；busy=set()；ready=deque()；outstanding=0\n所有共享状态就绪后，启动 W 个固定 worker\n\nsubmit(key, fn):\n  with CV:\n    if closing: raise Rejected\n    h = Handle(fn, state=QUEUED, stop_event=Event())\n    queues.get_or_create(key).append(h)\n    outstanding += 1\n    if key not in busy:\n      busy.add(key); ready.append(key)\n    CV.notify_all()\n    return h\n\ncancel(h):\n  with CV:\n    if h.state == QUEUED:\n      h.state = CANCELLED       # 留占位项，worker跳过，不调用fn\n      CV.notify_all(); return CANCELLED\n    if h.state == RUNNING:\n      h.stop_event.set(); return REQUESTED\n    return ALREADY_TERMINAL\n\nworker():\n  forever:\n    with CV:\n      while ready is empty:\n        if closing and outstanding == 0: return\n        CV.wait()              # 释放锁；醒来重新检查谓词\n      key = ready.popleft()    # key仍在busy中\n      h = queues[key].popleft()\n      should_run = (h.state != CANCELLED)\n      if should_run: h.state = RUNNING\n    # 所有用户代码均在锁外，普通异常也必须收尾\n    outcome = (FAILED, null, UnexpectedTaskExit)\n    try:\n      if should_run:\n        try:\n          value = h.fn(h.stop_event)\n          outcome = (SUCCEEDED, value, null)\n        catch CooperativeCancelled as e:\n          outcome = (CANCELLED, null, e)\n        catch TaskFailure as e:\n          outcome = (FAILED, null, e)\n    finally:\n      with CV:\n        if should_run: h.state, h.result, h.error = outcome\n        outstanding -= 1\n        if queues[key] is not empty:\n          ready.append(key)    # 每轮最多一个任务，跨key轮转\n        else:\n          delete queues[key]; busy.remove(key)\n        CV.notify_all()        # 唤醒等待结果、任务或停机的线程\n\nresult(h):\n  with CV:\n    while h.state not in {SUCCEEDED, FAILED, CANCELLED}: CV.wait()\n    if h.state == SUCCEEDED: return h.result\n    if h.state == FAILED: raise h.error\n    raise Cancelled\n\nshutdown(deadline):\n  # 仅允许外部管理线程调用；worker不能等待自身退出\n  with CV:\n    closing = true; CV.notify_all()\n    while outstanding != 0:\n      if monotonic_now() >= deadline: return NOT_DRAINED\n      CV.wait(deadline - monotonic_now())\n  # 在锁外按同一截止时间join全部worker\n  # 任一worker未退出返回NOT_DRAINED，否则返回DRAINED\n```\n\nTaskFailure表示运行环境中的所有可捕获任务异常；具体实现应初始化失败outcome并兜住异常路径，不能让用户任务异常杀死worker后静默遗留队列。进程被强杀、内存耗尽等超出此内存执行器的保证。任务不能在worker内同步等待本执行器的子任务，也不能同步调用shutdown；同key子任务必死锁，跨key也可能耗尽全部worker。可用异步编排或外部协调者等待。\n\n正确性来自三个不变量：busy中的key只有一个调度名额；名额从ready移交给worker，任务结束后才放回；同key队列只从头取。取消与QUEUED→RUNNING使用同一把锁，因此不会出现“宣称排队取消成功却又启动函数”的竞态。运行中即使stop_event已设置，函数正常返回仍记成功；只有函数实际协作退出才记取消，已发生的外部动作仍需对账。参见[Q027](Q027.md)及其G01→L01恢复练习。\n\n边界验收：空执行器停机；W=1退化全局串行；A1阻塞时A2不能开始、B1在W≥2时可以开始；取消排队A2后A3能继续；运行中取消被忽略时保持RUNNING直到真实返回；A1抛异常后A2仍执行；提交与停机同时发生时任务要么明确拒绝、要么被纳入排空；非协作任务导致超时返回NOT_DRAINED，不能假报停机成功。上述为待实现的验收用例，不是已运行的生产验证。\n\n不计锁等待、条件变量唤醒及任务业务成本，单次提交、取消、出队及收尾的队列/哈希操作为期望O(1)，N个任务的数据结构操作总开销O(N)；notify_all会唤醒多个等待者，实际同步成本不承诺O(1)。空间O(N+K+W)，K为活跃key数，不含任务业务成本和调用者长期保存的已完成句柄。取消占位项由worker最终回收；生产版还应限制总队列及每key队列长度，满时明确拒绝或背压。跨key可并发不意味着无限并行；CPU密集型Python代码还需考虑解释器与执行模型。\n\n若要求进程崩溃也不丢任务，须另加持久化接收记录、恢复扫描和业务幂等。这是额外工程条件，不能把内存FIFO或“每key一把锁”称为持久化恰好一次执行。",
+  "pitfalls": [
+    "按key上锁后立即把所有任务交给线程池，worker可能都堵在同一个key上，且锁竞争顺序不保证提交顺序。",
+    "取消运行中任务后立即释放该key，会使旧任务尚未退出时新任务开始，破坏串行。",
+    "先关闭worker再排空队列；或者任务抛错后没有清理busy，导致后续任务永久停住。",
+    "把超时返回当作所有任务已经安全完成，或把业务取消当作回滚已发生副作用。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "Python: concurrent.futures cancellation and shutdown",
+      "url": "https://docs.python.org/3/library/concurrent.futures.html",
+      "supports": "取消与执行状态、shutdown等待语义及嵌套等待死锁警示；本题key调度为编者方案。"
+    },
+    {
+      "title": "Python: threading Condition and Event",
+      "url": "https://docs.python.org/3/library/threading.html",
+      "supports": "条件变量谓词循环与协作停止事件；不支持安全强杀任意运行线程。"
+    }
+  ]
+}
