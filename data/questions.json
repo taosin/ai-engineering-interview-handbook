@@ -1586,13 +1586,19 @@
     "type": "面经问题归纳",
     "question_type": "design",
     "temporal_scope": "检索范围内材料",
-    "last_curated": "2026-12-02",
-    "metadata_updated": "2026-12-02",
+    "last_curated": "2026-12-16",
+    "metadata_updated": "2026-12-16",
     "follow_ups": [
       {
         "question": "拿到历史系统与代码仓库后，如何用AI快速理解系统，并处理用户反馈的前端功能异常？",
         "source_id": "S59",
         "locator": "四、第1、5题",
+        "origin": "来源支持的追问变体"
+      },
+      {
+        "question": "怎样评测自建 Codebase Index 是否提高了 Coding Agent 的代码定位与任务完成效果？",
+        "source_id": "S77",
+        "locator": "面试内容第21项：自建Codebase Index评测。",
         "origin": "来源支持的追问变体"
       }
     ]
@@ -2777,8 +2783,16 @@
     "type": "面经问题归纳",
     "question_type": "design",
     "temporal_scope": "检索范围内材料",
-    "last_curated": "2026-11-18",
-    "metadata_updated": "2026-11-18"
+    "last_curated": "2026-12-16",
+    "metadata_updated": "2026-12-16",
+    "follow_ups": [
+      {
+        "question": "Data Agent 的多个对话共享消息池时，为什么可能串线？怎样设计会话状态与事件缓冲的隔离？",
+        "source_id": "S77",
+        "locator": "面试内容第15项：会话状态隔离与共享消息池。",
+        "origin": "来源支持的追问变体"
+      }
+    ]
   },
   {
     "id": "Q114",
@@ -4559,5 +4573,25 @@
     "last_curated": "2026-12-14",
     "metadata_updated": "2026-12-15",
     "question_type": "coding"
+  },
+  {
+    "id": "Q194",
+    "topic": "ai-coding-evaluation",
+    "question": "怎样统计 AI 代码生成率、比较生成代码与最终提交，并判断 AI 研发是否真正提效？",
+    "roles": [
+      "AI 全栈",
+      "Agent 工程师"
+    ],
+    "source_ids": [
+      "S77"
+    ],
+    "source_locators": {
+      "S77": "面试内容第3—5、12项：使用效果、代码生成率、比对与全链路研发效果。"
+    },
+    "type": "面经问题归纳",
+    "temporal_scope": "检索范围内材料",
+    "last_curated": "2026-12-16",
+    "metadata_updated": "2026-12-16",
+    "question_type": "evaluation"
   }
 ]

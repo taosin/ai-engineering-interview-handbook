@@ -2131,5 +2131,30 @@
     "reported_role": "京东零售商品审核Agent；具体职级与职位名称未披露",
     "recruitment_type": "一面及二面合帖；校招/社招未明确",
     "evidence_status": "pending"
+  },
+  {
+    "id": "S77",
+    "title": "2027 秋招｜快手 AI 全栈二面面经",
+    "company": "快手",
+    "platform": "个人技术博客",
+    "url": "https://www.yukibloom.app/post/kuai-shou-ai-quan-zhan-er-mian",
+    "date_label": "2026-09-17",
+    "date_kind": "博客页面标注发布时间",
+    "notes": "只采用面试内容编号提问；不搬运后面的复盘答案。作者自述非企业确认；B站、百度为项目经历背景，不是本场应聘公司。",
+    "last_checked": "2026-12-16",
+    "evidence": "个人博客公开自述，未获企业独立确认。",
+    "date_caveat": "页面发布与面试时间均标注2026-09-17 16:00；未披露时区与编辑时间，不能认作最新编辑时间。",
+    "verification": {
+      "status": "original",
+      "checked_on": "2026-12-16",
+      "evidence_url": "https://www.yukibloom.app/post/kuai-shou-ai-quan-zhan-er-mian",
+      "note": "直接读取完整公开博客，定位面试内容第3—5、12、15、21项；未发现付费截断。"
+    },
+    "date_evidence": {
+      "raw_label": "发布于2026-09-17 16:00；面试时间2026_0917-16:00",
+      "year_basis": "页面明确写出年份2026，编辑时间未知。",
+      "precision": "day"
+    },
+    "interview_date": "2026-09-17 16:00（作者自述，时区未披露）"
   }
 ]
