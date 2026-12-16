@@ -1,7 +1,7 @@
 {
   "question_id": "Q156",
   "title": "怎样依据 QPS，以及 I/O 密集或 CPU 密集的工作负载，设计异步线程池参数？",
-  "updated": "2026-12-08",
+  "updated": "2026-12-17",
   "assumptions": "以Java ThreadPoolExecutor为例；实际参数取决于服务时间分布、下游并发上限和CPU配额。",
   "analysis": [
     "QPS必须结合服务时间转换成并发需求，平均值不足以约束长尾。",
@@ -20,12 +20,20 @@
     {
       "question": "解释Java线程池，并说明如果重新设计一个线程池，会怎样组织它。",
       "answer": "线程池管理任务队列、工作线程、生命周期和拒绝策略，使提交与执行解耦。重新设计时先定义有界队列、最小和最大worker、线程工厂、空闲回收、任务包装器及shutdown语义；worker循环取任务并捕获异常，完成后清理上下文和记录指标。确保并发创建不超过上限、停止后拒绝新任务，区分优雅排空与立即取消。"
+    },
+    {
+      "question": "父任务和子任务提交到同一线程池时，什么条件下会死锁，如何避免？",
+      "answer": "不是提交到同一池就必然死锁，关键是父任务是否同步等待子任务，以及还有没有能执行子任务的worker。例如单worker池中，父任务提交子任务后调用Future.result等待，子任务只能排队，双方无法推进。N个worker都被等待子任务的父任务占住时同样会发生线程饥饿死锁。\n\n优先用异步组合和回调，让父任务提交后释放worker，或由池外协调线程等待。必要时分离父子任务的执行资源，但仍要限制队列和下游并发，并检查跨池循环依赖；不能认为把线程数调大就解决所有嵌套等待。适合直接计算的子任务可在当前任务内执行，避免为细小步骤建立同步依赖。\n\n超时能让等待方返回，不保证子任务已经停止；运行任务应协作取消并处理已发生的副作用。排查时看线程栈是否集中等待Future、队列中是否仍有子任务、活跃worker是否全部被占。验收单worker、全部worker被父任务占用、子任务异常和超时取消等情况。"
     }
   ],
   "references": [
     {
       "title": "Java ThreadPoolExecutor",
       "url": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/concurrent/ThreadPoolExecutor.html"
+    },
+    {
+      "title": "Python: ThreadPoolExecutor deadlocks",
+      "url": "https://docs.python.org/3/library/concurrent.futures.html"
     }
   ]
 }

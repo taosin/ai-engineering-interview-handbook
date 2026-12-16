@@ -2156,5 +2156,33 @@
       "precision": "day"
     },
     "interview_date": "2026-09-17 16:00（作者自述，时区未披露）"
+  },
+  {
+    "id": "S78",
+    "title": "小红书Agent开发一面",
+    "company": "小红书",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/feed/main/detail/eee9b6130c0f45a6bb8b657e0de1263b",
+    "date_label": "2026-12-15",
+    "date_kind": "公开SSR主帖创建时间",
+    "notes": "岗位标题为Agent开发，作者反问称团队主营后端。本次只采用小红书编号1—23段；文末字节经历不归属小红书，评论也不作出题证据。",
+    "last_checked": "2026-12-17",
+    "evidence": "个人面经自述，非企业官方确认。",
+    "date_caveat": "正文明确写2026/12/15日；创建与编辑时间相同，不据抓取日改写面试日期。",
+    "verification": {
+      "status": "original",
+      "checked_on": "2026-12-17",
+      "evidence_url": "https://www.nowcoder.com/feed/main/detail/eee9b6130c0f45a6bb8b657e0de1263b",
+      "note": "12月16日访问为空页，17日恢复公开主帖；createdAt与editTime均为1797319362000，核对第5—7、16、23项。"
+    },
+    "date_evidence": {
+      "raw_label": "createdAt=1797319362000; editTime=1797319362000; 正文2026/12/15日",
+      "year_basis": "Asia/Shanghai转换为2026-12-15T15:22:42+08:00",
+      "precision": "day"
+    },
+    "interview_date": "2026-12-15（作者自述）",
+    "published_at": "2026-12-15T15:22:42+08:00",
+    "edited_at": "2026-12-15T15:22:42+08:00",
+    "reported_role": "Agent开发；团队主营后端开发"
   }
 ]

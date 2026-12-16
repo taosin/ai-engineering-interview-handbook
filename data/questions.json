@@ -3758,8 +3758,8 @@
     "type": "面经问题归纳",
     "question_type": "design",
     "temporal_scope": "检索范围内材料",
-    "last_curated": "2026-12-04",
-    "metadata_updated": "2026-12-04",
+    "last_curated": "2026-12-17",
+    "metadata_updated": "2026-12-17",
     "follow_ups": [
       {
         "question": "核心线程、队列和最大线程数都满后，新任务如何处理，默认拒绝策略是什么？",
@@ -3771,6 +3771,12 @@
         "question": "解释Java线程池，并说明如果重新设计一个线程池，会怎样组织它。",
         "source_id": "S65",
         "locator": "第7—8题",
+        "origin": "来源支持的追问变体"
+      },
+      {
+        "question": "父任务和子任务提交到同一线程池时，什么条件下会死锁，如何避免？",
+        "source_id": "S78",
+        "locator": "主帖第23项：父子任务同时进入线程池。",
         "origin": "来源支持的追问变体"
       }
     ]
@@ -4238,8 +4244,16 @@
     "type": "面经问题归纳",
     "question_type": "debugging",
     "temporal_scope": "检索范围内材料",
-    "last_curated": "2026-12-07",
-    "metadata_updated": "2026-12-07"
+    "last_curated": "2026-12-17",
+    "metadata_updated": "2026-12-17",
+    "follow_ups": [
+      {
+        "question": "消息积压时，为什么增加消费者可能无效？下游连接池耗尽时应怎样定位和处理？",
+        "source_id": "S78",
+        "locator": "主帖第5—7项：消息积压、增加消费者无效和连接池耗尽。",
+        "origin": "来源支持的追问变体"
+      }
+    ]
   },
   {
     "id": "Q179",
@@ -4593,5 +4607,25 @@
     "last_curated": "2026-12-16",
     "metadata_updated": "2026-12-16",
     "question_type": "evaluation"
+  },
+  {
+    "id": "Q195",
+    "topic": "fullstack",
+    "question": "怎样设计短链接服务，将长链接映射为短码，并可靠地解析、跳转和管理失效链接？",
+    "roles": [
+      "AI 全栈",
+      "Agent Infra"
+    ],
+    "source_ids": [
+      "S78"
+    ],
+    "source_locators": {
+      "S78": "小红书主帖第16项：长链转短链及映射关系；解析、失效处理为解答展开边界。"
+    },
+    "type": "面经问题归纳",
+    "temporal_scope": "检索范围内材料",
+    "last_curated": "2026-12-17",
+    "metadata_updated": "2026-12-17",
+    "question_type": "design"
   }
 ]
