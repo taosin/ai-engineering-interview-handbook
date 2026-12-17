@@ -171,12 +171,13 @@ LLM-1通过后，把检索基线与证据标注并入主线作品；先建立可
 - [Q189](../questions/by-id/Q189.md) 强化学习训练中的策略熵崩塌是什么，怎样识别并缓解？
 - [Q190](../questions/by-id/Q190.md) 面对多个任务，怎样选择单个或多个 Teacher 蒸馏，并处理任务训练不均衡？
 - [Q191](../questions/by-id/Q191.md) MoE 模型做 SFT 或强化学习时，Router 是否应该参与训练？
+- [Q196](../questions/by-id/Q196.md) 如何设计一个结合多方面数据，诊断生活服务业务销量下降原因的 Agent？
 
 ## 全部适用题
 
-共 82 道。这里包含新增题，按主题定位，避免重复阅读多份题目正文。
+共 83 道。这里包含新增题，按主题定位，避免重复阅读多份题目正文。
 
-- **Agent 架构与编排**：[Q001](../questions/by-id/Q001.md) · [Q002](../questions/by-id/Q002.md) · [Q003](../questions/by-id/Q003.md) · [Q053](../questions/by-id/Q053.md) · [Q077](../questions/by-id/Q077.md) · [Q095](../questions/by-id/Q095.md) · [Q124](../questions/by-id/Q124.md)
+- **Agent 架构与编排**：[Q001](../questions/by-id/Q001.md) · [Q002](../questions/by-id/Q002.md) · [Q003](../questions/by-id/Q003.md) · [Q053](../questions/by-id/Q053.md) · [Q077](../questions/by-id/Q077.md) · [Q095](../questions/by-id/Q095.md) · [Q124](../questions/by-id/Q124.md) · [Q196](../questions/by-id/Q196.md)
 - **记忆与上下文**：[Q012](../questions/by-id/Q012.md) · [Q088](../questions/by-id/Q088.md) · [Q093](../questions/by-id/Q093.md) · [Q099](../questions/by-id/Q099.md) · [Q117](../questions/by-id/Q117.md) · [Q140](../questions/by-id/Q140.md)
 - **工具、MCP 与权限**：[Q118](../questions/by-id/Q118.md)
 - **RAG 与知识质量**：[Q019](../questions/by-id/Q019.md) · [Q020](../questions/by-id/Q020.md) · [Q021](../questions/by-id/Q021.md) · [Q022](../questions/by-id/Q022.md) · [Q023](../questions/by-id/Q023.md) · [Q024](../questions/by-id/Q024.md) · [Q056](../questions/by-id/Q056.md) · [Q078](../questions/by-id/Q078.md) · [Q089](../questions/by-id/Q089.md) · [Q105](../questions/by-id/Q105.md) · [Q108](../questions/by-id/Q108.md) · [Q125](../questions/by-id/Q125.md) · [Q137](../questions/by-id/Q137.md)

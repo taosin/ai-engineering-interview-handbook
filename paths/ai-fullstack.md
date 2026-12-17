@@ -173,12 +173,13 @@ FS-1通过后，把工作台和故障证据带回主线验收；FS-2/FS-3作为�
 - [Q182](../questions/by-id/Q182.md) 最多调用12次工具，并希望60秒内返回时，怎样设计排障Agent，组织指标、日志和知识库查询？
 - [Q193](../questions/by-id/Q193.md) 实现按 key 保序的任务执行器：同 key 依次执行，不同 key 可并发；怎样支持任务取消和优雅停机？
 - [Q194](../questions/by-id/Q194.md) 怎样统计 AI 代码生成率、比较生成代码与最终提交，并判断 AI 研发是否真正提效？
+- [Q196](../questions/by-id/Q196.md) 如何设计一个结合多方面数据，诊断生活服务业务销量下降原因的 Agent？
 
 ## 全部适用题
 
-共 138 道。这里包含新增题，按主题定位，避免重复阅读多份题目正文。
+共 139 道。这里包含新增题，按主题定位，避免重复阅读多份题目正文。
 
-- **Agent 架构与编排**：[Q001](../questions/by-id/Q001.md) · [Q002](../questions/by-id/Q002.md) · [Q003](../questions/by-id/Q003.md) · [Q004](../questions/by-id/Q004.md) · [Q005](../questions/by-id/Q005.md) · [Q006](../questions/by-id/Q006.md) · [Q077](../questions/by-id/Q077.md) · [Q079](../questions/by-id/Q079.md) · [Q080](../questions/by-id/Q080.md) · [Q092](../questions/by-id/Q092.md) · [Q096](../questions/by-id/Q096.md) · [Q103](../questions/by-id/Q103.md) · [Q104](../questions/by-id/Q104.md) · [Q116](../questions/by-id/Q116.md) · [Q124](../questions/by-id/Q124.md)
+- **Agent 架构与编排**：[Q001](../questions/by-id/Q001.md) · [Q002](../questions/by-id/Q002.md) · [Q003](../questions/by-id/Q003.md) · [Q004](../questions/by-id/Q004.md) · [Q005](../questions/by-id/Q005.md) · [Q006](../questions/by-id/Q006.md) · [Q077](../questions/by-id/Q077.md) · [Q079](../questions/by-id/Q079.md) · [Q080](../questions/by-id/Q080.md) · [Q092](../questions/by-id/Q092.md) · [Q096](../questions/by-id/Q096.md) · [Q103](../questions/by-id/Q103.md) · [Q104](../questions/by-id/Q104.md) · [Q116](../questions/by-id/Q116.md) · [Q124](../questions/by-id/Q124.md) · [Q196](../questions/by-id/Q196.md)
 - **记忆与上下文**：[Q140](../questions/by-id/Q140.md)
 - **工具、MCP 与权限**：[Q082](../questions/by-id/Q082.md) · [Q091](../questions/by-id/Q091.md) · [Q094](../questions/by-id/Q094.md) · [Q106](../questions/by-id/Q106.md) · [Q118](../questions/by-id/Q118.md)
 - **RAG 与知识质量**：[Q019](../questions/by-id/Q019.md) · [Q020](../questions/by-id/Q020.md) · [Q021](../questions/by-id/Q021.md) · [Q022](../questions/by-id/Q022.md) · [Q023](../questions/by-id/Q023.md) · [Q024](../questions/by-id/Q024.md) · [Q078](../questions/by-id/Q078.md) · [Q105](../questions/by-id/Q105.md) · [Q125](../questions/by-id/Q125.md) · [Q137](../questions/by-id/Q137.md)

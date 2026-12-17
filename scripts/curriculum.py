@@ -88,7 +88,7 @@ def render_curriculum(coverage, interviews, questions, learning, catalog, answer
     lines += [f'| {k} | {v} |' for k, v in coverage['levels'].items()]
     counts = Counter(q['question_type'] for q in questions)
     lines += ['', '## 当前全库分布', '', ' · '.join(f"{catalog['question_types'][k]} {counts[k]}" for k in catalog['question_types']), '',
-              f"来源归纳题 {len(questions)} 道，均附本地题解；其中精选深度解析 {len(answer_map)} 道。这些数目不表示完整度百分比或读者通过率。", '']
+              f"研习题 {len(questions)} 道，均附本地题解；其中精选深度解析 {len(answer_map)} 道。出处待核实题按页面标注，不计作公司实问。这些数目不表示完整度百分比或读者通过率。", '']
     for role_id, role_name in roles.items():
         lines += [f'<a id="{role_id}"></a>', f'## {role_name}', '', '| 模块 / 优先级 / 目标层次 | 题目与深度解析 | 目标题型 / 当前缺口 | 实践入口 |', '| --- | --- | --- | --- |']
         items = [r for r in coverage['requirements'] if r['role_id'] == role_id]

@@ -1734,8 +1734,8 @@
     "type": "面经问题归纳",
     "question_type": "project",
     "temporal_scope": "检索范围内材料",
-    "last_curated": "2026-12-03",
-    "metadata_updated": "2026-12-03",
+    "last_curated": "2026-12-18",
+    "metadata_updated": "2026-12-18",
     "follow_ups": [
       {
         "question": "怎样说明实习项目的完整研发过程、自己负责的部分和跨团队配合？",
@@ -1747,6 +1747,12 @@
         "question": "现场共享屏幕运行项目，并解释各模块的设计理由与技术选型。",
         "source_id": "S63",
         "locator": "第4、7—9题",
+        "origin": "来源支持的追问变体"
+      },
+      {
+        "question": "怎样设计一站式需求交付平台，并在保证质量的前提下优化运行成本？",
+        "source_id": "S79",
+        "locator": "二面第4项：一站式需求交付平台及成本优化。",
         "origin": "来源支持的追问变体"
       }
     ]
@@ -4626,6 +4632,27 @@
     "temporal_scope": "检索范围内材料",
     "last_curated": "2026-12-17",
     "metadata_updated": "2026-12-17",
+    "question_type": "design"
+  },
+  {
+    "id": "Q196",
+    "topic": "agent-architecture",
+    "question": "如何设计一个结合多方面数据，诊断生活服务业务销量下降原因的 Agent？",
+    "roles": [
+      "AI 全栈",
+      "Agent 工程师",
+      "LLM 应用开发"
+    ],
+    "source_ids": [
+      "S79"
+    ],
+    "source_locators": {
+      "S79": "二面第5项：生活服务场景下结合多方面数据分析销量差的原因。"
+    },
+    "type": "面经问题归纳",
+    "temporal_scope": "检索范围内材料",
+    "last_curated": "2026-12-18",
+    "metadata_updated": "2026-12-18",
     "question_type": "design"
   }
 ]

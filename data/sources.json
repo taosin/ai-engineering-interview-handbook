@@ -2184,5 +2184,32 @@
     "published_at": "2026-12-15T15:22:42+08:00",
     "edited_at": "2026-12-15T15:22:42+08:00",
     "reported_role": "Agent开发；团队主营后端开发"
+  },
+  {
+    "id": "S79",
+    "title": "快手 AI 全栈开发 面经",
+    "company": "快手",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/feed/main/detail/b65f5ee779b34f1399be9d97bbae3937",
+    "date_label": "2026-10-20",
+    "date_kind": "公开SSR主帖创建时间",
+    "notes": "作者标注为回忆版，省略实习细节相关问题；任职标签字节跳动不是本场应聘公司。并发编码题缺乏完整约束，不自行补成原题。",
+    "last_checked": "2026-12-18",
+    "evidence": "个人面经自述，未获企业独立确认。",
+    "date_caveat": "timeline写10.15一面、10.19二面，年份依据创建时间推定；创建与编辑时间相同。",
+    "verification": {
+      "status": "original",
+      "checked_on": "2026-12-18",
+      "evidence_url": "https://www.nowcoder.com/feed/main/detail/b65f5ee779b34f1399be9d97bbae3937",
+      "note": "前次访问失败，本次完整读取公开主帖；createdAt与editTime均为1792511155000，采纳二面第4—5项。"
+    },
+    "date_evidence": {
+      "raw_label": "createdAt=1792511155000; editTime=1792511155000; timeline 10.15/10.19",
+      "year_basis": "Asia/Shanghai转换为2026-10-20T23:45:55+08:00；面试年份由创建时间推定。",
+      "precision": "day"
+    },
+    "interview_date": "10月15日一面、10月19日二面（作者自述，年份推定2026）",
+    "published_at": "2026-10-20T23:45:55+08:00",
+    "edited_at": "2026-10-20T23:45:55+08:00"
   }
 ]
