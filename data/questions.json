@@ -4654,5 +4654,24 @@
     "last_curated": "2026-12-18",
     "metadata_updated": "2026-12-18",
     "question_type": "design"
+  },
+  {
+    "id": "Q197",
+    "topic": "fullstack",
+    "question": "Next.js 页面显示错误与浏览器控制台报错有什么关系，怎样定位错误发生在服务端还是客户端？",
+    "roles": [
+      "AI 全栈"
+    ],
+    "source_ids": [
+      "S80"
+    ],
+    "source_locators": {
+      "S80": "主帖第2项前端问题中的Next.js报错位置与来源。"
+    },
+    "type": "面经问题归纳",
+    "temporal_scope": "检索范围内材料",
+    "last_curated": "2026-12-19",
+    "metadata_updated": "2026-12-19",
+    "question_type": "debugging"
   }
 ]

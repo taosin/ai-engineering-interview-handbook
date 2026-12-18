@@ -2211,5 +2211,32 @@
     "interview_date": "10月15日一面、10月19日二面（作者自述，年份推定2026）",
     "published_at": "2026-10-20T23:45:55+08:00",
     "edited_at": "2026-10-20T23:45:55+08:00"
+  },
+  {
+    "id": "S80",
+    "title": "科大讯飞 AI全栈开发 一面",
+    "company": "科大讯飞",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/feed/main/detail/28c95d580a13429c9aa43fd0fed2f1d7",
+    "date_label": "2026-10-17",
+    "date_kind": "公开SSR创建时间；页面显示编辑时间",
+    "notes": "主帖第2项明确问Next.js页面报错与控制台报错；原帖未指定框架版本和路由模式。",
+    "last_checked": "2026-12-19",
+    "evidence": "个人面经自述，未获企业独立确认。",
+    "date_caveat": "正文10.16为作者自述面试月日，年份由创建时间推定；页面10-17 15:11已编辑不是最初发布时间。",
+    "verification": {
+      "status": "original",
+      "checked_on": "2026-12-19",
+      "evidence_url": "https://www.nowcoder.com/feed/main/detail/28c95d580a13429c9aa43fd0fed2f1d7?sourceSSR=post",
+      "note": "完整读取公开主帖第2项；公开SSR创建1792210817000、编辑1792221062000分别换算。"
+    },
+    "date_evidence": {
+      "raw_label": "createdAt=1792210817000; editTime=1792221062000; 正文10.16",
+      "year_basis": "公开SSR时间戳按Asia/Shanghai转换为2026年；面试年份为推定。",
+      "precision": "day"
+    },
+    "interview_date": "10月16日（作者自述，年份推定2026）",
+    "published_at": "2026-10-17T12:20:17+08:00",
+    "edited_at": "2026-10-17T15:11:02+08:00"
   }
 ]
