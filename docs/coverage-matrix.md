@@ -2,7 +2,7 @@
 
 # 岗位与内容覆盖矩阵
 
-核对日期：2026-12-19。本表是编者准备规划，不是招聘要求调查、题目频率或能力评分。
+核对日期：2026-12-20。本表是编者准备规划，不是招聘要求调查、题目频率或能力评分。
 
 每个格子列出一组相关题作为检查入口，不表示它们涵盖模块全部知识。岗位选题与核心/拓展、目标难度均为编者判断；同一题可在多行出现，禁止相加当作独立题数。
 
@@ -16,9 +16,9 @@
 
 ## 当前全库分布
 
-原理与比较 31 · 方案设计 102 · 故障定位 10 · 项目与实践复盘 15 · 验证与评测 15 · 现场编码 24
+原理与比较 31 · 方案设计 103 · 故障定位 10 · 项目与实践复盘 15 · 验证与评测 15 · 现场编码 24
 
-研习题 197 道，均附本地题解；其中精选深度解析 12 道。出处待核实题按页面标注，不计作公司实问。这些数目不表示完整度百分比或读者通过率。
+研习题 198 道，均附本地题解；其中精选深度解析 12 道。出处待核实题按页面标注，不计作公司实问。这些数目不表示完整度百分比或读者通过率。
 
 <a id="ai-fullstack"></a>
 ## AI 全栈
@@ -36,7 +36,7 @@
 | 评测与成本取舍 / 核心 / 综合 | [Q024](../questions/by-id/Q024.md) · [Q041](../questions/by-id/Q041.md) · [Q042](../questions/by-id/Q042.md) · [Q053](../questions/by-id/Q053.md) · [Q058](../questions/by-id/Q058.md) · [Q071](../questions/by-id/Q071.md) · [Q085](../questions/by-id/Q085.md) · [Q100](../questions/by-id/Q100.md) · [Q102](../questions/by-id/Q102.md) · [Q150](../questions/by-id/Q150.md) · [Q151](../questions/by-id/Q151.md) · [Q152](../questions/by-id/Q152.md) · [Q160](../questions/by-id/Q160.md) · [Q194](../questions/by-id/Q194.md)<br>深度解析 2/14：[Q041 解析](../learning/answers/controlled-agent-comparison.md) · [Q102 解析](../learning/answers/prompt-cache-versus-kv-cache.md) | 验证与评测、现场编码<br>缺：现场编码 | [L04 · 报告写着全胜，失败任务却没被统计](../learning/labs/evaluation-missing-failures.md)（有实现） |
 | 现场编码与边界 / 核心 / 基础 | [Q043](../questions/by-id/Q043.md) · [Q044](../questions/by-id/Q044.md) · [Q045](../questions/by-id/Q045.md) · [Q046](../questions/by-id/Q046.md) · [Q047](../questions/by-id/Q047.md) · [Q048](../questions/by-id/Q048.md) · [Q111](../questions/by-id/Q111.md) · [Q122](../questions/by-id/Q122.md) · [Q154](../questions/by-id/Q154.md) · [Q155](../questions/by-id/Q155.md) · [Q158](../questions/by-id/Q158.md) · [Q159](../questions/by-id/Q159.md) · [Q161](../questions/by-id/Q161.md) · [Q163](../questions/by-id/Q163.md) · [Q164](../questions/by-id/Q164.md) · [Q166](../questions/by-id/Q166.md) · [Q167](../questions/by-id/Q167.md) · [Q172](../questions/by-id/Q172.md) · [Q177](../questions/by-id/Q177.md) · [Q179](../questions/by-id/Q179.md) · [Q181](../questions/by-id/Q181.md) · [Q186](../questions/by-id/Q186.md) · [Q193](../questions/by-id/Q193.md)<br>深度解析 1/23：[Q044 解析](../learning/answers/lru-ttl-concurrency.md) | 现场编码<br>所列主要题型已出现；仍需审查深度 | 尚无对应 L 实验 |
 | AI 研发与项目交付 / 核心 / 综合 | [Q037](../questions/by-id/Q037.md) · [Q038](../questions/by-id/Q038.md) · [Q039](../questions/by-id/Q039.md) · [Q040](../questions/by-id/Q040.md) · [Q057](../questions/by-id/Q057.md) · [Q058](../questions/by-id/Q058.md) · [Q059](../questions/by-id/Q059.md) · [Q063](../questions/by-id/Q063.md) · [Q064](../questions/by-id/Q064.md) · [Q069](../questions/by-id/Q069.md) · [Q070](../questions/by-id/Q070.md) · [Q072](../questions/by-id/Q072.md) · [Q076](../questions/by-id/Q076.md) · [Q079](../questions/by-id/Q079.md) · [Q080](../questions/by-id/Q080.md) · [Q110](../questions/by-id/Q110.md) · [Q127](../questions/by-id/Q127.md) · [Q149](../questions/by-id/Q149.md) · [Q162](../questions/by-id/Q162.md)<br>深度解析 0/19：已有本地题解，深度练习待扩展 | 项目与实践复盘、故障定位<br>缺：故障定位 | 尚无对应 L 实验 |
-| 部署、容量与运维 / 拓展 / 综合 | [Q025](../questions/by-id/Q025.md) · [Q005](../questions/by-id/Q005.md) · [Q054](../questions/by-id/Q054.md) · [Q087](../questions/by-id/Q087.md) · [Q120](../questions/by-id/Q120.md) · [Q126](../questions/by-id/Q126.md)<br>深度解析 0/6：已有本地题解，深度练习待扩展 | 方案设计、故障定位<br>所列主要题型已出现；仍需审查深度 | 尚无对应 L 实验 |
+| 部署、容量与运维 / 拓展 / 综合 | [Q025](../questions/by-id/Q025.md) · [Q005](../questions/by-id/Q005.md) · [Q054](../questions/by-id/Q054.md) · [Q087](../questions/by-id/Q087.md) · [Q120](../questions/by-id/Q120.md) · [Q126](../questions/by-id/Q126.md) · [Q198](../questions/by-id/Q198.md)<br>深度解析 0/7：已有本地题解，深度练习待扩展 | 方案设计、故障定位<br>所列主要题型已出现；仍需审查深度 | 尚无对应 L 实验 |
 
 具体待补内容：
 
@@ -141,7 +141,7 @@
 | 评测与成本取舍 / 核心 / 综合 | [Q024](../questions/by-id/Q024.md) · [Q041](../questions/by-id/Q041.md) · [Q042](../questions/by-id/Q042.md) · [Q053](../questions/by-id/Q053.md) · [Q058](../questions/by-id/Q058.md) · [Q071](../questions/by-id/Q071.md) · [Q085](../questions/by-id/Q085.md) · [Q100](../questions/by-id/Q100.md) · [Q102](../questions/by-id/Q102.md) · [Q112](../questions/by-id/Q112.md) · [Q115](../questions/by-id/Q115.md) · [Q150](../questions/by-id/Q150.md) · [Q151](../questions/by-id/Q151.md) · [Q152](../questions/by-id/Q152.md) · [Q160](../questions/by-id/Q160.md) · [Q187](../questions/by-id/Q187.md)<br>深度解析 2/16：[Q041 解析](../learning/answers/controlled-agent-comparison.md) · [Q102 解析](../learning/answers/prompt-cache-versus-kv-cache.md) | 验证与评测、现场编码<br>缺：现场编码 | [L04 · 报告写着全胜，失败任务却没被统计](../learning/labs/evaluation-missing-failures.md)（有实现） |
 | 现场编码与边界 / 核心 / 基础 | [Q043](../questions/by-id/Q043.md) · [Q044](../questions/by-id/Q044.md) · [Q045](../questions/by-id/Q045.md) · [Q046](../questions/by-id/Q046.md) · [Q047](../questions/by-id/Q047.md) · [Q048](../questions/by-id/Q048.md) · [Q123](../questions/by-id/Q123.md) · [Q154](../questions/by-id/Q154.md) · [Q155](../questions/by-id/Q155.md) · [Q161](../questions/by-id/Q161.md) · [Q163](../questions/by-id/Q163.md) · [Q164](../questions/by-id/Q164.md) · [Q166](../questions/by-id/Q166.md) · [Q167](../questions/by-id/Q167.md) · [Q172](../questions/by-id/Q172.md) · [Q177](../questions/by-id/Q177.md) · [Q179](../questions/by-id/Q179.md) · [Q181](../questions/by-id/Q181.md) · [Q186](../questions/by-id/Q186.md) · [Q193](../questions/by-id/Q193.md)<br>深度解析 1/20：[Q044 解析](../learning/answers/lru-ttl-concurrency.md) | 现场编码<br>所列主要题型已出现；仍需审查深度 | 尚无对应 L 实验 |
 | AI 研发与项目交付 / 拓展 / 综合 | [Q037](../questions/by-id/Q037.md) · [Q038](../questions/by-id/Q038.md) · [Q039](../questions/by-id/Q039.md) · [Q040](../questions/by-id/Q040.md) · [Q057](../questions/by-id/Q057.md) · [Q058](../questions/by-id/Q058.md) · [Q059](../questions/by-id/Q059.md) · [Q063](../questions/by-id/Q063.md) · [Q064](../questions/by-id/Q064.md) · [Q069](../questions/by-id/Q069.md) · [Q070](../questions/by-id/Q070.md) · [Q072](../questions/by-id/Q072.md) · [Q076](../questions/by-id/Q076.md) · [Q079](../questions/by-id/Q079.md) · [Q080](../questions/by-id/Q080.md) · [Q149](../questions/by-id/Q149.md)<br>深度解析 0/16：已有本地题解，深度练习待扩展 | 项目与实践复盘、故障定位<br>缺：故障定位 | 尚无对应 L 实验 |
-| 部署、容量与运维 / 核心 / 综合 | [Q025](../questions/by-id/Q025.md) · [Q005](../questions/by-id/Q005.md) · [Q054](../questions/by-id/Q054.md) · [Q087](../questions/by-id/Q087.md) · [Q114](../questions/by-id/Q114.md) · [Q120](../questions/by-id/Q120.md) · [Q126](../questions/by-id/Q126.md) · [Q144](../questions/by-id/Q144.md) · [Q148](../questions/by-id/Q148.md)<br>深度解析 0/9：已有本地题解，深度练习待扩展 | 方案设计、故障定位<br>所列主要题型已出现；仍需审查深度 | 尚无对应 L 实验 |
+| 部署、容量与运维 / 核心 / 综合 | [Q025](../questions/by-id/Q025.md) · [Q005](../questions/by-id/Q005.md) · [Q054](../questions/by-id/Q054.md) · [Q087](../questions/by-id/Q087.md) · [Q114](../questions/by-id/Q114.md) · [Q120](../questions/by-id/Q120.md) · [Q126](../questions/by-id/Q126.md) · [Q144](../questions/by-id/Q144.md) · [Q148](../questions/by-id/Q148.md) · [Q198](../questions/by-id/Q198.md)<br>深度解析 0/10：已有本地题解，深度练习待扩展 | 方案设计、故障定位<br>所列主要题型已出现；仍需审查深度 | 尚无对应 L 实验 |
 
 具体待补内容：
 

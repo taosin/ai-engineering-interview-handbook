@@ -2238,5 +2238,32 @@
     "interview_date": "10月16日（作者自述，年份推定2026）",
     "published_at": "2026-10-17T12:20:17+08:00",
     "edited_at": "2026-10-17T15:11:02+08:00"
+  },
+  {
+    "id": "S81",
+    "title": "阿里千问 agent infra 一面",
+    "company": "阿里巴巴",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/feed/main/detail/10d5334563244bc4a248c155b71fb083",
+    "date_label": "2026-08-16",
+    "date_kind": "公开SSR创建时间；页面显示编辑时间",
+    "notes": "只采纳主帖千万级对象内存问题；多数组交集未明确输入约束，本轮不扩写。",
+    "last_checked": "2026-12-20",
+    "evidence": "个人面经自述，未获企业独立确认。",
+    "date_caveat": "页面08-28 23:32是编辑时间；正文未给实际面试日期，保持未知。",
+    "verification": {
+      "status": "original",
+      "checked_on": "2026-12-20",
+      "evidence_url": "https://www.nowcoder.com/feed/main/detail/10d5334563244bc4a248c155b71fb083",
+      "note": "第三方归档仅用于发现链接，直接读取公开主帖；创建1786840247000、编辑1787931141000。"
+    },
+    "date_evidence": {
+      "raw_label": "createdAt=1786840247000; editTime=1787931141000",
+      "year_basis": "Asia/Shanghai换算：创建2026-08-16T08:30:47+08:00，编辑2026-08-28T23:32:21+08:00。",
+      "precision": "day"
+    },
+    "interview_date": null,
+    "published_at": "2026-08-16T08:30:47+08:00",
+    "edited_at": "2026-08-28T23:32:21+08:00"
   }
 ]

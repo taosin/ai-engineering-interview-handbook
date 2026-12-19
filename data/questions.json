@@ -4673,5 +4673,25 @@
     "last_curated": "2026-12-19",
     "metadata_updated": "2026-12-19",
     "question_type": "debugging"
+  },
+  {
+    "id": "Q198",
+    "topic": "fullstack",
+    "question": "需要常驻千万级对象时，怎样分析内存开销并降低占用？",
+    "roles": [
+      "AI 全栈",
+      "Agent Infra"
+    ],
+    "source_ids": [
+      "S81"
+    ],
+    "source_locators": {
+      "S81": "主帖第5行问题：千万级对象如何减少内存占用。"
+    },
+    "type": "面经问题归纳",
+    "temporal_scope": "检索范围内材料",
+    "last_curated": "2026-12-20",
+    "metadata_updated": "2026-12-20",
+    "question_type": "design"
   }
 ]
