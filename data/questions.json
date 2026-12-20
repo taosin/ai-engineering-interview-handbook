@@ -4693,5 +4693,45 @@
     "last_curated": "2026-12-20",
     "metadata_updated": "2026-12-20",
     "question_type": "design"
+  },
+  {
+    "id": "Q199",
+    "topic": "fullstack",
+    "question": "Redis 大 Key 和热 Key 有什么危害，怎样定位并缓解？",
+    "roles": [
+      "AI 全栈",
+      "Agent Infra"
+    ],
+    "source_ids": [
+      "S82"
+    ],
+    "source_locators": {
+      "S82": "主帖第5—7项：大Key/热Key危害、定位和缓解。"
+    },
+    "type": "面经问题归纳",
+    "temporal_scope": "检索范围内材料",
+    "last_curated": "2026-12-21",
+    "metadata_updated": "2026-12-21",
+    "question_type": "debugging"
+  },
+  {
+    "id": "Q200",
+    "topic": "fullstack",
+    "question": "Redis Sentinel 与 Cluster 如何选型，节点故障时分别怎样恢复？",
+    "roles": [
+      "AI 全栈",
+      "Agent Infra"
+    ],
+    "source_ids": [
+      "S82"
+    ],
+    "source_locators": {
+      "S82": "主帖第8—10项：部署区别、Sentinel限制及节点故障处理。"
+    },
+    "type": "面经问题归纳",
+    "temporal_scope": "检索范围内材料",
+    "last_curated": "2026-12-21",
+    "metadata_updated": "2026-12-21",
+    "question_type": "concept"
   }
 ]

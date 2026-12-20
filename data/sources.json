@@ -2265,5 +2265,32 @@
     "interview_date": null,
     "published_at": "2026-08-16T08:30:47+08:00",
     "edited_at": "2026-08-28T23:32:21+08:00"
+  },
+  {
+    "id": "S82",
+    "title": "28届选手复健！快手AI应用开发一面",
+    "company": "快手",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/feed/main/detail/ede501abc16f445faf1ae77e8cbb9965",
+    "date_label": "2026-12-11",
+    "date_kind": "公开SSR创建时间",
+    "notes": "公开主帖含21项，采纳第5—10项；算法仅记得字符串贪心，缺少题面，不扩写。",
+    "last_checked": "2026-12-21",
+    "evidence": "个人面经自述，未获企业独立确认。",
+    "date_caveat": "创建与编辑分别记录；正文只给时长，没有面试发生日期。",
+    "verification": {
+      "status": "original",
+      "checked_on": "2026-12-21",
+      "evidence_url": "https://www.nowcoder.com/feed/main/detail/ede501abc16f445faf1ae77e8cbb9965",
+      "note": "搜索读取器只返回框架，但直接读取公开HTML可见完整主帖；第三方归档仅用于发现链接。"
+    },
+    "date_evidence": {
+      "raw_label": "createdAt=1796950219000; editTime=1796955146000",
+      "year_basis": "Asia/Shanghai换算：创建2026-12-11T08:50:19+08:00，编辑2026-12-11T10:12:26+08:00。",
+      "precision": "day"
+    },
+    "interview_date": null,
+    "published_at": "2026-12-11T08:50:19+08:00",
+    "edited_at": "2026-12-11T10:12:26+08:00"
   }
 ]
