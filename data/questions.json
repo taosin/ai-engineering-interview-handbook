@@ -1734,8 +1734,8 @@
     "type": "面经问题归纳",
     "question_type": "project",
     "temporal_scope": "检索范围内材料",
-    "last_curated": "2026-12-18",
-    "metadata_updated": "2026-12-18",
+    "last_curated": "2026-12-22",
+    "metadata_updated": "2026-12-22",
     "follow_ups": [
       {
         "question": "怎样说明实习项目的完整研发过程、自己负责的部分和跨团队配合？",
@@ -1753,6 +1753,12 @@
         "question": "怎样设计一站式需求交付平台，并在保证质量的前提下优化运行成本？",
         "source_id": "S79",
         "locator": "二面第4项：一站式需求交付平台及成本优化。",
+        "origin": "来源支持的追问变体"
+      },
+      {
+        "question": "当 Coding Agent 已能搭出带记忆和 RAG 的 Demo 时，怎样证明自己的工程贡献，以及哪些能力由自己主动设计？",
+        "source_id": "S83",
+        "locator": "主帖第6—8项：能力由谁提出、Demo门槛与个人贡献。",
         "origin": "来源支持的追问变体"
       }
     ]

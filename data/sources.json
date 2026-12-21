@@ -2292,5 +2292,32 @@
     "interview_date": null,
     "published_at": "2026-12-11T08:50:19+08:00",
     "edited_at": "2026-12-11T10:12:26+08:00"
+  },
+  {
+    "id": "S83",
+    "title": "小红书-ai全栈-跨境电商",
+    "company": "小红书",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/feed/main/detail/0aa496b4322f4cde8eba5a986f9b97c9",
+    "date_label": "2026-12-10",
+    "date_kind": "公开SSR创建时间",
+    "notes": "采纳主帖第6—8项个人工程贡献追问；第9项只有幂等/RPC/分布式关键词，没有具体场景条件，不扩写。",
+    "last_checked": "2026-12-22",
+    "evidence": "个人面经自述，未获企业独立确认。",
+    "date_caveat": "创建与编辑时间相同；正文未给实际面试日期，不以发布时间代替。",
+    "verification": {
+      "status": "original",
+      "checked_on": "2026-12-22",
+      "evidence_url": "https://www.nowcoder.com/feed/main/detail/0aa496b4322f4cde8eba5a986f9b97c9",
+      "note": "直接核对公开主帖与SSR时间；页面附加自动题解、推荐与评论均不采纳。"
+    },
+    "date_evidence": {
+      "raw_label": "createdAt=1796872936000; editTime=1796872936000",
+      "year_basis": "Asia/Shanghai换算为2026-12-10T11:22:16+08:00。",
+      "precision": "day"
+    },
+    "interview_date": null,
+    "published_at": "2026-12-10T11:22:16+08:00",
+    "edited_at": "2026-12-10T11:22:16+08:00"
   }
 ]
