@@ -297,18 +297,24 @@
     ],
     "type": "面经问题归纳",
     "temporal_scope": "检索范围内材料",
-    "last_curated": "2026-10-11",
+    "last_curated": "2026-12-23",
     "question_type": "evaluation",
     "source_locators": {
       "S03": "阿里国际三面及深信服段：上下文压缩与细节丢失",
       "S04": "八股第 6 项：压缩信息损失"
     },
-    "metadata_updated": "2026-10-11",
+    "metadata_updated": "2026-12-23",
     "follow_ups": [
       {
         "question": "上下文压缩丢掉中间工具结果后，怎样保留后续排查故障所需的信息？",
         "source_id": "S17",
         "locator": "正文第5项最后追问。",
+        "origin": "来源支持的追问变体"
+      },
+      {
+        "question": "减少文件读取、Token消耗和模型调用后，怎样判断优化达到合理水平，同时证明上下文质量没有下降？",
+        "source_id": "S85",
+        "locator": "面试内容第5—6项：Token与读取次数目标、上下文质量。",
         "origin": "来源支持的追问变体"
       }
     ]
@@ -3730,8 +3736,16 @@
     "type": "面经问题归纳",
     "question_type": "coding",
     "temporal_scope": "检索范围内材料",
-    "last_curated": "2026-12-02",
-    "metadata_updated": "2026-12-02"
+    "last_curated": "2026-12-23",
+    "metadata_updated": "2026-12-23",
+    "follow_ups": [
+      {
+        "question": "在缓存一致性模拟项目中，异常测试场景由人还是AI提出？怎样验证AI生成的测试没有遗漏关键故障，并说明交付结果？",
+        "source_id": "S84",
+        "locator": "主帖第25—28项：AI交互开发过程、项目结果与测试场景来源；验证方法为解答展开。",
+        "origin": "来源支持的追问变体"
+      }
+    ]
   },
   {
     "id": "Q155",
@@ -4739,5 +4753,25 @@
     "last_curated": "2026-12-21",
     "metadata_updated": "2026-12-21",
     "question_type": "concept"
+  },
+  {
+    "id": "Q201",
+    "topic": "ai-coding-evaluation",
+    "question": "AI辅助开发涉及多个Git仓库时，怎样维护跨仓库上下文、接口依赖和变更交付？",
+    "roles": [
+      "AI 全栈",
+      "Agent 工程师"
+    ],
+    "source_ids": [
+      "S85"
+    ],
+    "source_locators": {
+      "S85": "面试内容第13项：跨仓库AI辅助研发的维护；具体契约、版本与发布方案为解答展开。"
+    },
+    "type": "面经问题归纳",
+    "temporal_scope": "检索范围内材料",
+    "last_curated": "2026-12-23",
+    "metadata_updated": "2026-12-23",
+    "question_type": "design"
   }
 ]
