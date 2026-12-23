@@ -1,0 +1,23 @@
+{
+  "question_id": "Q202",
+  "title": "给定单链表和从 1 开始的两个位置 left、right，原地反转闭区间内的节点，区间外保持原顺序，返回新头节点。",
+  "updated": "2026-12-24",
+  "assumptions": "假设链表无环且 1 ≤ left ≤ right ≤ n。原帖没有提供 ACM 输入格式。以下练习约定第一行是 n left right，第二行是 n 个整数，输出反转后的值序列。示例输入 5 2 4 和 1 2 3 4 5，输出 1 4 3 2 5。",
+  "analysis": [
+    "Q177 反转整条链表。本题要同时保留前缀和后缀，必须找到区间前驱，并让原区间头最终指向后缀。",
+    "用哑节点处理 left 为 1 的情况。固定区间原头作为尾部，每次将它的下一个节点移到区间最前面。"
+  ],
+  "answer": "先走 left − 1 步找到前驱 pre。示例中 pre 是 1，tail 是 2。先把 3 移到 2 前，再把 4 移到 3 前，5 始终留在未处理的后缀里。\n\n```python\nclass Node:\n    def __init__(self, value, nxt=None):\n        self.value, self.next = value, nxt\n\ndef reverse_between(head, left, right):\n    dummy = Node(None, head)\n    pre = dummy\n    for _ in range(left - 1):\n        pre = pre.next\n    tail = pre.next\n    for _ in range(right - left):\n        moved = tail.next\n        tail.next = moved.next\n        moved.next = pre.next\n        pre.next = moved\n    return dummy.next\n\ndef main():\n    n, left, right = map(int, input().split())\n    values = list(map(int, input().split()))\n    if len(values) != n or not 1 <= left <= right <= n:\n        raise ValueError(\"invalid range or length\")\n    head = None\n    for value in reversed(values):\n        head = Node(value, head)\n    cur = reverse_between(head, left, right)\n    out = []\n    while cur:\n        out.append(str(cur.value))\n        cur = cur.next\n    print(\" \".join(out))\n\nif __name__ == \"__main__\":\n    main()\n```\n\n做完 k 次移动后，区间的前 k+1 个节点已逆序，tail 始终是这段的最后一个节点，tail.next 指向首个未处理节点。循环恰好执行 right − left 次，所以尾部自然接回原后缀。反转函数用时 O(right)，最坏 O(n)，辅助空间 O(1)。输入、建表及输出缓冲合计 O(n) 空间。\n\n单节点或 left 等于 right 时无需移动。反转从头开始的区间要返回 dummy.next。反转到尾时 tail.next 应为 None。重复值用节点身份验证次序。空链表没有合法区间，示例入口在修改前拒绝越界输入。",
+  "pitfalls": [
+    "先改 moved.next 再摘下节点会丢失后缀或成环。",
+    "按节点值定位边界会在重复值上出错。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "LeetCode 92 · Reverse Linked List II",
+      "url": "https://leetcode.com/problems/reverse-linked-list-ii/",
+      "supports": "补充原帖指定题号的区间定义。输入输出格式由本仓库约定。"
+    }
+  ]
+}

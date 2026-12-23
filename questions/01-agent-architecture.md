@@ -81,6 +81,10 @@ Planner、Executor、Critic 各承担什么职责，与 ReAct 如何取舍？
 
 - [S02 · 小红书 Agent 开发一面](../SOURCES.md#s02) — 第 19—21 项：ReAct 与 Planner、Executor、Critic。
 
+**来源支持的追问变体（不单独计题）**：Plan、Execute、Replan 怎样配合？同一项目里的两个 Agent 为什么可能选择不同的工作流？
+
+来源：[S86](../SOURCES.md#s86) — 主帖第11—12项，三个阶段的协作及两种流程选型。
+
 ## Q005
 
 多个 Agent 同时执行时，瓶颈可能在哪？如何限制并发？

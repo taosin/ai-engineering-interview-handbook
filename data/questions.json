@@ -88,12 +88,20 @@
     ],
     "type": "面经问题归纳",
     "temporal_scope": "检索范围内材料",
-    "last_curated": "2026-10-08",
+    "last_curated": "2026-12-24",
     "question_type": "concept",
     "source_locators": {
       "S02": "第 19—21 项：ReAct 与 Planner、Executor、Critic"
     },
-    "metadata_updated": "2026-10-11"
+    "metadata_updated": "2026-12-24",
+    "follow_ups": [
+      {
+        "question": "Plan、Execute、Replan 怎样配合？同一项目里的两个 Agent 为什么可能选择不同的工作流？",
+        "source_id": "S86",
+        "locator": "主帖第11—12项，三个阶段的协作及两种流程选型。",
+        "origin": "来源支持的追问变体"
+      }
+    ]
   },
   {
     "id": "Q005",
@@ -4334,16 +4342,18 @@
       "Agent Infra"
     ],
     "source_ids": [
-      "S71"
+      "S71",
+      "S88"
     ],
     "source_locators": {
-      "S71": "手撕；未披露是否原地合并、额外空间或数组容量限制"
+      "S71": "手撕；未披露是否原地合并、额外空间或数组容量限制",
+      "S88": "主帖第20项，合并两个有序数组，未给额外约束。"
     },
     "type": "面经问题归纳",
     "question_type": "coding",
     "temporal_scope": "检索范围内材料",
     "last_curated": "2026-12-07",
-    "metadata_updated": "2026-12-07"
+    "metadata_updated": "2026-12-24"
   },
   {
     "id": "Q182",
@@ -4773,5 +4783,96 @@
     "last_curated": "2026-12-23",
     "metadata_updated": "2026-12-23",
     "question_type": "design"
+  },
+  {
+    "id": "Q202",
+    "topic": "coding",
+    "question": "给定单链表和从 1 开始的两个位置 left、right，原地反转闭区间内的节点，区间外保持原顺序，返回新头节点。",
+    "roles": [
+      "AI 全栈",
+      "Agent 工程师",
+      "LLM 应用开发",
+      "Agent Infra"
+    ],
+    "source_ids": [
+      "S86"
+    ],
+    "source_locators": {
+      "S86": "主帖第17项明确为反转链表 II，区间语义按所指题号归纳。"
+    },
+    "type": "面经问题归纳",
+    "temporal_scope": "检索范围内材料",
+    "last_curated": "2026-12-24",
+    "metadata_updated": "2026-12-24",
+    "question_type": "coding"
+  },
+  {
+    "id": "Q203",
+    "topic": "llm-foundations",
+    "question": "怎样证明项目确实需要模型后训练？训练和评测用了哪些真实或模拟数据，天气数据从哪里来？",
+    "roles": [
+      "AI 全栈",
+      "Agent 工程师",
+      "LLM 应用开发"
+    ],
+    "source_ids": [
+      "S87"
+    ],
+    "source_locators": {
+      "S87": "主帖第3项，后训练目的与必要性、模拟和真实数据、天气来源。"
+    },
+    "type": "面经问题归纳",
+    "temporal_scope": "检索范围内材料",
+    "last_curated": "2026-12-24",
+    "metadata_updated": "2026-12-24",
+    "question_type": "project",
+    "follow_ups": [
+      {
+        "question": "RAG 与微调如何取舍？同时使用时，怎样判断哪一部分带来了改进？",
+        "source_id": "S89",
+        "locator": "主帖第14项，RAG 和微调的选型及组合。",
+        "origin": "来源支持的追问变体"
+      }
+    ]
+  },
+  {
+    "id": "Q204",
+    "topic": "llm-foundations",
+    "question": "FlashAttention 怎样通过分块减少读写？分块后还需要重复加载数据吗？",
+    "roles": [
+      "LLM 应用开发",
+      "Agent Infra"
+    ],
+    "source_ids": [
+      "S91"
+    ],
+    "source_locators": {
+      "S91": "公开第2节关于 Tiling、搬运减少及重复读取的追问。未采用付费部分。"
+    },
+    "type": "面经问题归纳",
+    "temporal_scope": "检索范围内材料",
+    "last_curated": "2026-12-24",
+    "metadata_updated": "2026-12-24",
+    "question_type": "concept"
+  },
+  {
+    "id": "Q205",
+    "topic": "tools-permissions",
+    "question": "沙箱拒绝访问后，怎样把 macOS Seatbelt 日志或 Linux 系统调用事件关联到具体的 Agent 会话和工具调用？",
+    "roles": [
+      "Agent 工程师",
+      "Agent Infra"
+    ],
+    "source_ids": [
+      "S90"
+    ],
+    "source_locators": {
+      "S90": "主帖第10—11项，拒绝日志和系统调用到上层调用标识的映射。"
+    },
+    "type": "面经问题归纳",
+    "temporal_scope": "检索范围内材料",
+    "last_curated": "2026-12-24",
+    "metadata_updated": "2026-12-24",
+    "question_type": "debugging"
   }
 ]
