@@ -1,7 +1,7 @@
 {
   "question_id": "Q082",
   "title": "通过 MCP 接入外部能力与直接调用 API 有什么区别，选择 MCP 的理由是什么？",
-  "updated": "2026-12-08",
+  "updated": "2026-12-25",
   "assumptions": "比较协议接入层，不假设 MCP 自动提升模型能力或安全性。",
   "analysis": [
     "API 描述业务接口，MCP 标准化客户端与能力服务器的交互。",
@@ -12,12 +12,22 @@
     "把 MCP 当作模型推理框架或安全沙箱。",
     "只比较调用格式，忽视连接生命周期、认证和错误映射。"
   ],
-  "follow_up_answers": [],
+  "follow_up_answers": [
+    {
+      "question": "模型的 Function Calling 和 MCP 分别解决哪个问题？一次工具调用可以同时使用两者吗？",
+      "answer": "可以。以查订单为例，宿主通过 MCP 的 tools/list 获取服务端提供的工具说明，按用户权限筛选后转换为模型支持的工具定义。模型通过 Function Calling 给出建议调用的函数名和结构化参数。宿主验证参数、身份和订单访问范围，再通过 MCP 的 tools/call 请求服务端执行。服务端也要独立鉴权。宿主将结果和本轮模型调用标识配对后回传。\n\n如果工具只是进程中的一个函数，宿主可以直接执行模型提出的调用，无需 MCP。反过来，固定工作流也能通过 MCP 调用已知工具，无需模型选择。排错时分别检查模型是否选对函数、协议请求是否成功、业务结果是否有效。"
+    }
+  ],
   "references": [
     {
       "title": "MCP: Architecture",
       "url": "https://modelcontextprotocol.io/docs/learn/architecture",
       "supports": "MCP 客户端、服务器与能力发现/调用的架构，不保证自动授权或更低延迟。"
+    },
+    {
+      "title": "MCP Tools",
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18/server/tools",
+      "supports": "工具发现和调用的协议边界。"
     }
   ]
 }

@@ -1,0 +1,33 @@
+{
+  "question_id": "Q208",
+  "title": "MySQL 查询为什么没有按预期使用联合索引？怎样区分无法定位、只用部分索引列和优化器主动选择扫描？",
+  "updated": "2026-12-25",
+  "assumptions": "以 MySQL 8.4、InnoDB 和普通 B 树索引 (tenant_id, status, created_at) 为例。三列依次为整数、字符串和时间。以下为分析示例，执行计划需在目标数据上验证。",
+  "analysis": [
+    "联合键按列顺序排列。先判断谓词能构造多窄的有序区间，再看实际选择与成本。",
+    "一个索引可以用来定位、过滤、覆盖查询或提供顺序。执行计划出现索引名称仍可能扫描很多记录。"
+  ],
+  "answer": "先把查询条件投影到键的排序上。下列三个条件都查同一张任务表。\n\n```sql\n-- A\nWHERE tenant_id = 7 AND status = 'done' AND created_at >= '2026-12-01'\n-- B\nWHERE tenant_id = 7 AND created_at >= '2026-12-01'\n-- C\nWHERE status = 'done'\n```\n\nA 的前两列是等值条件，可以接着按时间做范围查找。B 仍可按租户定位，但每个状态内部才按时间排序，普通连续范围扫描通常不能直接跳到这个租户所有状态下的起始日期。C 缺少首列，常规最左前缀查找受限。在符合条件时优化器也可能考虑跳跃扫描或覆盖索引扫描。后面的列即便没缩小查找区间，也可能用于过滤。\n\n检查实际 SQL、绑定类型与排序规则。对普通时间索引列包一层 DATE 函数可能失去直接的范围查找机会。查某天可在约定时区内改为从当天零点起、到次日零点之前的半开区间。还要检查返回比例、回表代价和统计信息，小表或大量匹配时扫描可能更便宜。\n\n先用 EXPLAIN 查看访问类型、候选与实际索引、估算行数和过滤条件。对安全的只读样本再用 EXPLAIN ANALYZE 对照实际行数、循环和耗时，它会执行查询。若 B 是高频瓶颈，可在代表性数据上试验 (tenant_id, created_at)，同时测写入成本和 A 的回归。用同一结果集和冷热租户进行验证。",
+  "pitfalls": [
+    "断言缺少首列或出现范围条件后整个索引都无用。",
+    "看到 key 非空就认定查询已经高效。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "MySQL Multiple-Column Indexes",
+      "url": "https://dev.mysql.com/doc/refman/8.4/en/multiple-column-indexes.html",
+      "supports": "联合索引前缀。"
+    },
+    {
+      "title": "MySQL Range Optimization",
+      "url": "https://dev.mysql.com/doc/refman/8.4/en/range-optimization.html",
+      "supports": "多列范围与跳跃扫描。"
+    },
+    {
+      "title": "MySQL EXPLAIN",
+      "url": "https://dev.mysql.com/doc/refman/8.4/en/explain.html",
+      "supports": "执行计划和实际执行统计。"
+    }
+  ]
+}

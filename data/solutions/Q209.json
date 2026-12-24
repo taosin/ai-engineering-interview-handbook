@@ -1,0 +1,23 @@
+{
+  "question_id": "Q209",
+  "title": "MySQL 唯一索引允许多行包含 NULL 吗？联合唯一键中的可空列会怎样影响去重？",
+  "updated": "2026-12-25",
+  "assumptions": "以 MySQL 8.4 InnoDB 普通唯一二级索引为例，未另设生成列或触发器。",
+  "analysis": [
+    "先区分列能否为空和重复键如何检测。主键列不可为空，唯一二级索引可以建在可空列上。",
+    "业务所说的缺省值只能出现一次，需要另行表达这一约束。"
+  ],
+  "answer": "允许。普通可空列上的 UNIQUE 允许存储多个 NULL。联合唯一键某一列为 NULL 时，即使其他列相同，多条这样的记录也可能共存。对全部非空的键，数据库按索引列的比较规则判断是否重复。\n\n```sql\nCREATE TEMPORARY TABLE requests (\n  tenant_id BIGINT NOT NULL,\n  request_id VARCHAR(64) NULL,\n  UNIQUE KEY uq_request (tenant_id, request_id)\n);\nINSERT INTO requests VALUES (7, NULL), (7, NULL);\nINSERT INTO requests VALUES (7, 'A'), (8, 'A');\nINSERT INTO requests VALUES (7, 'A'); -- 预期报重复键错误\n```\n\n前两条 INSERT 分别写入两行。最后一条与已有的 (7, 'A') 冲突。空字符串是非空值，不能用它来推断 NULL 的行为。查询空标识要用 IS NULL。\n\n若用此键保护幂等请求，应要求调用方为同一操作稳定地复用标识，入口拒绝空白标识，数据库使用 NOT NULL 和联合唯一键。遇到冲突还需核对请求内容和处理状态，确认是否能复用已有结果。若业务确实允许未知标识且每租户至多一条未知记录，可将这类记录单独存入以租户为主键的表。存量迁移前先统计并处理重复数据。",
+  "pitfalls": [
+    "把主键与可空唯一二级索引等同。",
+    "以为唯一索引能自动去重缺失请求标识的重试。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "MySQL CREATE INDEX",
+      "url": "https://dev.mysql.com/doc/refman/8.4/en/create-index.html",
+      "supports": "InnoDB 唯一索引对于可空列的约束。"
+    }
+  ]
+}

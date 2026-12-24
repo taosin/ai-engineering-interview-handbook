@@ -132,6 +132,7 @@ LLM-1通过后，把检索基线与证据标注并入主线作品；先建立可
 - [Q056](../questions/by-id/Q056.md) 文档按语义分块时，怎样避免把完整句子截断？
 - [Q105](../questions/by-id/Q105.md) RAG回答引用多个知识片段，其中一段出错引发整体点踩时，怎样把反馈权重分摊到各片段？
 - [Q108](../questions/by-id/Q108.md) 检索得到两段相互冲突的 chunk，交给模型时应怎样选择？
+- [Q206](../questions/by-id/Q206.md) 竞品分析系统中的 RAG 应该固定在工作流里，还是封装成由 Agent 决定何时调用的检索工具？
 
 ### 专题 2：应用链路
 
@@ -144,6 +145,7 @@ LLM-1通过后，把检索基线与证据标注并入主线作品；先建立可
 - [Q031](../questions/by-id/Q031.md) SSE 与 WebSocket 如何选择？业务需要什么通信能力？
 - [Q032](../questions/by-id/Q032.md) 对话产品的会话表、消息表应该怎样设计？
 - [Q049](../questions/by-id/Q049.md) 如何写出 Self-Attention 的计算过程，并说明 Q、K、V 的含义？
+- [Q207](../questions/by-id/Q207.md) 如何设计一个支付失败诊断 Agent，接收用户描述或订单信息，跨业务系统定位故障并给出证据？
 
 ### 专题 3：效果与回归
 
@@ -178,12 +180,12 @@ LLM-1通过后，把检索基线与证据标注并入主线作品；先建立可
 
 ## 全部适用题
 
-共 86 道。这里包含新增题，按主题定位，避免重复阅读多份题目正文。
+共 88 道。这里包含新增题，按主题定位，避免重复阅读多份题目正文。
 
-- **Agent 架构与编排**：[Q001](../questions/by-id/Q001.md) · [Q002](../questions/by-id/Q002.md) · [Q003](../questions/by-id/Q003.md) · [Q053](../questions/by-id/Q053.md) · [Q077](../questions/by-id/Q077.md) · [Q095](../questions/by-id/Q095.md) · [Q124](../questions/by-id/Q124.md) · [Q196](../questions/by-id/Q196.md)
+- **Agent 架构与编排**：[Q001](../questions/by-id/Q001.md) · [Q002](../questions/by-id/Q002.md) · [Q003](../questions/by-id/Q003.md) · [Q053](../questions/by-id/Q053.md) · [Q077](../questions/by-id/Q077.md) · [Q095](../questions/by-id/Q095.md) · [Q124](../questions/by-id/Q124.md) · [Q196](../questions/by-id/Q196.md) · [Q207](../questions/by-id/Q207.md)
 - **记忆与上下文**：[Q012](../questions/by-id/Q012.md) · [Q088](../questions/by-id/Q088.md) · [Q093](../questions/by-id/Q093.md) · [Q099](../questions/by-id/Q099.md) · [Q117](../questions/by-id/Q117.md) · [Q140](../questions/by-id/Q140.md)
 - **工具、MCP 与权限**：[Q118](../questions/by-id/Q118.md)
-- **RAG 与知识质量**：[Q019](../questions/by-id/Q019.md) · [Q020](../questions/by-id/Q020.md) · [Q021](../questions/by-id/Q021.md) · [Q022](../questions/by-id/Q022.md) · [Q023](../questions/by-id/Q023.md) · [Q024](../questions/by-id/Q024.md) · [Q056](../questions/by-id/Q056.md) · [Q078](../questions/by-id/Q078.md) · [Q089](../questions/by-id/Q089.md) · [Q105](../questions/by-id/Q105.md) · [Q108](../questions/by-id/Q108.md) · [Q125](../questions/by-id/Q125.md) · [Q137](../questions/by-id/Q137.md)
+- **RAG 与知识质量**：[Q019](../questions/by-id/Q019.md) · [Q020](../questions/by-id/Q020.md) · [Q021](../questions/by-id/Q021.md) · [Q022](../questions/by-id/Q022.md) · [Q023](../questions/by-id/Q023.md) · [Q024](../questions/by-id/Q024.md) · [Q056](../questions/by-id/Q056.md) · [Q078](../questions/by-id/Q078.md) · [Q089](../questions/by-id/Q089.md) · [Q105](../questions/by-id/Q105.md) · [Q108](../questions/by-id/Q108.md) · [Q125](../questions/by-id/Q125.md) · [Q137](../questions/by-id/Q137.md) · [Q206](../questions/by-id/Q206.md)
 - **可靠性与运行恢复**：[Q025](../questions/by-id/Q025.md) · [Q026](../questions/by-id/Q026.md) · [Q030](../questions/by-id/Q030.md) · [Q097](../questions/by-id/Q097.md) · [Q120](../questions/by-id/Q120.md) · [Q126](../questions/by-id/Q126.md) · [Q128](../questions/by-id/Q128.md) · [Q132](../questions/by-id/Q132.md) · [Q134](../questions/by-id/Q134.md) · [Q170](../questions/by-id/Q170.md) · [Q182](../questions/by-id/Q182.md)
 - **全栈交互与后端工程**：[Q031](../questions/by-id/Q031.md) · [Q032](../questions/by-id/Q032.md) · [Q121](../questions/by-id/Q121.md) · [Q131](../questions/by-id/Q131.md) · [Q138](../questions/by-id/Q138.md) · [Q176](../questions/by-id/Q176.md)
 - **AI Coding 与研发交付**：[Q149](../questions/by-id/Q149.md) · [Q183](../questions/by-id/Q183.md)

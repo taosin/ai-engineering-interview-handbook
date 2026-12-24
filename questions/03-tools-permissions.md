@@ -120,6 +120,10 @@
 
 - [S21 · 百度 AIGC 多模态智能体算法工程师二面](../SOURCES.md#s21) — 正文5.1-5.2。
 
+**来源支持的追问变体（不单独计题）**：模型的 Function Calling 和 MCP 分别解决哪个问题？一次工具调用可以同时使用两者吗？
+
+来源：[S96](../SOURCES.md#s96) — 第二节技术面 Q1，Function Calling 与 MCP 的区别。
+
 **原创答题指南**：[G02 · 工具与 MCP 的授权边界](../learning/guides/tool-authorization.md)
 
 ## Q086

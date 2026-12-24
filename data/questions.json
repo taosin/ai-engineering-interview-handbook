@@ -305,13 +305,13 @@
     ],
     "type": "面经问题归纳",
     "temporal_scope": "检索范围内材料",
-    "last_curated": "2026-12-23",
+    "last_curated": "2026-12-25",
     "question_type": "evaluation",
     "source_locators": {
       "S03": "阿里国际三面及深信服段：上下文压缩与细节丢失",
       "S04": "八股第 6 项：压缩信息损失"
     },
-    "metadata_updated": "2026-12-23",
+    "metadata_updated": "2026-12-25",
     "follow_ups": [
       {
         "question": "上下文压缩丢掉中间工具结果后，怎样保留后续排查故障所需的信息？",
@@ -323,6 +323,12 @@
         "question": "减少文件读取、Token消耗和模型调用后，怎样判断优化达到合理水平，同时证明上下文质量没有下降？",
         "source_id": "S85",
         "locator": "面试内容第5—6项：Token与读取次数目标、上下文质量。",
+        "origin": "来源支持的追问变体"
+      },
+      {
+        "question": "如果摘要把禁止修改生产配置误写成允许修改，并已写入长期记忆，如何发现并修复？",
+        "source_id": "S93",
+        "locator": "第三节第12项，压缩时否定约束被反转并写入记忆。",
         "origin": "来源支持的追问变体"
       }
     ]
@@ -2071,8 +2077,16 @@
     "type": "面经问题归纳",
     "question_type": "concept",
     "temporal_scope": "检索范围内材料",
-    "last_curated": "2026-10-11",
-    "metadata_updated": "2026-10-11"
+    "last_curated": "2026-12-25",
+    "metadata_updated": "2026-12-25",
+    "follow_ups": [
+      {
+        "question": "模型的 Function Calling 和 MCP 分别解决哪个问题？一次工具调用可以同时使用两者吗？",
+        "source_id": "S96",
+        "locator": "第二节技术面 Q1，Function Calling 与 MCP 的区别。",
+        "origin": "来源支持的追问变体"
+      }
+    ]
   },
   {
     "id": "Q083",
@@ -2197,16 +2211,18 @@
       "Agent 工程师"
     ],
     "source_ids": [
-      "S23"
+      "S23",
+      "S95"
     ],
     "source_locators": {
-      "S23": "实习相关第4小问"
+      "S23": "实习相关第4小问",
+      "S95": "公开问题列表第4项，容器重启后的会话恢复。迁移场景沿用原题。"
     },
     "type": "面经问题归纳",
     "question_type": "design",
     "temporal_scope": "检索范围内材料",
     "last_curated": "2026-11-27",
-    "metadata_updated": "2026-11-27",
+    "metadata_updated": "2026-12-25",
     "follow_ups": [
       {
         "question": "进程重启后如何续跑未完成的长任务？恢复粒度应是整个会话还是单个 Agent 节点？",
@@ -3391,8 +3407,16 @@
     "type": "面经问题归纳",
     "question_type": "design",
     "temporal_scope": "检索范围内材料",
-    "last_curated": "2026-12-02",
-    "metadata_updated": "2026-12-02"
+    "last_curated": "2026-12-25",
+    "metadata_updated": "2026-12-25",
+    "follow_ups": [
+      {
+        "question": "统一模型调用接口之后，要让同一套 Agent 在不同模型上运行，还需统一哪些执行语义？",
+        "source_id": "S95",
+        "locator": "付费截断前公开问题列表第5项，兼容多家模型的通用 Agent Runtime。",
+        "origin": "来源支持的追问变体"
+      }
+    ]
   },
   {
     "id": "Q139",
@@ -4660,9 +4684,17 @@
     },
     "type": "面经问题归纳",
     "temporal_scope": "检索范围内材料",
-    "last_curated": "2026-12-17",
-    "metadata_updated": "2026-12-17",
-    "question_type": "design"
+    "last_curated": "2026-12-25",
+    "metadata_updated": "2026-12-25",
+    "question_type": "design",
+    "follow_ups": [
+      {
+        "question": "短链接服务分库分表后，怎样避免一次查询访问所有分片，并处理数据倾斜？",
+        "source_id": "S92",
+        "locator": "第一节 SaaS 短链项目中的分库分表与数据倾斜问题。",
+        "origin": "来源支持的追问变体"
+      }
+    ]
   },
   {
     "id": "Q196",
@@ -4874,5 +4906,88 @@
     "last_curated": "2026-12-24",
     "metadata_updated": "2026-12-24",
     "question_type": "debugging"
+  },
+  {
+    "id": "Q206",
+    "topic": "rag-knowledge",
+    "question": "竞品分析系统中的 RAG 应该固定在工作流里，还是封装成由 Agent 决定何时调用的检索工具？",
+    "roles": [
+      "AI 全栈",
+      "Agent 工程师",
+      "LLM 应用开发"
+    ],
+    "source_ids": [
+      "S92"
+    ],
+    "source_locators": {
+      "S92": "第二节 Agentic RAG 的第4个问题，结合该节的竞品分析背景。"
+    },
+    "type": "面经问题归纳",
+    "temporal_scope": "检索范围内材料",
+    "last_curated": "2026-12-25",
+    "metadata_updated": "2026-12-25",
+    "question_type": "design"
+  },
+  {
+    "id": "Q207",
+    "topic": "agent-architecture",
+    "question": "如何设计一个支付失败诊断 Agent，接收用户描述或订单信息，跨业务系统定位故障并给出证据？",
+    "roles": [
+      "AI 全栈",
+      "Agent 工程师",
+      "LLM 应用开发",
+      "Agent Infra"
+    ],
+    "source_ids": [
+      "S93"
+    ],
+    "source_locators": {
+      "S93": "第四节第13—20项，涉及分层、领域排查、权限与工作流选择。"
+    },
+    "type": "面经问题归纳",
+    "temporal_scope": "检索范围内材料",
+    "last_curated": "2026-12-25",
+    "metadata_updated": "2026-12-25",
+    "question_type": "design"
+  },
+  {
+    "id": "Q208",
+    "topic": "fullstack",
+    "question": "MySQL 查询为什么没有按预期使用联合索引？怎样区分无法定位、只用部分索引列和优化器主动选择扫描？",
+    "roles": [
+      "AI 全栈",
+      "Agent Infra"
+    ],
+    "source_ids": [
+      "S94"
+    ],
+    "source_locators": {
+      "S94": "第三节 MySQL 的最后两问，索引和联合索引在什么情况下失效。"
+    },
+    "type": "面经问题归纳",
+    "temporal_scope": "检索范围内材料",
+    "last_curated": "2026-12-25",
+    "metadata_updated": "2026-12-25",
+    "question_type": "debugging"
+  },
+  {
+    "id": "Q209",
+    "topic": "fullstack",
+    "question": "MySQL 唯一索引允许多行包含 NULL 吗？联合唯一键中的可空列会怎样影响去重？",
+    "roles": [
+      "AI 全栈",
+      "Agent Infra"
+    ],
+    "source_ids": [
+      "S94"
+    ],
+    "source_locators": {
+      "S94": "第三节 MySQL 关于唯一索引允许多个 NULL 的提问。联合键和业务去重为解答延伸。"
+    },
+    "type": "面经问题归纳",
+    "temporal_scope": "检索范围内材料",
+    "last_curated": "2026-12-25",
+    "metadata_updated": "2026-12-25",
+    "question_type": "concept"
   }
 ]
