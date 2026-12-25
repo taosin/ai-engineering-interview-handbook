@@ -1,0 +1,26 @@
+{
+  "question_id": "Q211",
+  "title": "RMSNorm 如何归一化隐藏状态？它和 LayerNorm 的计算有什么差别？",
+  "updated": "2026-12-26",
+  "assumptions": "按单个 token 的最后一个隐藏维度做归一化。示例只有可学习缩放，ε 为正。",
+  "analysis": [
+    "识别统计量所跨的轴，避免把批次或序列内其他 token 混进来。",
+    "用常量向量和零向量检查是否减均值以及数值稳定性。"
+  ],
+  "answer": "对隐藏向量 x，先求各分量平方的平均数，在加上 ε 后开平方，最后逐元素计算 `y = γ ⊙ x / sqrt(mean(x²) + ε)`。γ 的长度等于隐藏维度。它使输出尺度对输入整体正比例缩放较不敏感，保留了各坐标的相对关系。γ 不全为 1 或 ε 不可忽略时，输出的均方根不一定为 1。\n\nLayerNorm 先减均值，再用中心化后的方差归一化，通常还有可学习偏置。对 [3, 3]，假定缩放为 1、偏置为 0，RMSNorm 的结果接近 [1, 1]，LayerNorm 得到 [0, 0]。全零向量在正 ε 下两者都能安全处理。\n\n实现示例用 PyTorch 风格伪代码，输入为 [批次, 长度, 隐藏维度]。\n\n```python\ndef rms_norm(x, weight, eps=1e-6):\n    z = x.float()\n    inv = (z.square().mean(dim=-1, keepdim=True) + eps).rsqrt()\n    return (z * inv * weight.float()).to(x.dtype)\n```\n\n每个 token 计算量随隐藏维度线性增长。在低精度模型中用 FP32 累积平方和，复现已有模型还应核对 ε、缩放方式和输出类型。省去中心化能简化运算，实际耗时取决于融合内核和访存。",
+  "pitfalls": [
+    "先在低精度下平方溢出后才转 FP32。",
+    "把归一化放在时间轴上，导致同一 token 的结果依赖其他位置。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "Root Mean Square Layer Normalization",
+      "url": "https://arxiv.org/abs/1910.07467"
+    },
+    {
+      "title": "PyTorch RMSNorm",
+      "url": "https://docs.pytorch.org/docs/stable/generated/torch.nn.RMSNorm.html"
+    }
+  ]
+}

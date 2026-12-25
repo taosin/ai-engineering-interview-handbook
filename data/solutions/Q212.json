@@ -1,0 +1,22 @@
+{
+  "question_id": "Q212",
+  "title": "给定两个字符串，求最长公共子序列的长度，并解释动态规划的状态转移。",
+  "updated": "2026-12-26",
+  "assumptions": "练习约定按字符比较，区分大小写，允许空串。只求长度，字符可跳过但不能重排。",
+  "analysis": [
+    "用前缀长度定义状态，任意一边为空时结果为 0。",
+    "压缩空间前，先分清上一行、当前行和旧的左上角。"
+  ],
+  "answer": "设 D[i][j] 是 a 的前 i 个字符与 b 的前 j 个字符的最长公共子序列长度。末字符相同时，可让一组最优匹配以这对字符结尾，若原来只用了其中一个末字符，就把它的匹配移到另一串末尾。于是取 D[i-1][j-1]+1。末字符不同时，两者不能互相匹配，保持顺序又不可能让二者都与更早的字符匹配，所以取 max(D[i-1][j], D[i][j-1])。\n\n```python\ndef lcs_length(a: str, b: str) -> int:\n    if len(a) < len(b):\n        a, b = b, a\n    if not b:\n        return 0\n    row = [0] * (len(b) + 1)\n    for left in a:\n        diagonal = 0\n        for j, right in enumerate(b, 1):\n            above = row[j]\n            if left == right:\n                row[j] = diagonal + 1\n            else:\n                row[j] = max(above, row[j - 1])\n            diagonal = above\n    return row[-1]\n```\n\n每轮从左向右更新，above 保存覆盖前的值，供下一列当作左上角。长度为 m、n 时，时间 O(mn)，辅助空间 O(min(m,n))，空串直接返回 0。示例 `abcde` 与 `ace` 得 3，`aaa` 与 `aa` 得 2，`ab` 与 `ba` 得 1，两串无相同字符得 0。若需给出具体序列，可以保留二维表，从末格按转移回溯再逆序输出。",
+  "pitfalls": [
+    "遇到不同字符清零会变成求连续公共子串。",
+    "更新后才读取上一行的值，可能让同一个字符参与多次匹配。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "MIT 6.006 动态规划与最长公共子序列",
+      "url": "https://live.ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/28461a74f81101874a13d9679a40584d_MIT6_006S20_lec16.pdf#page=2"
+    }
+  ]
+}

@@ -1429,8 +1429,16 @@
     "type": "面经问题归纳",
     "question_type": "design",
     "temporal_scope": "检索范围内材料",
-    "last_curated": "2026-10-11",
-    "metadata_updated": "2026-10-11"
+    "last_curated": "2026-12-26",
+    "metadata_updated": "2026-12-26",
+    "follow_ups": [
+      {
+        "question": "Markdown 完全没有标题时，如何切块并保留上下文？",
+        "source_id": "S102",
+        "locator": "问题清单第 7 项，无标题 Markdown 的切块。",
+        "origin": "来源支持的追问变体"
+      }
+    ]
   },
   {
     "id": "Q057",
@@ -2716,16 +2724,18 @@
       "Agent 工程师"
     ],
     "source_ids": [
-      "S30"
+      "S30",
+      "S103"
     ],
     "source_locators": {
-      "S30": "正文编号第6项：给模型的两段chunk存在冲突时如何选择"
+      "S30": "正文编号第6项：给模型的两段chunk存在冲突时如何选择",
+      "S103": "项目提问段最后一项，检索结果互相矛盾时如何取信。"
     },
     "type": "面经问题归纳",
     "question_type": "design",
     "temporal_scope": "检索范围内材料",
     "last_curated": "2026-11-18",
-    "metadata_updated": "2026-11-18"
+    "metadata_updated": "2026-12-26"
   },
   {
     "id": "Q109",
@@ -3283,8 +3293,16 @@
     "type": "面经问题归纳",
     "question_type": "design",
     "temporal_scope": "检索范围内材料",
-    "last_curated": "2026-12-02",
-    "metadata_updated": "2026-12-02"
+    "last_curated": "2026-12-26",
+    "metadata_updated": "2026-12-26",
+    "follow_ups": [
+      {
+        "question": "参数校验失败也应该指数退避后原样重试吗？",
+        "source_id": "S100",
+        "locator": "主帖第 5 项，重试范围与参数错误。",
+        "origin": "来源支持的追问变体"
+      }
+    ]
   },
   {
     "id": "Q133",
@@ -4302,13 +4320,19 @@
     "type": "面经问题归纳",
     "question_type": "debugging",
     "temporal_scope": "检索范围内材料",
-    "last_curated": "2026-12-17",
-    "metadata_updated": "2026-12-17",
+    "last_curated": "2026-12-26",
+    "metadata_updated": "2026-12-26",
     "follow_ups": [
       {
         "question": "消息积压时，为什么增加消费者可能无效？下游连接池耗尽时应怎样定位和处理？",
         "source_id": "S78",
         "locator": "主帖第5—7项：消息积压、增加消费者无效和连接池耗尽。",
+        "origin": "来源支持的追问变体"
+      },
+      {
+        "question": "Kafka 将用户 ID 作为分区键可能造成什么问题？如何兼顾吞吐和顺序？",
+        "source_id": "S101",
+        "locator": "正文基础问题第 3 项，按用户 ID 分区的缺点。",
         "origin": "来源支持的追问变体"
       }
     ]
@@ -4924,9 +4948,17 @@
     },
     "type": "面经问题归纳",
     "temporal_scope": "检索范围内材料",
-    "last_curated": "2026-12-25",
-    "metadata_updated": "2026-12-25",
-    "question_type": "design"
+    "last_curated": "2026-12-26",
+    "metadata_updated": "2026-12-26",
+    "question_type": "design",
+    "follow_ups": [
+      {
+        "question": "竞品分析中，如何在直接作答、一次检索和 ReAct 循环之间分流？为什么不全部走循环？",
+        "source_id": "S98",
+        "locator": "第一节项目深挖中的三种任务分流和统一循环问题。",
+        "origin": "来源支持的追问变体"
+      }
+    ]
   },
   {
     "id": "Q207",
@@ -4989,5 +5021,107 @@
     "last_curated": "2026-12-25",
     "metadata_updated": "2026-12-25",
     "question_type": "concept"
+  },
+  {
+    "id": "Q210",
+    "topic": "llm-foundations",
+    "question": "MHA、MQA、GQA 的查询头怎样共享键和值？如何按推理成本与质量选择？",
+    "roles": [
+      "LLM 应用开发",
+      "Agent Infra"
+    ],
+    "source_ids": [
+      "S97"
+    ],
+    "source_locators": {
+      "S97": "主帖第 3、5 项，GQA 的机制和三种注意力的选型。"
+    },
+    "type": "面经问题归纳",
+    "temporal_scope": "检索范围内材料",
+    "last_curated": "2026-12-26",
+    "metadata_updated": "2026-12-26",
+    "question_type": "concept"
+  },
+  {
+    "id": "Q211",
+    "topic": "llm-foundations",
+    "question": "RMSNorm 如何归一化隐藏状态？它和 LayerNorm 的计算有什么差别？",
+    "roles": [
+      "LLM 应用开发",
+      "Agent Infra"
+    ],
+    "source_ids": [
+      "S97"
+    ],
+    "source_locators": {
+      "S97": "主帖第 3 项，RMSNorm 的作用和实现。"
+    },
+    "type": "面经问题归纳",
+    "temporal_scope": "检索范围内材料",
+    "last_curated": "2026-12-26",
+    "metadata_updated": "2026-12-26",
+    "question_type": "concept"
+  },
+  {
+    "id": "Q212",
+    "topic": "coding",
+    "question": "给定两个字符串，求最长公共子序列的长度，并解释动态规划的状态转移。",
+    "roles": [
+      "AI 全栈",
+      "Agent 工程师"
+    ],
+    "source_ids": [
+      "S98"
+    ],
+    "source_locators": {
+      "S98": "第二节计算机基础与手撕算法，最长公共子序列及状态转移。"
+    },
+    "type": "面经问题归纳",
+    "temporal_scope": "检索范围内材料",
+    "last_curated": "2026-12-26",
+    "metadata_updated": "2026-12-26",
+    "question_type": "coding"
+  },
+  {
+    "id": "Q213",
+    "topic": "fullstack",
+    "question": "服务发布时原子切换流量，为什么仍会丢请求或收到旧版本响应？怎样验证发布过程？",
+    "roles": [
+      "AI 全栈",
+      "Agent Infra"
+    ],
+    "source_ids": [
+      "S99"
+    ],
+    "source_locators": {
+      "S99": "全栈项目 CI/CD 后的部署追问，涉及原子切换、请求丢失与旧版本响应。"
+    },
+    "type": "面经问题归纳",
+    "temporal_scope": "检索范围内材料",
+    "last_curated": "2026-12-26",
+    "metadata_updated": "2026-12-26",
+    "question_type": "design"
+  },
+  {
+    "id": "Q214",
+    "topic": "agent-architecture",
+    "question": "在多轮工具调用的 Agent 中，LLM Runtime 与 Tool Runtime 分别负责什么？由谁衔接两者？",
+    "roles": [
+      "AI 全栈",
+      "Agent 工程师",
+      "LLM 应用开发",
+      "Agent Infra"
+    ],
+    "source_ids": [
+      "S100"
+    ],
+    "source_locators": {
+      "S100": "主帖第 3 项，LLM Runtime 与 Tool Runtime 的分工。"
+    },
+    "type": "面经问题归纳",
+    "temporal_scope": "检索范围内材料",
+    "last_curated": "2026-12-26",
+    "metadata_updated": "2026-12-26",
+    "question_type": "design"
   }
 ]

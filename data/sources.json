@@ -2670,5 +2670,194 @@
     "published_at": "2026-12-15T17:37:57+08:00",
     "edited_at": "2026-12-15T17:37:57+08:00",
     "interview_date": null
+  },
+  {
+    "id": "S97",
+    "title": "智谱大模型LLM一面",
+    "platform": "牛客",
+    "company": "智谱",
+    "url": "https://www.nowcoder.com/feed/main/detail/5f3a56c478e647439054673af6b53033",
+    "date_label": "2026-06-29",
+    "date_kind": "公开主帖创建时间",
+    "notes": "第 3、5 项明确列出 RMSNorm、GQA 与多种注意力的比较。仅按 LLM 一面归类，无法确认具体部门。",
+    "last_checked": "2026-12-26",
+    "evidence": "个人公开面经，未经企业独立确认。",
+    "date_caveat": "面试日期未知。",
+    "verification": {
+      "status": "original",
+      "checked_on": "2026-12-26",
+      "evidence_url": "https://www.nowcoder.com/feed/main/detail/5f3a56c478e647439054673af6b53033",
+      "note": "核对公开原帖的正文与时间戳，排除评论和推荐。"
+    },
+    "date_evidence": {
+      "raw_label": "createdAt=1782748161000, editTime=1782748161000",
+      "year_basis": "北京时间创建 2026-06-29T23:49:21+08:00，编辑 2026-06-29T23:49:21+08:00。",
+      "precision": "day"
+    },
+    "published_at": "2026-06-29T23:49:21+08:00",
+    "edited_at": "2026-06-29T23:49:21+08:00",
+    "interview_date": null
+  },
+  {
+    "id": "S98",
+    "title": "快手｜电商事业部·无线开发中心｜一面面经",
+    "platform": "牛客",
+    "company": "快手",
+    "url": "https://www.nowcoder.com/feed/main/detail/6adaab832b8642fd8b9cc6ce3d5bbbda",
+    "date_label": "2026-12-18 发布，2026-12-21 编辑",
+    "date_kind": "公开主帖创建和编辑时间",
+    "notes": "第一节的三路选择与第二节的最长公共子序列。第三节现场编程缺少题干，未补写。",
+    "last_checked": "2026-12-26",
+    "evidence": "个人公开面经，未经企业独立确认。",
+    "date_caveat": "主帖明确标注面试日期为 2026-09-01。",
+    "verification": {
+      "status": "original",
+      "checked_on": "2026-12-26",
+      "evidence_url": "https://www.nowcoder.com/feed/main/detail/6adaab832b8642fd8b9cc6ce3d5bbbda",
+      "note": "核对公开原帖的正文与时间戳，排除评论和推荐。"
+    },
+    "date_evidence": {
+      "raw_label": "createdAt=1797563284000, editTime=1797826686000",
+      "year_basis": "北京时间创建 2026-12-18T11:08:04+08:00，编辑 2026-12-21T12:18:06+08:00。",
+      "precision": "day"
+    },
+    "published_at": "2026-12-18T11:08:04+08:00",
+    "edited_at": "2026-12-21T12:18:06+08:00",
+    "interview_date": "2026-09-01"
+  },
+  {
+    "id": "S99",
+    "title": "美团一面面试（又挂）",
+    "platform": "牛客",
+    "company": "美团",
+    "url": "https://www.nowcoder.com/feed/main/detail/8aa09d879bfc408fae7442565fd25fbe",
+    "date_label": "2026-09-08 发布，2026-09-22 编辑",
+    "date_kind": "公开主帖创建和编辑时间",
+    "notes": "全栈项目部署段的原子切换问题。题面以服务发布为例，不推断原系统使用 Kubernetes。",
+    "last_checked": "2026-12-26",
+    "evidence": "个人公开面经，未经企业独立确认。",
+    "date_caveat": "面试日期 2026-09-08 的月日取自主帖，年份按发帖年份推定。",
+    "verification": {
+      "status": "original",
+      "checked_on": "2026-12-26",
+      "evidence_url": "https://www.nowcoder.com/feed/main/detail/8aa09d879bfc408fae7442565fd25fbe",
+      "note": "核对公开原帖的正文与时间戳，排除评论和推荐。"
+    },
+    "date_evidence": {
+      "raw_label": "createdAt=1788870775000, editTime=1790029401000",
+      "year_basis": "北京时间创建 2026-09-08T20:32:55+08:00，编辑 2026-09-22T06:23:21+08:00。",
+      "precision": "day"
+    },
+    "published_at": "2026-09-08T20:32:55+08:00",
+    "edited_at": "2026-09-22T06:23:21+08:00",
+    "interview_date": "2026-09-08"
+  },
+  {
+    "id": "S100",
+    "title": "百度Agent一面",
+    "platform": "牛客",
+    "company": "百度",
+    "url": "https://www.nowcoder.com/feed/main/detail/72858aade19d443facc870fea8bb134f",
+    "date_label": "2026-09-06",
+    "date_kind": "公开主帖创建时间",
+    "notes": "第 3 项询问两类运行时分工，第 5 项追问错误重试和参数问题。",
+    "last_checked": "2026-12-26",
+    "evidence": "个人公开面经，未经企业独立确认。",
+    "date_caveat": "面试日期未知。",
+    "verification": {
+      "status": "original",
+      "checked_on": "2026-12-26",
+      "evidence_url": "https://www.nowcoder.com/feed/main/detail/72858aade19d443facc870fea8bb134f",
+      "note": "核对公开原帖的正文与时间戳，排除评论和推荐。"
+    },
+    "date_evidence": {
+      "raw_label": "createdAt=1788668517000, editTime=1788668517000",
+      "year_basis": "北京时间创建 2026-09-06T12:21:57+08:00，编辑 2026-09-06T12:21:57+08:00。",
+      "precision": "day"
+    },
+    "published_at": "2026-09-06T12:21:57+08:00",
+    "edited_at": "2026-09-06T12:21:57+08:00",
+    "interview_date": null
+  },
+  {
+    "id": "S101",
+    "title": "美团-AI后端工程师-一面（凉经）",
+    "platform": "牛客",
+    "company": "美团",
+    "url": "https://www.nowcoder.com/discuss/924679647910993920",
+    "date_label": "2026-09-02 发布，2026-09-08 编辑",
+    "date_kind": "公开主帖创建和编辑时间",
+    "notes": "正文基础问题第 3 项，讨论 Kafka 按用户 ID 选分区的缺点。",
+    "last_checked": "2026-12-26",
+    "evidence": "个人公开面经，未经企业独立确认。",
+    "date_caveat": "面试日期 2026-09-02 的月日取自主帖，年份按发帖年份推定。",
+    "verification": {
+      "status": "original",
+      "checked_on": "2026-12-26",
+      "evidence_url": "https://www.nowcoder.com/discuss/924679647910993920",
+      "note": "核对公开原帖的正文与时间戳，排除评论和推荐。"
+    },
+    "date_evidence": {
+      "raw_label": "createTime=1788332808000, editTime=1788838801000",
+      "year_basis": "北京时间创建 2026-09-02T15:06:48+08:00，编辑 2026-09-08T11:40:01+08:00。",
+      "precision": "day"
+    },
+    "published_at": "2026-09-02T15:06:48+08:00",
+    "edited_at": "2026-09-08T11:40:01+08:00",
+    "interview_date": "2026-09-02"
+  },
+  {
+    "id": "S102",
+    "title": "美团Agent开发一面凉经：RAG被问到第七层，我卡在一个没有标题的Markdown上",
+    "platform": "牛客",
+    "company": "美团",
+    "url": "https://www.nowcoder.com/feed/main/detail/d944d7a4276c435abbc42400c2bbe69c",
+    "date_label": "2026-10-21 发布，2026-10-22 编辑",
+    "date_kind": "公开主帖创建和编辑时间",
+    "notes": "问题清单第 7 项直接询问没有标题的 Markdown 如何切分。",
+    "last_checked": "2026-12-26",
+    "evidence": "个人公开面经，未经企业独立确认。",
+    "date_caveat": "面试日期 2026-10-21 的月日取自主帖，年份按发帖年份推定。",
+    "verification": {
+      "status": "original",
+      "checked_on": "2026-12-26",
+      "evidence_url": "https://www.nowcoder.com/feed/main/detail/d944d7a4276c435abbc42400c2bbe69c",
+      "note": "核对公开原帖的正文与时间戳，排除评论和推荐。"
+    },
+    "date_evidence": {
+      "raw_label": "createdAt=1792554524000, editTime=1792642469000",
+      "year_basis": "北京时间创建 2026-10-21T11:48:44+08:00，编辑 2026-10-22T12:14:29+08:00。",
+      "precision": "day"
+    },
+    "published_at": "2026-10-21T11:48:44+08:00",
+    "edited_at": "2026-10-22T12:14:29+08:00",
+    "interview_date": "2026-10-21"
+  },
+  {
+    "id": "S103",
+    "title": "快手Agent开发一面",
+    "platform": "牛客",
+    "company": "快手",
+    "url": "https://www.nowcoder.com/feed/main/detail/ce1b038c57c44cc08464561a8cfa0434",
+    "date_label": "2026-08-13",
+    "date_kind": "公开主帖创建时间",
+    "notes": "项目问答段最后一项询问检索证据冲突。与 Q108 合并，仅补来源。",
+    "last_checked": "2026-12-26",
+    "evidence": "个人公开面经，未经企业独立确认。",
+    "date_caveat": "面试日期未知。",
+    "verification": {
+      "status": "original",
+      "checked_on": "2026-12-26",
+      "evidence_url": "https://www.nowcoder.com/feed/main/detail/ce1b038c57c44cc08464561a8cfa0434",
+      "note": "核对公开原帖的正文与时间戳，排除评论和推荐。"
+    },
+    "date_evidence": {
+      "raw_label": "createdAt=1786611054000, editTime=1786611054000",
+      "year_basis": "北京时间创建 2026-08-13T16:50:54+08:00，编辑 2026-08-13T16:50:54+08:00。",
+      "precision": "day"
+    },
+    "published_at": "2026-08-13T16:50:54+08:00",
+    "edited_at": "2026-08-13T16:50:54+08:00",
+    "interview_date": null
   }
 ]

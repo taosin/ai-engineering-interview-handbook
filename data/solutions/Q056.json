@@ -1,7 +1,7 @@
 {
   "question_id": "Q056",
   "title": "文档按语义分块时，怎样避免把完整句子截断？",
-  "updated": "2026-12-08",
+  "updated": "2026-12-26",
   "assumptions": "假设文档可解析为段落和结构单元，最大块预算按 token 计。",
   "analysis": [
     "句子边界只是第一层，代码、表格和标题结构也影响完整性。",
@@ -12,11 +12,20 @@
     "仅凭句号切分，破坏数字、缩写或代码。",
     "为了绝不截句保留无限长句子，超过嵌入模型输入上限。"
   ],
-  "follow_up_answers": [],
+  "follow_up_answers": [
+    {
+      "question": "Markdown 完全没有标题时，如何切块并保留上下文？",
+      "answer": "先按块级语法识别段落、列表、引用和围栏代码，保留文档版本与源行号。将引导句和后面的步骤、错误说明和对应代码组成最小语义单元，再按 token 预算合并相邻单元。比如“失败时执行以下命令”要和其后的命令一起召回。\n\n长段落按句子或主题变化拆开。单个超长代码块按函数或行区间切，记录父块和前后邻居，命中时再按预算回读。生成的小标题只能用作检索提示，不能当作原文证据。用跨段条件、嵌套列表和代码示例对比固定长度切分，核查完整证据召回率、引文定位与重复片段比例。"
+    }
+  ],
   "references": [
     {
       "title": "Elasticsearch: Reciprocal rank fusion",
       "url": "https://www.elastic.co/docs/reference/elasticsearch/rest-apis/reciprocal-rank-fusion"
+    },
+    {
+      "title": "CommonMark 块级结构",
+      "url": "https://spec.commonmark.org/0.31.2/"
     }
   ]
 }
