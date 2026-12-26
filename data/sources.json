@@ -2859,5 +2859,248 @@
     "published_at": "2026-08-13T16:50:54+08:00",
     "edited_at": "2026-08-13T16:50:54+08:00",
     "interview_date": null
+  },
+  {
+    "id": "S104",
+    "title": "小红书AI开发一面",
+    "platform": "牛客",
+    "company": "小红书",
+    "url": "https://www.nowcoder.com/feed/main/detail/0329a06c3f304928aa49776186fa8bc9",
+    "date_label": "2026-12-25 发布，2026-12-25 编辑",
+    "date_kind": "公开主帖创建和编辑时间",
+    "notes": "第 4 项为联合索引与最左匹配，未给出三个例子的 SQL。第 5 项只给出环形链表题名。",
+    "last_checked": "2026-12-27",
+    "evidence": "公开面经，未经企业独立确认。",
+    "date_caveat": "面试日期未知。",
+    "verification": {
+      "status": "original",
+      "checked_on": "2026-12-27",
+      "evidence_url": "https://www.nowcoder.com/feed/main/detail/0329a06c3f304928aa49776186fa8bc9",
+      "note": "核对主帖正文与时间戳，仅取公开问题。"
+    },
+    "date_evidence": {
+      "raw_label": "createdAt=1798160666000, editTime=1798185174000",
+      "year_basis": "北京时间创建 2026-12-25T09:04:26+08:00，编辑 2026-12-25T15:52:54+08:00。",
+      "precision": "day"
+    },
+    "published_at": "2026-12-25T09:04:26+08:00",
+    "edited_at": "2026-12-25T15:52:54+08:00",
+    "interview_date": null
+  },
+  {
+    "id": "S105",
+    "title": "字节AI Infra 面试复盘",
+    "platform": "牛客",
+    "company": "字节跳动",
+    "url": "https://www.nowcoder.com/feed/main/detail/0c8b9232a30249f5a6d2a7cf838c28a2",
+    "date_label": "2026-12-25",
+    "date_kind": "公开主帖创建时间",
+    "notes": "第 1 项比较 CUDA Graph 和算子融合，第 4 至 9 项涉及堆、日志统计和有限值域。另一同文帖不另计。",
+    "last_checked": "2026-12-27",
+    "evidence": "公开面经，未经企业独立确认。",
+    "date_caveat": "面试日期未知。",
+    "verification": {
+      "status": "original",
+      "checked_on": "2026-12-27",
+      "evidence_url": "https://www.nowcoder.com/feed/main/detail/0c8b9232a30249f5a6d2a7cf838c28a2",
+      "note": "核对主帖正文与时间戳，仅取公开问题。"
+    },
+    "date_evidence": {
+      "raw_label": "createdAt=1798192393000, editTime=1798192393000",
+      "year_basis": "北京时间创建 2026-12-25T17:53:13+08:00，编辑 2026-12-25T17:53:13+08:00。",
+      "precision": "day"
+    },
+    "published_at": "2026-12-25T17:53:13+08:00",
+    "edited_at": "2026-12-25T17:53:13+08:00",
+    "interview_date": null
+  },
+  {
+    "id": "S106",
+    "title": "字节Agent开发一面",
+    "platform": "牛客",
+    "company": "字节跳动",
+    "url": "https://www.nowcoder.com/feed/main/detail/2805ed5a40a94aa0936e0b94f8b91fbc",
+    "date_label": "2026-12-24",
+    "date_kind": "公开主帖创建时间",
+    "notes": "第 1 项涉及重复调用与异常留痕，第 3 项涉及多角色互等和状态裁决。",
+    "last_checked": "2026-12-27",
+    "evidence": "公开面经，未经企业独立确认。",
+    "date_caveat": "面试日期未知。",
+    "verification": {
+      "status": "original",
+      "checked_on": "2026-12-27",
+      "evidence_url": "https://www.nowcoder.com/feed/main/detail/2805ed5a40a94aa0936e0b94f8b91fbc",
+      "note": "核对主帖正文与时间戳，仅取公开问题。"
+    },
+    "date_evidence": {
+      "raw_label": "createdAt=1798117281000, editTime=1798117281000",
+      "year_basis": "北京时间创建 2026-12-24T21:01:21+08:00，编辑 2026-12-24T21:01:21+08:00。",
+      "precision": "day"
+    },
+    "published_at": "2026-12-24T21:01:21+08:00",
+    "edited_at": "2026-12-24T21:01:21+08:00",
+    "interview_date": null
+  },
+  {
+    "id": "S107",
+    "title": "小红书大模型平台 Agentic 全栈研发练习生 一面凉经",
+    "platform": "牛客",
+    "company": "小红书",
+    "url": "https://www.nowcoder.com/feed/main/detail/e5e9311a623940eead6ec98c65e7f9e8",
+    "date_label": "2026-08-07 发布，2026-08-07 编辑",
+    "date_kind": "公开主帖创建和编辑时间",
+    "notes": "第 8、9 项询问意图分流与歧义判断，第 11 项询问 Skill 的获取时机。排除反问。",
+    "last_checked": "2026-12-27",
+    "evidence": "公开面经，未经企业独立确认。",
+    "date_caveat": "2026-08-06。面试日期见主帖。",
+    "verification": {
+      "status": "original",
+      "checked_on": "2026-12-27",
+      "evidence_url": "https://www.nowcoder.com/feed/main/detail/e5e9311a623940eead6ec98c65e7f9e8",
+      "note": "核对主帖正文与时间戳，仅取公开问题。"
+    },
+    "date_evidence": {
+      "raw_label": "createdAt=1786086151000, editTime=1786086504000",
+      "year_basis": "北京时间创建 2026-08-07T15:02:31+08:00，编辑 2026-08-07T15:08:24+08:00。",
+      "precision": "day"
+    },
+    "published_at": "2026-08-07T15:02:31+08:00",
+    "edited_at": "2026-08-07T15:08:24+08:00",
+    "interview_date": "2026-08-06"
+  },
+  {
+    "id": "S108",
+    "title": "网易互娱｜AI应用开发实习一面凉经",
+    "platform": "牛客",
+    "company": "网易",
+    "url": "https://www.nowcoder.com/feed/main/detail/2d982457b8b94da09fab383e275de93d",
+    "date_label": "2026-10-13",
+    "date_kind": "公开主帖创建时间",
+    "notes": "第 2 节讨论 Python 并发，第 7 节询问长期记忆与遗忘。",
+    "last_checked": "2026-12-27",
+    "evidence": "公开面经，未经企业独立确认。",
+    "date_caveat": "2026-10-12。面试月日来自主帖，年份按发帖年份推定。",
+    "verification": {
+      "status": "original",
+      "checked_on": "2026-12-27",
+      "evidence_url": "https://www.nowcoder.com/feed/main/detail/2d982457b8b94da09fab383e275de93d",
+      "note": "核对主帖正文与时间戳，仅取公开问题。"
+    },
+    "date_evidence": {
+      "raw_label": "createdAt=1791875353000, editTime=1791875353000",
+      "year_basis": "北京时间创建 2026-10-13T15:09:13+08:00，编辑 2026-10-13T15:09:13+08:00。",
+      "precision": "day"
+    },
+    "published_at": "2026-10-13T15:09:13+08:00",
+    "edited_at": "2026-10-13T15:09:13+08:00",
+    "interview_date": "2026-10-12"
+  },
+  {
+    "id": "S109",
+    "title": "滴滴 java 一面 10.15",
+    "platform": "牛客",
+    "company": "滴滴",
+    "url": "https://www.nowcoder.com/feed/main/detail/5b57de7f52e94f3f8985ee51f1f78a43",
+    "date_label": "2026-10-18",
+    "date_kind": "公开主帖创建时间",
+    "notes": "第 12、13 项追问人工干预和辅助信息，第 18 项询问 GIL。",
+    "last_checked": "2026-12-27",
+    "evidence": "公开面经，未经企业独立确认。",
+    "date_caveat": "2026-10-15。面试月日来自主帖，年份按发帖年份推定。",
+    "verification": {
+      "status": "original",
+      "checked_on": "2026-12-27",
+      "evidence_url": "https://www.nowcoder.com/feed/main/detail/5b57de7f52e94f3f8985ee51f1f78a43",
+      "note": "核对主帖正文与时间戳，仅取公开问题。"
+    },
+    "date_evidence": {
+      "raw_label": "createdAt=1792260300000, editTime=1792260300000",
+      "year_basis": "北京时间创建 2026-10-18T02:05:00+08:00，编辑 2026-10-18T02:05:00+08:00。",
+      "precision": "day"
+    },
+    "published_at": "2026-10-18T02:05:00+08:00",
+    "edited_at": "2026-10-18T02:05:00+08:00",
+    "interview_date": "2026-10-15"
+  },
+  {
+    "id": "S110",
+    "title": "网易云音乐 全栈开发 一面",
+    "platform": "牛客",
+    "company": "网易",
+    "url": "https://www.nowcoder.com/discuss/944165886930309120",
+    "date_label": "2026-10-26",
+    "date_kind": "公开主帖创建时间",
+    "notes": "网易云音乐全栈一面，Agent 底层段明确询问消息发出后的响应过程。",
+    "last_checked": "2026-12-27",
+    "evidence": "公开面经，未经企业独立确认。",
+    "date_caveat": "2026-10-16。面试日期见主帖。",
+    "verification": {
+      "status": "original",
+      "checked_on": "2026-12-27",
+      "evidence_url": "https://www.nowcoder.com/discuss/944165886930309120",
+      "note": "核对主帖正文与时间戳，仅取公开问题。"
+    },
+    "date_evidence": {
+      "raw_label": "createTime=1792978689000, editTime=1792978689000",
+      "year_basis": "北京时间创建 2026-10-26T09:38:09+08:00，编辑 2026-10-26T09:38:09+08:00。",
+      "precision": "day"
+    },
+    "published_at": "2026-10-26T09:38:09+08:00",
+    "edited_at": "2026-10-26T09:38:09+08:00",
+    "interview_date": "2026-10-16"
+  },
+  {
+    "id": "S111",
+    "title": "网易伏羲测开秋招一面（已挂） 2026.09.08",
+    "platform": "牛客",
+    "company": "网易",
+    "url": "https://www.nowcoder.com/feed/main/detail/6fec3a74668046f8b4b3c05cbd2502df",
+    "date_label": "2026-10-15",
+    "date_kind": "公开主帖创建时间",
+    "notes": "网易伏羲测开，实习项目第 3、4 项涉及插件自动化和非唯一输出的断言。日期取自标题。",
+    "last_checked": "2026-12-27",
+    "evidence": "公开面经，未经企业独立确认。",
+    "date_caveat": "2026-09-08。面试日期见主帖。",
+    "verification": {
+      "status": "original",
+      "checked_on": "2026-12-27",
+      "evidence_url": "https://www.nowcoder.com/feed/main/detail/6fec3a74668046f8b4b3c05cbd2502df",
+      "note": "核对主帖正文与时间戳，仅取公开问题。"
+    },
+    "date_evidence": {
+      "raw_label": "createdAt=1792076554000, editTime=1792076554000",
+      "year_basis": "北京时间创建 2026-10-15T23:02:34+08:00，编辑 2026-10-15T23:02:34+08:00。",
+      "precision": "day"
+    },
+    "published_at": "2026-10-15T23:02:34+08:00",
+    "edited_at": "2026-10-15T23:02:34+08:00",
+    "interview_date": "2026-09-08"
+  },
+  {
+    "id": "S112",
+    "title": "滴滴大模型算法岗面经",
+    "platform": "牛客",
+    "company": "滴滴",
+    "url": "https://www.nowcoder.com/feed/main/detail/3646509ff0344342958edf0a00a47ba6",
+    "date_label": "2026-10-31",
+    "date_kind": "公开主帖创建时间",
+    "notes": "主帖第 9 项明确手写乘积最大子数组。另一同文仅计一次。",
+    "last_checked": "2026-12-27",
+    "evidence": "公开面经，未经企业独立确认。",
+    "date_caveat": "面试日期未知。",
+    "verification": {
+      "status": "original",
+      "checked_on": "2026-12-27",
+      "evidence_url": "https://www.nowcoder.com/feed/main/detail/3646509ff0344342958edf0a00a47ba6",
+      "note": "核对主帖正文与时间戳，仅取公开问题。"
+    },
+    "date_evidence": {
+      "raw_label": "createdAt=1793461465000, editTime=1793461465000",
+      "year_basis": "北京时间创建 2026-10-31T23:44:25+08:00，编辑 2026-10-31T23:44:25+08:00。",
+      "precision": "day"
+    },
+    "published_at": "2026-10-31T23:44:25+08:00",
+    "edited_at": "2026-10-31T23:44:25+08:00",
+    "interview_date": null
   }
 ]

@@ -1,0 +1,22 @@
+{
+  "question_id": "Q215",
+  "title": "怎样判断单链表中是否存在环？",
+  "updated": "2026-12-27",
+  "assumptions": "输入为头节点或 None，每个节点只有一个 next 指针。练习要求只返回布尔值，不改链表，不求环入口。",
+  "analysis": [
+    "重复访问同一个节点才能证明成环。值相同的两个节点可能是不同对象。",
+    "让两个指针从头出发，每轮分别移动一步和两步，移动后再判断身份。"
+  ],
+  "answer": "如果存在尾端，快指针会先遇到空指针。若存在环，慢指针进入环时快指针也已经在环内。此后在长度为 L 的环上，相对距离每轮变化一格，因此至多再走 L 轮就能相遇。\n\n```python\ndef has_cycle(head):\n    slow = fast = head\n    while fast is not None and fast.next is not None:\n        slow = slow.next\n        fast = fast.next.next\n        if slow is fast:\n            return True\n    return False\n```\n\n设可达的不同节点有 n 个，时间 O(n)，额外空间 O(1)。空链和单个无后继的节点均返回 False。单节点指向自己、尾节点指向中间或头部均返回 True。两个同值但不相连成环的节点应返回 False。",
+  "pitfalls": [
+    "先比较再移动会把任何非空链表误判为有环。",
+    "只检查 fast 是否为空，忽略 fast.next 为空的情况。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "Python 对象身份比较",
+      "url": "https://docs.python.org/3/reference/expressions.html#is-not"
+    }
+  ]
+}

@@ -1,5 +1,11 @@
 # 更新记录
 
+## 2026-12-27
+
+- 新增 8 题、5 组追问、9 条来源。累计 222 题（221 道面经归纳、1 道出处待核实）、106 组追问（含 3 组待核实）、112 条来源。
+- 近七日发布的 3 条面经贡献 5 题和 2 组追问。小红书补入[链表判环](questions/by-id/Q215.md)，字节跳动补入 [CUDA Graph 与算子融合](questions/by-id/Q216.md)、[堆选前 K](questions/by-id/Q217.md)、[海量日志频次统计](questions/by-id/Q218.md)及[多角色死锁](questions/by-id/Q219.md)。
+- 历史补录 6 条来源，新增 [Python 并发](questions/by-id/Q220.md)、[Coding Agent 插件测试](questions/by-id/Q221.md)和[乘积最大子数组](questions/by-id/Q222.md)，补充记忆遗忘、人工交接、歧义澄清 3 组追问。详见[筛选记录](docs/source-review-2026-12-27.md)。
+
 ## 2026-12-26
 
 - 历史补录 5 道题、4 组追问、7 条来源。累计 214 题（213 道面经归纳、1 道出处待核实）、101 组追问（含 3 组待核实）、103 条来源。近七日候选处理见[筛选记录](docs/source-review-2026-12-26.md)。

@@ -2,7 +2,7 @@
 
 # Agent 架构与编排
 
-24 道题 · [全部题目](README.md) · [岗位路线](../paths/README.md) · [题型索引](../indexes/by-type.md)
+25 道题 · [全部题目](README.md) · [岗位路线](../paths/README.md) · [题型索引](../indexes/by-type.md)
 
 **准备目标（编者建议）**：用一次完整执行解释规划、行动、观察与终止；说明为何选择单 Agent、多 Agent 或工作流。
 
@@ -32,6 +32,7 @@
 - [Q196](by-id/Q196.md) 如何设计一个结合多方面数据，诊断生活服务业务销量下降原因的 Agent？
 - [Q207](by-id/Q207.md) 如何设计一个支付失败诊断 Agent，接收用户描述或订单信息，跨业务系统定位故障并给出证据？
 - [Q214](by-id/Q214.md) 在多轮工具调用的 Agent 中，LLM Runtime 与 Tool Runtime 分别负责什么？由谁衔接两者？
+- [Q219](by-id/Q219.md) Planner、Executor 和 Critic 互相等待时，怎样识别并解除死锁？谁有权推进共享状态？
 
 ## Q001
 
@@ -43,6 +44,7 @@
 
 - [S01 · 火山引擎 Managed Agent 一面](../SOURCES.md#s01) — 三、Agent 原理：完整请求链路。
 - [S60 · 华为AI应用 11.20面经--攒人品](../SOURCES.md#s60) — 一面项目深挖：Agent整体架构、任务流。
+- [S110 · 网易云音乐 全栈开发 一面](../SOURCES.md#s110) — 实习经历中 Agent 底层部分，消息发出后如何响应。
 
 **原创逐题解析**：[简答、深入展开、追问与反例](../learning/answers/agent-request-lifecycle.md)。难度与判据均为编者建议。
 
@@ -340,3 +342,13 @@ Agent Harness 的插件之间存在依赖时，怎样组织加载并保持可插
 **本地题解**：[题面、分析、参考答案与追问解答](by-id/Q214.md)，无需登录外站。
 
 - [S100 · 百度Agent一面](../SOURCES.md#s100) — 主帖第 3 项，LLM Runtime 与 Tool Runtime 的分工。
+
+## Q219
+
+Planner、Executor 和 Critic 互相等待时，怎样识别并解除死锁？谁有权推进共享状态？
+
+**题型**：方案设计 · **适用岗位（编者建议）**：Agent 工程师、Agent Infra
+
+**本地题解**：[题面、分析、参考答案与追问解答](by-id/Q219.md)，无需登录外站。
+
+- [S106 · 字节Agent开发一面](../SOURCES.md#s106) — 第 3 项，三个角色互等及共享状态的裁决。

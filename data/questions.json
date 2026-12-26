@@ -10,7 +10,8 @@
     ],
     "source_ids": [
       "S01",
-      "S60"
+      "S60",
+      "S110"
     ],
     "type": "面经问题归纳",
     "temporal_scope": "检索范围内材料",
@@ -18,9 +19,10 @@
     "question_type": "concept",
     "source_locators": {
       "S01": "三、Agent 原理：完整请求链路",
-      "S60": "一面项目深挖：Agent整体架构、任务流"
+      "S60": "一面项目深挖：Agent整体架构、任务流",
+      "S110": "实习经历中 Agent 底层部分，消息发出后如何响应。"
     },
-    "metadata_updated": "2026-12-02"
+    "metadata_updated": "2026-12-27"
   },
   {
     "id": "Q002",
@@ -157,12 +159,20 @@
     ],
     "type": "面经问题归纳",
     "temporal_scope": "边界补充",
-    "last_curated": "2026-10-08",
+    "last_curated": "2026-12-27",
     "question_type": "design",
     "source_locators": {
       "S03": "阿里国际一面：记忆权威与晋级"
     },
-    "metadata_updated": "2026-10-11"
+    "metadata_updated": "2026-12-27",
+    "follow_ups": [
+      {
+        "question": "长期记忆怎样实现遗忘，避免失效信息又被摘要或向量检索带回来？",
+        "source_id": "S108",
+        "locator": "第 7 节，长期记忆实现与遗忘机制。",
+        "origin": "来源支持的追问变体"
+      }
+    ]
   },
   {
     "id": "Q008",
@@ -448,17 +458,23 @@
     ],
     "type": "面经问题归纳",
     "temporal_scope": "检索范围内材料",
-    "last_curated": "2026-12-02",
+    "last_curated": "2026-12-27",
     "question_type": "design",
     "source_locators": {
       "S05": "正文：人工介入次数与节点"
     },
-    "metadata_updated": "2026-12-02",
+    "metadata_updated": "2026-12-27",
     "follow_ups": [
       {
         "question": "访问本地文件时怎样呈现权限提示，为什么要分开编辑、确认和发布产物？",
         "source_id": "S49",
         "locator": "一面第2、8题",
+        "origin": "来源支持的追问变体"
+      },
+      {
+        "question": "转人工时，系统应给接手者哪些信息，才能避免重复操作？",
+        "source_id": "S109",
+        "locator": "第 12、13 项，需要人工接手的情形及系统提供的信息。",
         "origin": "来源支持的追问变体"
       }
     ]
@@ -770,12 +786,20 @@
     ],
     "type": "面经问题归纳",
     "temporal_scope": "检索范围内材料",
-    "last_curated": "2026-10-08",
+    "last_curated": "2026-12-27",
     "question_type": "design",
     "source_locators": {
       "S09": "第 13—14 项：循环爆炸与 ReAct 偏移"
     },
-    "metadata_updated": "2026-10-11"
+    "metadata_updated": "2026-12-27",
+    "follow_ups": [
+      {
+        "question": "如何区分合法轮询和 ReAct 无进展循环？提前终止时应留下哪些证据？",
+        "source_id": "S106",
+        "locator": "第 1 项，重复工具调用、提前终止与异常记录。",
+        "origin": "来源支持的追问变体"
+      }
+    ]
   },
   {
     "id": "Q030",
@@ -1836,8 +1860,8 @@
     "type": "面经问题归纳",
     "question_type": "evaluation",
     "temporal_scope": "检索范围内材料",
-    "last_curated": "2026-12-07",
-    "metadata_updated": "2026-12-07",
+    "last_curated": "2026-12-27",
+    "metadata_updated": "2026-12-27",
     "follow_ups": [
       {
         "question": "路由 Agent 把应转人工的请求误判为自动处理时，如何发现错误、评估后果并兜底？",
@@ -1849,6 +1873,12 @@
         "question": "主Agent选错子Agent时如何兜底，怎样提高多Agent调度和路由的准确性？",
         "source_id": "S70",
         "locator": "第10—12题",
+        "origin": "来源支持的追问变体"
+      },
+      {
+        "question": "如何判断用户的请求足够明确，可以直接分流，还是必须先澄清？",
+        "source_id": "S107",
+        "locator": "第 8、9 项，分流和用户请求是否清晰。",
         "origin": "来源支持的追问变体"
       }
     ]
@@ -2191,16 +2221,18 @@
       "Agent Infra"
     ],
     "source_ids": [
-      "S22"
+      "S22",
+      "S107"
     ],
     "source_locators": {
-      "S22": "第27题"
+      "S22": "第27题",
+      "S107": "第 11 项询问 Skill 的定位和获取阶段。"
     },
     "type": "面经问题归纳",
     "question_type": "design",
     "temporal_scope": "检索范围内材料",
     "last_curated": "2026-12-03",
-    "metadata_updated": "2026-12-03",
+    "metadata_updated": "2026-12-27",
     "follow_ups": [
       {
         "question": "Skill的说明、脚本与参考资料怎样组织？如果流水线每次都要读取几份reference，仍要与SKILL.md分开吗？",
@@ -4991,15 +5023,17 @@
       "Agent Infra"
     ],
     "source_ids": [
-      "S94"
+      "S94",
+      "S104"
     ],
     "source_locators": {
-      "S94": "第三节 MySQL 的最后两问，索引和联合索引在什么情况下失效。"
+      "S94": "第三节 MySQL 的最后两问，索引和联合索引在什么情况下失效。",
+      "S104": "第 4 项要求按联合索引和最左匹配判断索引使用情况。原帖未给出具体 SQL，本题中的 SQL 和执行计划排查均为练习扩展。"
     },
     "type": "面经问题归纳",
     "temporal_scope": "检索范围内材料",
     "last_curated": "2026-12-25",
-    "metadata_updated": "2026-12-25",
+    "metadata_updated": "2026-12-27",
     "question_type": "debugging"
   },
   {
@@ -5123,5 +5157,177 @@
     "last_curated": "2026-12-26",
     "metadata_updated": "2026-12-26",
     "question_type": "design"
+  },
+  {
+    "id": "Q215",
+    "topic": "coding",
+    "question": "怎样判断单链表中是否存在环？",
+    "roles": [
+      "AI 全栈",
+      "Agent 工程师"
+    ],
+    "source_ids": [
+      "S104"
+    ],
+    "source_locators": {
+      "S104": "第 5 项，原帖只写环形链表。判定目标和接口为练习约定。"
+    },
+    "type": "面经问题归纳",
+    "temporal_scope": "检索范围内材料",
+    "last_curated": "2026-12-27",
+    "metadata_updated": "2026-12-27",
+    "question_type": "coding"
+  },
+  {
+    "id": "Q216",
+    "topic": "llm-foundations",
+    "question": "GPU 推理中 CUDA Graph 和算子融合分别减少哪些开销？怎样验证瓶颈？",
+    "roles": [
+      "LLM 应用开发",
+      "Agent Infra"
+    ],
+    "source_ids": [
+      "S105"
+    ],
+    "source_locators": {
+      "S105": "主帖第 1 项，比较 CUDA Graph 与算子融合。"
+    },
+    "type": "面经问题归纳",
+    "temporal_scope": "检索范围内材料",
+    "last_curated": "2026-12-27",
+    "metadata_updated": "2026-12-27",
+    "question_type": "concept"
+  },
+  {
+    "id": "Q217",
+    "topic": "coding",
+    "question": "怎样只用一个大小至多为 K 的堆，从输入流中保留最大的 K 个元素？",
+    "roles": [
+      "AI 全栈",
+      "Agent Infra"
+    ],
+    "source_ids": [
+      "S105"
+    ],
+    "source_locators": {
+      "S105": "主帖第 4 项，堆维护前 K 个元素。按数值从大到小为练习约定。"
+    },
+    "type": "面经问题归纳",
+    "temporal_scope": "检索范围内材料",
+    "last_curated": "2026-12-27",
+    "metadata_updated": "2026-12-27",
+    "question_type": "coding"
+  },
+  {
+    "id": "Q218",
+    "topic": "coding",
+    "question": "海量日志无法全部放入内存，怎样用多线程或 MapReduce 精确计算出现次数最多的 K 个 URL 或 IP？",
+    "roles": [
+      "AI 全栈",
+      "Agent Infra"
+    ],
+    "source_ids": [
+      "S105"
+    ],
+    "source_locators": {
+      "S105": "主帖第 5、6、9 项，日志的分片、局部统计与全局合并。"
+    },
+    "type": "面经问题归纳",
+    "temporal_scope": "检索范围内材料",
+    "last_curated": "2026-12-27",
+    "metadata_updated": "2026-12-27",
+    "question_type": "design",
+    "follow_ups": [
+      {
+        "question": "键是有限范围的整数时，怎样用直方图统计高频值？扩展到 int32 后还能直接分配数组吗？",
+        "source_id": "S105",
+        "locator": "第 7、8 项，值域有限的直方图和 int32 的内存取舍。",
+        "origin": "来源支持的追问变体"
+      }
+    ]
+  },
+  {
+    "id": "Q219",
+    "topic": "agent-architecture",
+    "question": "Planner、Executor 和 Critic 互相等待时，怎样识别并解除死锁？谁有权推进共享状态？",
+    "roles": [
+      "Agent 工程师",
+      "Agent Infra"
+    ],
+    "source_ids": [
+      "S106"
+    ],
+    "source_locators": {
+      "S106": "第 3 项，三个角色互等及共享状态的裁决。"
+    },
+    "type": "面经问题归纳",
+    "temporal_scope": "检索范围内材料",
+    "last_curated": "2026-12-27",
+    "metadata_updated": "2026-12-27",
+    "question_type": "design"
+  },
+  {
+    "id": "Q220",
+    "topic": "fullstack",
+    "question": "CPython 的 GIL 限制了什么？同步多线程和异步协程并发调用模型时如何选择？",
+    "roles": [
+      "AI 全栈",
+      "Agent 工程师",
+      "Agent Infra"
+    ],
+    "source_ids": [
+      "S108",
+      "S109"
+    ],
+    "source_locators": {
+      "S108": "第 2 节，GIL 与同步、异步并发。",
+      "S109": "第 18 项仅支持 Python GIL 机制，异步比较来自 S108。"
+    },
+    "type": "面经问题归纳",
+    "temporal_scope": "检索范围内材料",
+    "last_curated": "2026-12-27",
+    "metadata_updated": "2026-12-27",
+    "question_type": "concept"
+  },
+  {
+    "id": "Q221",
+    "topic": "ai-coding-evaluation",
+    "question": "如何自动化测试 VS Code 中的 Coding Agent 插件？模型输出没有唯一答案时如何做断言？",
+    "roles": [
+      "AI 全栈",
+      "Agent 工程师",
+      "LLM 应用开发"
+    ],
+    "source_ids": [
+      "S111"
+    ],
+    "source_locators": {
+      "S111": "实习项目第 3、4 项，VS Code 插件自动化与无标准答案时的断言。"
+    },
+    "type": "面经问题归纳",
+    "temporal_scope": "检索范围内材料",
+    "last_curated": "2026-12-27",
+    "metadata_updated": "2026-12-27",
+    "question_type": "evaluation"
+  },
+  {
+    "id": "Q222",
+    "topic": "coding",
+    "question": "怎样在线性时间内找出整数数组中乘积最大的非空连续子数组，并返回该乘积？",
+    "roles": [
+      "AI 全栈",
+      "Agent 工程师"
+    ],
+    "source_ids": [
+      "S112"
+    ],
+    "source_locators": {
+      "S112": "第 9 项手写乘积最大子数组。"
+    },
+    "type": "面经问题归纳",
+    "temporal_scope": "检索范围内材料",
+    "last_curated": "2026-12-27",
+    "metadata_updated": "2026-12-27",
+    "question_type": "coding"
   }
 ]

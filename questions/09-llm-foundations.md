@@ -2,7 +2,7 @@
 
 # 模型基础与推理性能
 
-17 道题 · [全部题目](README.md) · [岗位路线](../paths/README.md) · [题型索引](../indexes/by-type.md)
+18 道题 · [全部题目](README.md) · [岗位路线](../paths/README.md) · [题型索引](../indexes/by-type.md)
 
 **准备目标（编者建议）**：区分模型原理和系统优化，能解释成本、延迟、内存与效果之间的取舍。
 
@@ -25,6 +25,7 @@
 - [Q204](by-id/Q204.md) FlashAttention 怎样通过分块减少读写？分块后还需要重复加载数据吗？
 - [Q210](by-id/Q210.md) MHA、MQA、GQA 的查询头怎样共享键和值？如何按推理成本与质量选择？
 - [Q211](by-id/Q211.md) RMSNorm 如何归一化隐藏状态？它和 LayerNorm 的计算有什么差别？
+- [Q216](by-id/Q216.md) GPU 推理中 CUDA Graph 和算子融合分别减少哪些开销？怎样验证瓶颈？
 
 ## Q049
 
@@ -219,3 +220,13 @@ RMSNorm 如何归一化隐藏状态？它和 LayerNorm 的计算有什么差别�
 **本地题解**：[题面、分析、参考答案与追问解答](by-id/Q211.md)，无需登录外站。
 
 - [S97 · 智谱大模型LLM一面](../SOURCES.md#s97) — 主帖第 3 项，RMSNorm 的作用和实现。
+
+## Q216
+
+GPU 推理中 CUDA Graph 和算子融合分别减少哪些开销？怎样验证瓶颈？
+
+**题型**：原理与比较 · **适用岗位（编者建议）**：LLM 应用开发、Agent Infra
+
+**本地题解**：[题面、分析、参考答案与追问解答](by-id/Q216.md)，无需登录外站。
+
+- [S105 · 字节AI Infra 面试复盘](../SOURCES.md#s105) — 主帖第 1 项，比较 CUDA Graph 与算子融合。

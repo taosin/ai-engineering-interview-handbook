@@ -1,0 +1,22 @@
+{
+  "question_id": "Q217",
+  "title": "怎样只用一个大小至多为 K 的堆，从输入流中保留最大的 K 个元素？",
+  "updated": "2026-12-27",
+  "assumptions": "输入是可单遍读取的整数流，允许重复。按数值降序返回，K 不为正时返回空列表。",
+  "analysis": [
+    "堆顶应当是当前入选元素中最容易被淘汰的那个。",
+    "处理完任意前缀后，堆包含前缀中最大的至多 K 个元素，重复值按出现次数计。"
+  ],
+  "answer": "堆没满时直接加入。堆满后，新值不超过堆顶就不能改善结果，否则用它替换堆顶。这样每次只调整一条堆路径。\n\n```python\nfrom heapq import heappush, heapreplace\n\ndef largest_k(values, k):\n    if k <= 0:\n        return []\n    heap = []\n    for value in values:\n        if len(heap) < k:\n            heappush(heap, value)\n        elif value > heap[0]:\n            heapreplace(heap, value)\n    return sorted(heap, reverse=True)\n```\n\n输入 [4, -1, 4, 9] 且 K=3 时返回 [9, 4, 4]。空流返回空列表，K 大于流长度时返回全部元素。设流长 n，m=min(n,K)，正 K 时含最终排序的时间为 O(n log(m+1))，空间 O(m)。这里比较元素本身的值，按出现频率排名还需要先对相同键求总次数。",
+  "pitfalls": [
+    "用大顶堆弹出最大的候选。",
+    "把堆数组当作已排序结果，或先用集合去掉重复值。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "Python heapq",
+      "url": "https://docs.python.org/3/library/heapq.html"
+    }
+  ]
+}
