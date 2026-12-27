@@ -1,0 +1,22 @@
+{
+  "question_id": "Q231",
+  "title": "从字符串 s 中删除若干字符得到 t，有多少种不同的保留位置选择？",
+  "updated": "2026-12-28",
+  "assumptions": "保留字符相对顺序不变。不同下标组合分别计数，不区分删除动作的先后。练习使用精确整数，不取模。",
+  "analysis": [
+    "考虑已扫描的 s 前缀，记录其中有多少种方式形成 t 的每个前缀。",
+    "当前位置可以跳过，若字符匹配也可接在更短前缀之后。同一个下标不能使用两次。"
+  ],
+  "answer": "令 dp[j] 表示形成 t 前 j 个字符的方案数。空目标只有全不选一种，所以 dp[0] 始终为 1。读入 s 的新字符时，原值表示跳过它。若它等于 t[j-1]，再加上上一轮的 dp[j-1]。倒序更新才能保留上一轮的值。\n\n```python\ndef count_choices(s, t):\n    if len(t) > len(s):\n        return 0\n    if not t:\n        return 1\n    dp = [1] + [0] * len(t)\n    for i, ch in enumerate(s, 1):\n        for j in range(min(i, len(t)), 0, -1):\n            if ch == t[j - 1]:\n                dp[j] += dp[j - 1]\n    return dp[-1]\n```\n\n例如 s 为 aaa、t 为 aa，可选下标对 (0,1)、(0,2)、(1,2)，共 3 种。s 为 ab、t 为 ba 时答案为 0。两个空串得到 1。对非空目标，按单位代价算术，时间上界 O(len(s) × len(t))，辅助空间 O(len(t)) 个整数。重复字符多时结果可能很大，精确整数的位数会影响实际开销。",
+  "pitfalls": [
+    "正序更新导致同一字符被复用。",
+    "计算最少删除次数，遗漏同一结果对应的多种下标组合。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "Python itertools.combinations",
+      "url": "https://docs.python.org/3/library/itertools.html#itertools.combinations"
+    }
+  ]
+}

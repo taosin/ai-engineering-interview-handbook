@@ -1,0 +1,22 @@
+{
+  "question_id": "Q224",
+  "title": "多路门店列表分别按分数降序排列。怎样合并、按门店去重并返回前 K 家？",
+  "updated": "2026-12-28",
+  "assumptions": "练习约定各路分数可直接比较，同店保留最高分。同分按输入路号、路内位置先后选择。每条记录为可哈希门店 ID 与有限数值分数的二元组。",
+  "analysis": [
+    "每路只需将尚未处理的首项放进堆。任一未入堆项的分数都不高于本路堆中候选。",
+    "全局第一次弹出某店时已经拿到它的最高分。跳过重复项后仍然要推进该路。"
+  ],
+  "answer": "用负分数把最小堆当成最大堆。每路同时只有一项，路号足以打破堆中同分的平局，门店 ID 不必能比较大小。\n\n```python\nfrom heapq import heappush, heappop\n\ndef top_stores(lists, k):\n    if k <= 0:\n        return []\n    streams = [iter(items) for items in lists]\n    heap, seen, out = [], set(), []\n\n    def advance(i):\n        item = next(streams[i], None)\n        if item is not None:\n            store, score = item\n            heappush(heap, (-score, i, store))\n\n    for i in range(len(streams)):\n        advance(i)\n    while heap and len(out) < k:\n        neg, i, store = heappop(heap)\n        if store not in seen:\n            seen.add(store)\n            out.append((store, -neg))\n        if len(out) < k:\n            advance(i)\n    return out\n```\n\n例如第一路为 A 10、A 9、C 8，第二路为 B 9、C 7，取三家应得 A 10、B 9、C 8。所有路为空时返回空列表，不足 K 家时返回全部不同门店。若要求同店累加多路得分，首次弹出便确定排名的依据就失效了。\n\n设有 R 路，实际弹出 P 条，其中 D 家不同门店。逐路建堆，时间上界 O((R+P) log(R+2))，辅助空间 O(R+D)。重复很多时 P 可达到输入总条数。",
+  "pitfalls": [
+    "按弹出次数而非已选门店数提前停止。",
+    "没有确认不同渠道的分数是否可比就直接归并。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "Python heapq",
+      "url": "https://docs.python.org/3/library/heapq.html"
+    }
+  ]
+}

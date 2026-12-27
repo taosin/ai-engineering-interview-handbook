@@ -1,0 +1,22 @@
+{
+  "question_id": "Q230",
+  "title": "浏览器里不断用 Promise 回调产生新的微任务，会怎样影响定时器、交互与渲染？",
+  "updated": "2026-12-28",
+  "assumptions": "讨论浏览器主线程。示例故意限制为三轮，不在页面中执行无限递归。",
+  "analysis": [
+    "区分已兑现 Promise 的回调与同步代码。微任务检查点会继续处理执行中追加的微任务。",
+    "即使没有同步递归导致的调用栈增长，也可能一直不给下一个任务运行的机会。"
+  ],
+  "answer": "在普通脚本中运行下面的有限示例，且没有其他相关输出。\n\n```javascript\nlet n = 0;\nfunction step() {\n  console.log(++n);\n  if (n < 3) Promise.resolve().then(step);\n}\nsetTimeout(() => console.log(\"timer\"), 0);\nPromise.resolve().then(step);\nconsole.log(\"sync\");\n```\n\n依次输出 sync、1、2、3、timer。脚本先同步完成，然后在微任务检查点执行 step。前两次又安排了后继微任务，直到第三次才清空队列。零延迟定时器只表示达到调度条件后可以作为任务执行，不能插在这一串微任务之间。\n\n若每轮都继续排入下一轮，检查点无法正常结束。计时器和输入事件处理会饥饿，依赖主线程更新的界面也可能长期不刷新。反复 await 一个已兑现的 Promise 仍会回到微任务队列。\n\n可按时间预算切分工作，处理一批后通过新的任务继续，给浏览器调度其他工作和渲染的机会。可独立计算的重活移入 Worker。用性能记录检查输入响应和帧间隔，不能承诺每次让出后一定绘制一帧。",
+  "pitfalls": [
+    "误以为每次 then 都会开启一个新的事件循环任务。",
+    "将 Promise.resolve 本身和注册在其上的回调混为一谈。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "HTML 标准中的微任务检查点",
+      "url": "https://html.spec.whatwg.org/multipage/webappapis.html#perform-a-microtask-checkpoint"
+    }
+  ]
+}

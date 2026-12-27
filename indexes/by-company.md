@@ -2,7 +2,7 @@
 
 # 按公司查面经与题目
 
-整理日期：2026-12-27。先列重点检索公司，再列其他已收录公司。此列表是编辑维护范围，不是热度排名。
+整理日期：2026-12-28。先列重点检索公司，再列其他已收录公司。此列表是编辑维护范围，不是热度排名。
 
 同一考点跨公司复用稳定题号；“追问”只表示该来源支持题目下的追问，不表示整道主问题都在该公司出现。日期与阅读状态沿用各来源记录，历史来源不会因进入索引而变成本轮复核。
 
@@ -10,7 +10,7 @@
 
 | 公司 | 来源条目 | 关联练习单元 | 状态 |
 | --- | --- | --- | --- |
-| 字节跳动 | 18 | 54 | 已收录，详见下方来源 |
+| 字节跳动 | 22 | 65 | 已收录，详见下方来源 |
 | 阿里巴巴 | 6 | 13 | 已收录，详见下方来源 |
 | 蚂蚁集团 | 3 | 8 | 已收录，详见下方来源 |
 | 腾讯 | 5 | 18 | 已收录，详见下方来源 |
@@ -23,9 +23,9 @@
 | 拼多多 | 1 | 2 | 已收录，详见下方来源 |
 | 滴滴 | 5 | 15 | 已收录，详见下方来源 |
 | 华为 | 1 | 2 | 已收录，详见下方来源 |
-| 小米 | 3 | 10 | 已收录，详见下方来源 |
-| MiniMax | 2 | 5 | 已收录，详见下方来源 |
-| 月之暗面 | 1 | 6 | 已收录，详见下方来源 |
+| 小米 | 4 | 12 | 已收录，详见下方来源 |
+| MiniMax | 4 | 6 | 已收录，详见下方来源 |
+| 月之暗面 | 2 | 9 | 已收录，详见下方来源 |
 | 智谱 | 1 | 2 | 已收录，详见下方来源 |
 | DeepSeek | 1 | 1 | 已收录，详见下方来源 |
 | 大疆 | 4 | 12 | 已收录，详见下方来源 |
@@ -80,6 +80,14 @@
   - 关联：[Q216](../questions/by-id/Q216.md) · [Q217](../questions/by-id/Q217.md) · [Q218](../questions/by-id/Q218.md)
 - [S106 · 字节Agent开发一面](../SOURCES.md#s106)：2026-12-24（公开主帖创建时间）；核实于 2026-12-27。
   - 关联：[Q029](../questions/by-id/Q029.md)（追问） · [Q219](../questions/by-id/Q219.md)
+- [S113 · 字节跳动 Agent 全栈开发实习一面](../SOURCES.md#s113)：2026-12-27（公开主帖创建时间）；核实于 2026-12-28。
+  - 关联：[Q019](../questions/by-id/Q019.md) · [Q029](../questions/by-id/Q029.md) · [Q062](../questions/by-id/Q062.md)（追问） · [Q087](../questions/by-id/Q087.md)（追问） · [Q120](../questions/by-id/Q120.md)（追问） · [Q208](../questions/by-id/Q208.md)（追问） · [Q223](../questions/by-id/Q223.md) · [Q224](../questions/by-id/Q224.md) · [Q225](../questions/by-id/Q225.md)
+- [S114 · 字节面经｜线上效果被质疑："用户真的用了吗"，我用四层证据接住了](../SOURCES.md#s114)：2026-12-25（公开主帖创建时间）；核实于 2026-12-28。
+  - 关联：[Q226](../questions/by-id/Q226.md)
+- [S119 · 字节跳动 AI全栈开发 一面](../SOURCES.md#s119)：2026-10-13 发布，2026-10-23 编辑（公开主帖创建和编辑时间）；核实于 2026-12-28。
+  - 关联：[Q230](../questions/by-id/Q230.md) · [Q231](../questions/by-id/Q231.md)
+- [S120 · 字节跳动 AI Agent 秋招一面](../SOURCES.md#s120)：2026-07-29（公开主帖创建时间）；核实于 2026-12-28。
+  - 关联：[Q002](../questions/by-id/Q002.md) · [Q019](../questions/by-id/Q019.md) · [Q022](../questions/by-id/Q022.md) · [Q208](../questions/by-id/Q208.md)（追问）
 
 ## 阿里巴巴
 
@@ -239,6 +247,8 @@
   - 关联：[Q021](../questions/by-id/Q021.md)（追问） · [Q071](../questions/by-id/Q071.md)（追问） · [Q178](../questions/by-id/Q178.md) · [Q179](../questions/by-id/Q179.md)
 - [S71 · 9.14 小米 java 开发二面](../SOURCES.md#s71)：2026-09-14（原帖公开SSR创建时间）；核实于 2026-12-07。
   - 关联：[Q068](../questions/by-id/Q068.md)（追问） · [Q180](../questions/by-id/Q180.md) · [Q181](../questions/by-id/Q181.md)
+- [S115 · 小米 - AI Agent开发实习生（一面）](../SOURCES.md#s115)：2026-09-10（公开主帖创建时间）；核实于 2026-12-28。
+  - 关联：[Q087](../questions/by-id/Q087.md) · [Q227](../questions/by-id/Q227.md)
 
 ## MiniMax
 
@@ -246,11 +256,17 @@
   - 关联：[Q144](../questions/by-id/Q144.md) · [Q145](../questions/by-id/Q145.md)
 - [S52 · minimax ai infra平台研发二面](../SOURCES.md#s52)：2026-11-18（原帖公开SSR创建／编辑时间）；核实于 2026-12-02。
   - 关联：[Q144](../questions/by-id/Q144.md) · [Q146](../questions/by-id/Q146.md) · [Q147](../questions/by-id/Q147.md) · [Q148](../questions/by-id/Q148.md)
+- [S116 · 8.17 minimax 平台研发工程师秋招一面](../SOURCES.md#s116)：2026-08-20（公开主帖创建时间）；核实于 2026-12-28。
+  - 关联：[Q228](../questions/by-id/Q228.md)
+- [S117 · 8.19 minimax 平台研发工程师秋招二面](../SOURCES.md#s117)：2026-08-25（公开主帖创建时间）；核实于 2026-12-28。
+  - 关联：[Q228](../questions/by-id/Q228.md)
 
 ## 月之暗面
 
 - [S49 · 月之暗面 Desktop 研发工程师面经](../SOURCES.md#s49)：2026-07-30（原帖公开SSR创建／编辑时间）；核实于 2026-12-02。
   - 关联：[Q018](../questions/by-id/Q018.md)（追问） · [Q139](../questions/by-id/Q139.md) · [Q140](../questions/by-id/Q140.md) · [Q141](../questions/by-id/Q141.md) · [Q142](../questions/by-id/Q142.md) · [Q143](../questions/by-id/Q143.md)
+- [S118 · 月之暗面 AI Agent 开发 二面](../SOURCES.md#s118)：2026-10-15（公开主帖创建时间）；核实于 2026-12-28。
+  - 关联：[Q072](../questions/by-id/Q072.md)（追问） · [Q087](../questions/by-id/Q087.md) · [Q229](../questions/by-id/Q229.md)
 
 ## 智谱
 
@@ -355,4 +371,4 @@
 - [S37 · 27届 AI Agent 面经：被上下文压缩和记忆机制问穿了](../SOURCES.md#s37)
 - [S76 · 京东零售商品审核 Agent 两面：他第一句就问我 92.3% 怎么算的](../SOURCES.md#s76)
 
-[本轮筛选与缺口](../docs/source-review-2026-12-27.md) · [全部题目](../questions/README.md) · [返回首页](../README.md)
+[本轮筛选与缺口](../docs/source-review-2026-12-28.md) · [全部题目](../questions/README.md) · [返回首页](../README.md)

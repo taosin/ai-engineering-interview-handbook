@@ -34,16 +34,18 @@
       "LLM 应用开发"
     ],
     "source_ids": [
-      "S01"
+      "S01",
+      "S120"
     ],
     "type": "面经问题归纳",
     "temporal_scope": "检索范围内材料",
     "last_curated": "2026-10-08",
     "question_type": "concept",
     "source_locators": {
-      "S01": "三、Agent 原理：Function Call 与 Tool Result"
+      "S01": "三、Agent 原理：Function Call 与 Tool Result",
+      "S120": "第 9、10 项，ReAct 消息格式及工具结果角色。"
     },
-    "metadata_updated": "2026-10-11"
+    "metadata_updated": "2026-12-28"
   },
   {
     "id": "Q003",
@@ -489,16 +491,20 @@
       "AI 全栈"
     ],
     "source_ids": [
-      "S07"
+      "S07",
+      "S113",
+      "S120"
     ],
     "type": "面经问题归纳",
     "temporal_scope": "检索范围内材料",
     "last_curated": "2026-12-05",
     "question_type": "design",
     "source_locators": {
-      "S07": "第 4 项：混合检索与融合"
+      "S07": "第 4 项：混合检索与融合",
+      "S113": "第 8 项，关键词与向量召回的融合排序。",
+      "S120": "第 8 项后半，BM25 与向量召回融合。"
     },
-    "metadata_updated": "2026-12-05",
+    "metadata_updated": "2026-12-28",
     "follow_ups": [
       {
         "question": "解释项目RAG的完整流程，以及RRF在其中的作用。",
@@ -568,16 +574,18 @@
       "AI 全栈"
     ],
     "source_ids": [
-      "S08"
+      "S08",
+      "S120"
     ],
     "type": "面经问题归纳",
     "temporal_scope": "检索范围内材料",
     "last_curated": "2026-10-08",
     "question_type": "design",
     "source_locators": {
-      "S08": "端侧 RAG：父子索引与块大小"
+      "S08": "端侧 RAG：父子索引与块大小",
+      "S120": "第 8 项前半，父子索引的动机。"
     },
-    "metadata_updated": "2026-10-11"
+    "metadata_updated": "2026-12-28"
   },
   {
     "id": "Q023",
@@ -782,16 +790,18 @@
       "Agent Infra"
     ],
     "source_ids": [
-      "S09"
+      "S09",
+      "S113"
     ],
     "type": "面经问题归纳",
     "temporal_scope": "检索范围内材料",
     "last_curated": "2026-12-27",
     "question_type": "design",
     "source_locators": {
-      "S09": "第 13—14 项：循环爆炸与 ReAct 偏移"
+      "S09": "第 13—14 项：循环爆炸与 ReAct 偏移",
+      "S113": "第 7 项，ReAct 重复调用同一工具的检测与终止。"
     },
-    "metadata_updated": "2026-12-27",
+    "metadata_updated": "2026-12-28",
     "follow_ups": [
       {
         "question": "如何区分合法轮询和 ReAct 无进展循环？提前终止时应留下哪些证据？",
@@ -1598,8 +1608,16 @@
     "type": "面经问题归纳",
     "question_type": "design",
     "temporal_scope": "检索范围内材料",
-    "last_curated": "2026-10-11",
-    "metadata_updated": "2026-10-11"
+    "last_curated": "2026-12-28",
+    "metadata_updated": "2026-12-28",
+    "follow_ups": [
+      {
+        "question": "切换商圈时旧卡片还在分批渲染，前后端怎样共同取消旧工作？",
+        "source_id": "S113",
+        "locator": "第 10 项，在卡片仍在渲染时切换商圈。",
+        "origin": "来源支持的追问变体"
+      }
+    ]
   },
   {
     "id": "Q063",
@@ -1900,8 +1918,16 @@
     "type": "面经问题归纳",
     "question_type": "design",
     "temporal_scope": "检索范围内材料",
-    "last_curated": "2026-10-11",
-    "metadata_updated": "2026-10-11"
+    "last_curated": "2026-12-28",
+    "metadata_updated": "2026-12-28",
+    "follow_ups": [
+      {
+        "question": "同一文件的修改是否需要分布式锁？如何选择粒度或改用乐观并发？",
+        "source_id": "S118",
+        "locator": "公开段中并发修改同文件后的锁粒度和替代方案。",
+        "origin": "来源支持的追问变体"
+      }
+    ]
   },
   {
     "id": "Q073",
@@ -2252,22 +2278,32 @@
     ],
     "source_ids": [
       "S23",
-      "S95"
+      "S95",
+      "S115",
+      "S118"
     ],
     "source_locators": {
       "S23": "实习相关第4小问",
-      "S95": "公开问题列表第4项，容器重启后的会话恢复。迁移场景沿用原题。"
+      "S95": "公开问题列表第4项，容器重启后的会话恢复。迁移场景沿用原题。",
+      "S115": "截断前的重启恢复和状态存储提问。",
+      "S118": "公开段落的断点恢复、存储内容与失败兜底。"
     },
     "type": "面经问题归纳",
     "question_type": "design",
     "temporal_scope": "检索范围内材料",
-    "last_curated": "2026-11-27",
-    "metadata_updated": "2026-12-25",
+    "last_curated": "2026-12-28",
+    "metadata_updated": "2026-12-28",
     "follow_ups": [
       {
         "question": "进程重启后如何续跑未完成的长任务？恢复粒度应是整个会话还是单个 Agent 节点？",
         "source_id": "S42",
         "locator": "正文第7项：长任务持久化与恢复粒度。",
+        "origin": "来源支持的追问变体"
+      },
+      {
+        "question": "任务中断后，哪些运行状态需要从 MySQL 读回，哪些必须重新获取？",
+        "source_id": "S113",
+        "locator": "第 11 项，从 MySQL 恢复运行中的任务。",
         "origin": "来源支持的追问变体"
       }
     ]
@@ -3066,8 +3102,16 @@
     "type": "面经问题归纳",
     "question_type": "design",
     "temporal_scope": "检索范围内材料",
-    "last_curated": "2026-11-23",
-    "metadata_updated": "2026-11-23"
+    "last_curated": "2026-12-28",
+    "metadata_updated": "2026-12-28",
+    "follow_ups": [
+      {
+        "question": "推荐接口经常超时，如何判断主要慢在模型推理还是门店查询？",
+        "source_id": "S113",
+        "locator": "第 14 项，区分推荐接口推理与数据库耗时。",
+        "origin": "来源支持的追问变体"
+      }
+    ]
   },
   {
     "id": "Q121",
@@ -5032,9 +5076,23 @@
     },
     "type": "面经问题归纳",
     "temporal_scope": "检索范围内材料",
-    "last_curated": "2026-12-25",
-    "metadata_updated": "2026-12-27",
-    "question_type": "debugging"
+    "last_curated": "2026-12-28",
+    "metadata_updated": "2026-12-28",
+    "question_type": "debugging",
+    "follow_ups": [
+      {
+        "question": "附近门店查询变慢，怎样用执行计划区分候选过多、回表和距离排序开销？",
+        "source_id": "S113",
+        "locator": "第 13 项，通过执行计划定位附近门店查询缓慢。",
+        "origin": "来源支持的追问变体"
+      },
+      {
+        "question": "MySQL 中 LIKE 哪些写法容易失去普通 B 树索引的范围定位能力？",
+        "source_id": "S120",
+        "locator": "第 4 项，LIKE 模糊查询与索引。",
+        "origin": "来源支持的追问变体"
+      }
+    ]
   },
   {
     "id": "Q209",
@@ -5328,6 +5386,210 @@
     "temporal_scope": "检索范围内材料",
     "last_curated": "2026-12-27",
     "metadata_updated": "2026-12-27",
+    "question_type": "coding"
+  },
+  {
+    "id": "Q223",
+    "topic": "agent-architecture",
+    "question": "用户想找附近能用团购券的咖啡店，只说“别太远”。怎样从意图识别走到可信的推荐卡片？",
+    "roles": [
+      "AI 全栈",
+      "Agent 工程师",
+      "LLM 应用开发"
+    ],
+    "source_ids": [
+      "S113"
+    ],
+    "source_locators": {
+      "S113": "第 3 至 5、9 项，门店检索、意图分流、距离偏好与可用性。"
+    },
+    "type": "面经问题归纳",
+    "temporal_scope": "检索范围内材料",
+    "last_curated": "2026-12-28",
+    "metadata_updated": "2026-12-28",
+    "question_type": "design",
+    "follow_ups": [
+      {
+        "question": "在这个推荐流程中，LangChain 与 LangGraph 各适合负责什么？",
+        "source_id": "S113",
+        "locator": "第 6 项，LangChain 和 LangGraph 的适用环节。",
+        "origin": "来源支持的追问变体"
+      }
+    ]
+  },
+  {
+    "id": "Q224",
+    "topic": "coding",
+    "question": "多路门店列表分别按分数降序排列。怎样合并、按门店去重并返回前 K 家？",
+    "roles": [
+      "AI 全栈",
+      "Agent 工程师",
+      "LLM 应用开发"
+    ],
+    "source_ids": [
+      "S113"
+    ],
+    "source_locators": {
+      "S113": "主帖第 15 项，多路降序门店列表去重取前 K。"
+    },
+    "type": "面经问题归纳",
+    "temporal_scope": "检索范围内材料",
+    "last_curated": "2026-12-28",
+    "metadata_updated": "2026-12-28",
+    "question_type": "coding"
+  },
+  {
+    "id": "Q225",
+    "topic": "fullstack",
+    "question": "商家临时停用团购券，先删 Redis 缓存还是先更新数据库？怎样避免继续推荐失效券？",
+    "roles": [
+      "AI 全栈",
+      "Agent 工程师",
+      "Agent Infra"
+    ],
+    "source_ids": [
+      "S113"
+    ],
+    "source_locators": {
+      "S113": "第 9、12 项，商家停券时的状态核验和数据库与 Redis 的操作顺序。"
+    },
+    "type": "面经问题归纳",
+    "temporal_scope": "检索范围内材料",
+    "last_curated": "2026-12-28",
+    "metadata_updated": "2026-12-28",
+    "question_type": "design"
+  },
+  {
+    "id": "Q226",
+    "topic": "evaluation",
+    "question": "知识问答 Agent 离线指标提升，如何证明用户真的采用了回答，并排除入口调整和文档治理的影响？",
+    "roles": [
+      "AI 全栈",
+      "Agent 工程师",
+      "LLM 应用开发"
+    ],
+    "source_ids": [
+      "S114"
+    ],
+    "source_locators": {
+      "S114": "第一节面试官对真实使用、入口调整、采纳及同期文档治理的追问。"
+    },
+    "type": "面经问题归纳",
+    "temporal_scope": "检索范围内材料",
+    "last_curated": "2026-12-28",
+    "metadata_updated": "2026-12-28",
+    "question_type": "evaluation"
+  },
+  {
+    "id": "Q227",
+    "topic": "reliability",
+    "question": "多个租户同时使用 Agent，怎样分配模型与沙箱资源，并支持约一千个并发沙箱？",
+    "roles": [
+      "Agent 工程师",
+      "Agent Infra"
+    ],
+    "source_ids": [
+      "S115"
+    ],
+    "source_locators": {
+      "S115": "公开正文的多租户隔离、模型与沙箱资源划分、千实例调度问题。"
+    },
+    "type": "面经问题归纳",
+    "temporal_scope": "检索范围内材料",
+    "last_curated": "2026-12-28",
+    "metadata_updated": "2026-12-28",
+    "question_type": "design"
+  },
+  {
+    "id": "Q228",
+    "topic": "evaluation",
+    "question": "怎样用项目说明 Agent 从线上失败中学习、验证改动并安全上线的过程？",
+    "roles": [
+      "Agent 工程师",
+      "LLM 应用开发",
+      "Agent Infra"
+    ],
+    "source_ids": [
+      "S116",
+      "S117"
+    ],
+    "source_locators": {
+      "S116": "第 5 项，项目中 Agent 自进化的完整流程。",
+      "S117": "第 7 项，Agent 自进化的实施过程。"
+    },
+    "type": "面经问题归纳",
+    "temporal_scope": "检索范围内材料",
+    "last_curated": "2026-12-28",
+    "metadata_updated": "2026-12-28",
+    "question_type": "project",
+    "follow_ups": [
+      {
+        "question": "反馈很少而且集中在不满意用户时，怎么判断采纳这些反馈确实有效？",
+        "source_id": "S116",
+        "locator": "第 6 项，如何使用用户反馈并判断效果。",
+        "origin": "来源支持的追问变体"
+      }
+    ]
+  },
+  {
+    "id": "Q229",
+    "topic": "rag-knowledge",
+    "question": "Coding Agent 如何初始化代码库记忆？仓库发生变更后，什么时候增量更新，什么时候全量重建？",
+    "roles": [
+      "AI 全栈",
+      "Agent 工程师",
+      "LLM 应用开发",
+      "Agent Infra"
+    ],
+    "source_ids": [
+      "S118"
+    ],
+    "source_locators": {
+      "S118": "公开正文的 Codebase Memory 初始化与更新段。"
+    },
+    "type": "面经问题归纳",
+    "temporal_scope": "检索范围内材料",
+    "last_curated": "2026-12-28",
+    "metadata_updated": "2026-12-28",
+    "question_type": "design"
+  },
+  {
+    "id": "Q230",
+    "topic": "fullstack",
+    "question": "浏览器里不断用 Promise 回调产生新的微任务，会怎样影响定时器、交互与渲染？",
+    "roles": [
+      "AI 全栈"
+    ],
+    "source_ids": [
+      "S119"
+    ],
+    "source_locators": {
+      "S119": "第 3 项前端段的 Promise 微任务追问。原始代码未公开，以下示例为编者构造。"
+    },
+    "type": "面经问题归纳",
+    "temporal_scope": "检索范围内材料",
+    "last_curated": "2026-12-28",
+    "metadata_updated": "2026-12-28",
+    "question_type": "concept"
+  },
+  {
+    "id": "Q231",
+    "topic": "coding",
+    "question": "从字符串 s 中删除若干字符得到 t，有多少种不同的保留位置选择？",
+    "roles": [
+      "AI 全栈",
+      "Agent 工程师"
+    ],
+    "source_ids": [
+      "S119"
+    ],
+    "source_locators": {
+      "S119": "第 4 项和末段说明，统计从 s 删除字符得到 t 的方案数量。"
+    },
+    "type": "面经问题归纳",
+    "temporal_scope": "检索范围内材料",
+    "last_curated": "2026-12-28",
+    "metadata_updated": "2026-12-28",
     "question_type": "coding"
   }
 ]
