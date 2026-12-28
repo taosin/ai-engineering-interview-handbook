@@ -1,7 +1,7 @@
 {
   "question_id": "Q116",
   "title": "模型能力持续增强时，Agent Harness 还承担什么职责，与模型是什么关系，未来会怎样演进？",
-  "updated": "2026-12-08",
+  "updated": "2026-12-29",
   "assumptions": "讨论职责边界与可能趋势，不预测某产品必然采用的实现。",
   "analysis": [
     "模型能力提升会改变编排复杂度，但不会消除系统约束。",
@@ -20,6 +20,10 @@
     {
       "question": "怎样解释Harness是什么？",
       "answer": "可以用“模型的工作运行环境”解释：模型像提出方案的执行者，Harness 提供可用工具、任务状态、证据、边界和反馈闭环。是否称为框架不重要，关键是模型输出如何安全地改变外部状态，以及出错后如何定位和恢复。"
+    },
+    {
+      "question": "同一模型换了 Harness 后成功率明显变化，怎样定位原因？",
+      "answer": "先核对模型快照、输入、采样、工具权限、任务预算和成功判据。比如新框架多给三次重试，终局通过率可能上升，单次决策能力却没有改变。要同时报告首次通过率、预算内完成率、平均调用数和成本。\n\n在相同环境快照中配对回放，找到第一处轨迹分歧。若输入不同，查上下文选择和截断。若调用提议相同但执行不同，查参数校验、超时和结果编码。若动作都成功但判分不同，查验收器。逐项替换组件并多次运行，核对提升是否来自修正目标失败，同时检查原本通过的任务有无退化。"
     }
   ],
   "references": [
@@ -32,6 +36,10 @@
       "title": "LangGraph: Persistence",
       "url": "https://docs.langchain.com/oss/python/langgraph/persistence",
       "supports": "任务状态检查点、线程与长期存储的持久化机制；实际故障恢复仍需业务幂等。"
+    },
+    {
+      "title": "Anthropic Agent 评测实践",
+      "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents"
     }
   ]
 }

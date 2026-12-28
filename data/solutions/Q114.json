@@ -1,7 +1,7 @@
 {
   "question_id": "Q114",
   "title": "大模型服务怎样弹性扩容并跨分片迁移请求？KV Cache 为什么会影响迁移？",
-  "updated": "2026-12-08",
+  "updated": "2026-12-29",
   "assumptions": "讨论推理服务的一般机制，具体迁移能力取决于使用的引擎和硬件。",
   "analysis": [
     "扩容不仅需要启动副本，还涉及权重加载、预热和调度。",
@@ -12,7 +12,12 @@
     "把模型权重共享误认为 KV 也能自动共享。",
     "扩容指标只有平均 QPS，忽略不同请求长度导致的显存压力。"
   ],
-  "follow_up_answers": [],
+  "follow_up_answers": [
+    {
+      "question": "在线对话与离线批处理共用 GPU 池，怎样安排扩缩容和资源优先级？",
+      "answer": "将在线首 token 延迟和离线完成期限分别作为约束。按模型、显存需求和并行拓扑划分可调度资源。在线保留热副本，离线使用可回收余量。只有具备检查点与恢复能力的批任务才适合随时被抢占，并为离线任务保留最低配额，防止长期饥饿。\n\n可预知的高峰提前装载模型，突发流量根据等待时间、排队 token 数和可用 KV 容量扩容。模型未完成加载和预热前不计入有效容量。资源不足时先推迟低优先级任务并限制新请求。缩容设置稳定窗口，停止接单后排空。用突发长输入和冷启动演练，比较在线超时、离线逾期和空闲卡时。"
+    }
+  ],
   "references": [
     {
       "title": "vLLM: Parallelism and scaling",
@@ -23,6 +28,10 @@
       "title": "vLLM: Disaggregated prefilling",
       "url": "https://docs.vllm.ai/en/latest/features/disagg_prefill/",
       "supports": "预填充与解码分离时涉及 KV 传输；一般故障恢复和调度策略为题解设计建议。"
+    },
+    {
+      "title": "Kubernetes 水平扩缩容",
+      "url": "https://kubernetes.io/docs/tasks/run-application/horizontal-pod-autoscale/"
     }
   ]
 }

@@ -1,0 +1,22 @@
+{
+  "question_id": "Q234",
+  "title": "一个满减和一个折扣允许叠加，怎样设计可扩展的计价策略并求最低实付？",
+  "updated": "2026-12-29",
+  "assumptions": "练习约定金额用整数分。两种优惠各限一次，可任选或按任意顺序叠加。满减按当前金额判门槛，折扣以基点表示实付比例，每次折后四舍五入到分。",
+  "analysis": [
+    "先问门槛按原价还是当前金额判断、是否允许改顺序以及何时舍入。不同约定可能改变答案。",
+    "策略负责一次变换，定价器负责搜索合法顺序。试算不能消耗优惠额度。"
+  ],
+  "answer": "规则很少且固定时条件分支足够。规则独立演进时，可将每个规则的适用条件、金额变换和解释封装成策略，按活动配置选择候选集。保留每一步的金额与规则版本，便于结算复核。\n\n```python\ndef lowest_due(price, threshold, reduction, rate):\n    if min(price, threshold, reduction) < 0 or not 0 <= rate <= 10000:\n        raise ValueError(\"invalid pricing rule\")\n    def cut(x):\n        return max(0, x - reduction) if x >= threshold else x\n    def discount(x):\n        return (x * rate + 5000) // 10000\n    return min(price, cut(price), discount(price),\n               discount(cut(price)), cut(discount(price)))\n```\n\n原价 100 元，满 90 减 20，打八折。先满减后打折得到 64 元，反过来只需 80 元但不再满足门槛。若原价改为 120 元，先打折再减得到 76 元，优于先减再折的 80 元。固定顺序会漏解。\n\n两条规则时最多五种候选，时间和额外空间均为 O(1)。零元、恰好达标、减额超过实付、折扣为零或原价比例都要测。扩展到多种券时先按互斥组、限用次数和顺序限制剪枝。实际下单由服务端按相同规则复算并原子占用资格。",
+  "pitfalls": [
+    "将八折误写成减去原价的 80%。",
+    "用二进制浮点直接做金额比较，或在试算阶段实际核销。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "Python itertools.permutations",
+      "url": "https://docs.python.org/3/library/itertools.html#itertools.permutations"
+    }
+  ]
+}

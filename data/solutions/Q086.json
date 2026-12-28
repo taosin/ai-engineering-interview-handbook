@@ -1,7 +1,7 @@
 {
   "question_id": "Q086",
   "title": "Skill 如何按需加载，怎样避免每次执行都加载全部内容？",
-  "updated": "2026-12-08",
+  "updated": "2026-12-29",
   "assumptions": "假设 Skill 包含说明、脚本和参考资料，不依赖特定客户端私有实现。",
   "analysis": [
     "渐进加载需要元数据足以决定是否命中技能。",
@@ -16,6 +16,10 @@
     {
       "question": "Skill的说明、脚本与参考资料怎样组织？如果流水线每次都要读取几份reference，仍要与SKILL.md分开吗？",
       "answer": "SKILL.md 保存入口、流程和必须遵守的约束，脚本保存可执行实现，reference 保存长篇机制或条件分支。若几份资料每次都必须读，可把短且稳定的核心合并到入口，长内容仍分开以便维护，但明确必读及顺序；拆文件本身不会自动节省 token。"
+    },
+    {
+      "question": "Codex 的一个 Skill 目录里，哪些文件必需，其他文件什么时候用？",
+      "answer": "最小目录只需要 SKILL.md，文件开头的元数据包含 name 和 description，正文写明适用流程与约束。description 要能让系统在尚未读正文时判断是否适用。\n\n以生成报表为例，可将校验脚本放在 scripts/，字段口径放在 references/，空白模板放在 assets/。需要配置界面展示、调用策略或工具依赖时可加 agents/openai.yaml。这些都是可选项。验收时分别用一个应触发和一个不应触发的请求测试，再检查缺少可选依赖时能否指出受影响的步骤。"
     }
   ],
   "references": [
@@ -23,6 +27,10 @@
       "title": "Agent Skills: Overview",
       "url": "https://agentskills.io/what-are-skills",
       "supports": "Skill 的元数据、说明与资源按需加载机制；具体团队规则仍需自行验证。"
+    },
+    {
+      "title": "OpenAI Codex Skills",
+      "url": "https://developers.openai.com/codex/skills/"
     }
   ]
 }
