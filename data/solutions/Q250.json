@@ -1,0 +1,30 @@
+{
+  "question_id": "Q250",
+  "title": "MySQL 的 redo log、undo log 与 binlog 分别记录什么？回滚、崩溃恢复和按时间恢复分别如何用？",
+  "updated": "2026-12-30",
+  "assumptions": "以 MySQL 8.4、InnoDB 普通事务表、开启行格式二进制日志为例。区分事务回滚、实例崩溃与已提交的误操作。",
+  "analysis": [
+    "先分清日志由引擎还是服务层管理，再说明恢复目标。提交后尚未刷入表空间的数据页，与需要撤销的未提交更新是两类问题。",
+    "把同一笔库存扣减放进不同故障场景，检查每种日志能否独立解决该场景。"
+  ],
+  "answer": "假设一行库存从 10 改为 9。InnoDB 的 undo 记录包含撤销这次更新所需的信息。事务主动回滚时可还原旧值，符合可见性条件的一致性读也可沿版本链读到旧版本。更新事务提交后，仍有读视图需要旧版本时，相应历史不能立即清理。\n\nInnoDB 的 redo 记录描述页的变更，遵循预写日志原则。崩溃后按检查点及页状态重做需要恢复的修改，包括可能尚未提交的变更，随后用 undo 回滚判定为未提交的事务。提交返回时的数据持久性还取决于刷盘配置和存储保证。\n\n服务层的 binlog 记录可供复制、重放的变更事件，行模式下包含相应行变更信息。误删且已提交时，可在隔离实例恢复事前备份，从备份对应位点重放连续 binlog 到误删事务之前，核对后按需修复。若还要保留后续合法写入，应单独核对依赖与冲突。仅有近期 binlog 且没有基线，无法推断完整历史状态。",
+  "pitfalls": [
+    "redo 中出现某条修改不能单独证明事务已提交。",
+    "普通 ROLLBACK 不能撤销早已提交的误删。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "MySQL Redo Log",
+      "url": "https://dev.mysql.com/doc/refman/8.4/en/innodb-redo-log.html"
+    },
+    {
+      "title": "MySQL Undo Logs",
+      "url": "https://dev.mysql.com/doc/refman/8.4/en/innodb-undo-logs.html"
+    },
+    {
+      "title": "MySQL Binary Log",
+      "url": "https://dev.mysql.com/doc/refman/8.4/en/binary-log.html"
+    }
+  ]
+}

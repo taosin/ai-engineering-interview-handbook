@@ -1,7 +1,7 @@
 {
   "question_id": "Q169",
   "title": "排障项目为什么先提出假设？已有Trace和日志时，怎样判断人工沉淀的分类经验是否可靠，以及模型是否适合按排除法推理？",
-  "updated": "2026-12-08",
+  "updated": "2026-12-30",
   "assumptions": "假设有历史故障分类和Trace日志，但其标签质量与覆盖范围尚未验证。",
   "analysis": [
     "假设把海量证据搜索转化为可证伪的问题，但不能先定结论再找支持。",
@@ -12,12 +12,21 @@
     "把旧分类当作完备真理，不允许未知根因。",
     "把未采集到异常误当作异常不存在。"
   ],
-  "follow_up_answers": [],
+  "follow_up_answers": [
+    {
+      "question": "已给出错误根因后，如何让诊断图重新取证，又不陷入无限循环？",
+      "answer": "将候选根因、支持与反驳证据、已查范围、数据版本和剩余预算写入状态。核验节点若发现结论与变更时间线矛盾，就撤回该候选，保留反证，并路由到能区分其他假设的取证节点。没有新观察时不要直接重跑同一个推理节点。\n\n例如回滚后错误率未变，先核实回滚是否真正生效，再决定是否排查下游依赖。按事故和轮次保存检查点，迟到的旧结果不能覆盖新结论。重复状态、无新证据或超过时限时转人工，列明已经排除的范围。恢复诊断不能自动重放已经执行过的修复动作。"
+    }
+  ],
   "references": [
     {
       "title": "OpenTelemetry Traces",
       "url": "https://opentelemetry.io/docs/concepts/signals/traces/",
       "supports": "支持Trace证据与调用关系；假设验证及分类质量评估为原创方法。"
+    },
+    {
+      "title": "LangGraph Graph API",
+      "url": "https://docs.langchain.com/oss/python/langgraph/graph-api"
     }
   ]
 }

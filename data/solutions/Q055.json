@@ -1,7 +1,7 @@
 {
   "question_id": "Q055",
   "title": "采样温度和 Top-k 分别控制生成过程的什么行为？",
-  "updated": "2026-12-08",
+  "updated": "2026-12-30",
   "assumptions": "讨论基于 logits 的随机采样；具体接口是否暴露 top-k 需查对应模型 API。",
   "analysis": [
     "温度改变概率分布形状，top-k 改变允许采样的候选集合。",
@@ -12,11 +12,20 @@
     "认为温度越低就越真实。",
     "把 top-k 的 k 解释成生成 k 个答案或保留 k% 概率。"
   ],
-  "follow_up_answers": [],
+  "follow_up_answers": [
+    {
+      "question": "Top-p 如何选择候选词？为什么温度设为 0 也可能得到不同输出？",
+      "answer": "Top-p 按概率从大到小累计到阈值，取达到阈值的最短前缀再归一化。例如概率为 0.6、0.25、0.15，p 为 0.8 时保留前两个。分布越集中，达到同一阈值通常需要的候选越少。Top-k 则限制候选数量。\n\n许多实现把零温度处理为贪心解码。固定输入、模型、计算结果和并列处理规则时，贪心选择应一致。排查差异时先比较实际分词、检索片段、工具结果、模型版本及解码配置，再定位首个不同的 token。浮点运算顺序、批次形状或内核变化可能让分数极接近的候选调换顺序，后续上下文随之分叉。固定随机种子不能消除输入变化或所有数值差异。"
+    }
+  ],
   "references": [
     {
       "title": "Transformers: Generation configuration",
       "url": "https://huggingface.co/docs/transformers/main_classes/text_generation"
+    },
+    {
+      "title": "PyTorch 数值精度",
+      "url": "https://docs.pytorch.org/docs/stable/notes/numerical_accuracy.html"
     }
   ]
 }

@@ -1,0 +1,22 @@
+{
+  "question_id": "Q244",
+  "title": "怎样判断两棵二叉树的结构和对应位置的节点值完全相同？",
+  "updated": "2026-12-30",
+  "assumptions": "节点有 val、left、right 三个属性。空树用 None 表示，树无环，可含重复值。",
+  "analysis": [
+    "每次同时处理相同路径上的两个节点。",
+    "有一侧缺失或值不同即可提前结束，不能只比较忽略空位的遍历序列。"
+  ],
+  "answer": "使用栈保存尚未核验的节点对。每次只有两侧均为空，或两侧均存在且值相等，才能继续。左右孩子分别配对入栈。\n\n```python\ndef same_tree(a, b):\n    stack = [(a, b)]\n    while stack:\n        x, y = stack.pop()\n        if x is None or y is None:\n            if x is not y:\n                return False\n            continue\n        if x.val != y.val:\n            return False\n        stack.append((x.right, y.right))\n        stack.append((x.left, y.left))\n    return True\n```\n\n两棵空树返回 True。若根值均为 1，一棵只有值为 2 的左孩子，另一棵只有同值右孩子，结果为 False。所有成对位置都检查通过时，栈清空，结构和值都相同。以较大树的节点数 n 和两树的最大高度 h 计，最坏时间 O(n)，辅助空间 O(h+1)。显式栈避免深链触发 Python 递归深度限制。",
+  "pitfalls": [
+    "把同值节点要求成同一个对象。",
+    "同时遇到两个空孩子就直接返回 True，漏掉仍在栈里的分支。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "Python 栈与队列",
+      "url": "https://docs.python.org/3/tutorial/datastructures.html"
+    }
+  ]
+}

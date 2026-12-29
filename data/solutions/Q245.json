@@ -1,0 +1,26 @@
+{
+  "question_id": "Q245",
+  "title": "实现单线程内存分配器。预留连续字节区，按最佳适配分配，同大小选最低地址，释放时立即合并左右空闲块。",
+  "updated": "2026-12-30",
+  "assumptions": "实现 MyAllocator(int capacity)、void* allocate(int size)、void free(void* ptr)。容量非负，初始整个区间空闲，无可用块时返回 nullptr。释放的非空指针有效且无重复。示例限定字节存储，允许用区外元数据并假定其分配成功，不保证任意对象对齐。",
+  "analysis": [
+    "按长度找最小可用块，按地址找相邻块。维护两份空闲索引，每次增删必须同步。",
+    "已用块单独记录起点到长度的映射。回收时先合并右邻，再找左邻，避免引用已删迭代器。"
+  ],
+  "answer": "C++17 示例。用半开区间表示每个块。长度索引按 (长度, 偏移) 排序，所有偏移非负，因此查找 (请求长度, 0) 的下界就能同时满足两条选择规则。底层数组不扩容，禁用复制与移动，避免已交付的指针随实例复制而失效。\n\n```cpp\n#include <iterator>\n#include <map>\n#include <set>\n#include <utility>\n#include <vector>\n\nclass MyAllocator {\n    std::vector<unsigned char> buf;\n    std::map<int, int> holes, used;\n    std::set<std::pair<int, int>> sizes;\n    void insertHole(int p, int n) {\n        if (n > 0) {\n            holes.emplace(p, n);\n            sizes.emplace(n, p);\n        }\n    }\n    void eraseHole(int p, int n) {\n        holes.erase(p);\n        sizes.erase({n, p});\n    }\npublic:\n    explicit MyAllocator(int capacity) : buf(capacity) {\n        insertHole(0, capacity);\n    }\n    MyAllocator(const MyAllocator&) = delete;\n    MyAllocator& operator=(const MyAllocator&) = delete;\n\n    void* allocate(int size) {\n        if (size <= 0) return nullptr;\n        auto it = sizes.lower_bound({size, 0});\n        if (it == sizes.end()) return nullptr;\n        auto [n, p] = *it;\n        eraseHole(p, n);\n        used.emplace(p, size);\n        insertHole(p + size, n - size);\n        return buf.data() + p;\n    }\n\n    void free(void* ptr) {\n        if (!ptr) return;\n        int p = static_cast<unsigned char*>(ptr) - buf.data();\n        int n = used.at(p);\n        used.erase(p);\n        auto right = holes.lower_bound(p);\n        if (right != holes.end() && right->first == p + n) {\n            n += right->second;\n            eraseHole(right->first, right->second);\n        }\n        auto pos = holes.lower_bound(p);\n        if (pos != holes.begin()) {\n            auto [q, len] = *std::prev(pos);\n            if (q + len == p) {\n                eraseHole(q, len);\n                p = q;\n                n += len;\n            }\n        }\n        insertHole(p, n);\n    }\n};\n```\n\n容量 12，连续分配三个 4，释放首尾两块，此时申请 5 应失败，申请 3 应取偏移 0。归还这 3 字节后再释放中间块，申请 12 应成功。零容量或非正请求返回空指针。\n\n当前共 n 块，每次分配或释放只执行常数次有序索引操作，时间 O(log(n+1))，元数据空间 O(n)。初始化字节数组花费 O(capacity) 时间和空间。若连索引节点也禁止动态分配，需另行预留元数据池。",
+  "pitfalls": [
+    "只按长度存唯一键会丢失等长空闲块。",
+    "总空闲量足够也可能没有连续区间。合并前必须检查端点相等。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "C++ 关联容器要求",
+      "url": "https://eel.is/c++draft/associative.reqmts"
+    },
+    {
+      "title": "C++ vector 存储",
+      "url": "https://eel.is/c++draft/vector.overview"
+    }
+  ]
+}

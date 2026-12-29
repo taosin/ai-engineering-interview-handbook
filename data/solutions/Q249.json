@@ -1,0 +1,22 @@
+{
+  "question_id": "Q249",
+  "title": "给出 n 场会议的起止时间，如何判断一个人能否完整参加所有会议？",
+  "updated": "2026-12-30",
+  "assumptions": "示例约定每场会议 start < end，使用左闭右开区间，不计通勤时间，允许一场结束时立即参加下一场。",
+  "analysis": [
+    "按开始时间排序。后一场开始早于前一场结束，就发现一对冲突。",
+    "如果所有相邻会议都能衔接，沿时间顺序可推出任意更早会议在当前会议开始前都已结束。"
+  ],
+  "answer": "Python 示例保留输入顺序，另建排序结果。\n\n```python\ndef can_attend(meetings):\n    ordered = sorted(meetings, key=lambda interval: interval[0])\n    for i in range(1, len(ordered)):\n        if ordered[i][0] < ordered[i - 1][1]:\n            return False\n    return True\n```\n\n空输入、单场会议和 [(3, 4), (1, 3)] 都返回 True。[(1, 5), (2, 3)] 和两场相同会议返回 False。排序耗时 O(n log n)，扫描 O(n)，额外空间 O(n)。若输入已按开始时间排序，可以顺序读取，只保留上一场的结束时间，用 O(1) 额外空间。",
+  "pitfalls": [
+    "未经排序就比较相邻输入会误判。",
+    "若业务要求预留转场时间，应把间隔加入结束时间再比较。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "Python 排序",
+      "url": "https://docs.python.org/3/howto/sorting.html"
+    }
+  ]
+}

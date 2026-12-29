@@ -188,6 +188,8 @@ Planner、Executor、Critic 各承担什么职责，与 ReAct 如何取舍？
 **本地题解**：[题面、分析、参考答案与追问解答](by-id/Q084.md)，无需登录外站。
 
 - [S22 · 27届秋招-蚂蚁-财富技术部-一面（电话面）](../SOURCES.md#s22) — 第6-8题。
+- [S134 · 阿里AI全栈秋招一面面经](../SOURCES.md#s134) — 第 4 项，项目选择 Workflow 而非 ReAct 的原因。
+- [S135 · 蚂蚁 AI-Agent开发秋招一面面经](../SOURCES.md#s135) — 第 6 项，采用 Agent Teams 而非 Workflow 的原因。
 
 **来源支持的追问变体（不单独计题）**：面对保险咨询、理赔、退保与条款解释，若不用自由规划的 Agent，你会怎样设计流程？
 
@@ -218,6 +220,10 @@ Planner、Executor、Critic 各承担什么职责，与 ReAct 如何取舍？
 **来源支持的追问变体（不单独计题）**：手写 Agent Loop 与采用现成框架，各自需要承担哪些工程工作？
 
 来源：[S74](../SOURCES.md#s74) — 主帖第8项：手写Loop与框架差异。
+
+**来源支持的追问变体（不单独计题）**：针对具体业务，何时自研 Agent，何时在通用 Base Agent 上开发插件？
+
+来源：[S137](../SOURCES.md#s137) — 第 10 项，业务自研 Agent 与通用 Base Agent 插件的优缺点。
 
 ## Q092
 

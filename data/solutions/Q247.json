@@ -1,0 +1,22 @@
+{
+  "question_id": "Q247",
+  "title": "Python 的可迭代对象、迭代器和生成器有什么关系？惰性读取时如何处理第二次遍历？",
+  "updated": "2026-12-30",
+  "assumptions": "以同步迭代为例。假设输入是一批可重复读取的记录，处理过程逐条产生结果。",
+  "analysis": [
+    "可迭代对象能交给 iter 获取迭代器，迭代器通过 next 前进，并在结束时抛出 StopIteration。迭代器的 iter 返回自身。",
+    "生成器对象是一种迭代器。调用生成器函数得到对象，首次请求值才进入函数体，yield 挂起并保留局部状态。"
+  ],
+  "answer": "列表可重复生成独立游标。生成器对象消耗完后，第二次遍历不会重算。下面第一次取到 1，再遍历只剩 4，之后得到空列表。\n\n```python\ndef squares(rows):\n    for value in rows:\n        yield value * value\n\nrows = [1, 2]\ng = squares(rows)\nassert next(g) == 1\nassert list(g) == [4]\nassert list(g) == []\nassert list(squares(rows)) == [1, 4]\n```\n\n处理大文件时可以让函数每次重新打开文件，用 with 管理句柄，再逐行产出。如果输入是一次性流，重新包装生成器也不能重放，需提前缓存或落盘。示例逐个平方的遍历耗时 O(n)，生成器自身只保留常数个变量，转成列表则额外保存全部输出。空输入第一次 next 就结束，可给 next 传默认值。",
+  "pitfalls": [
+    "含 yield 的函数与其返回的对象需要区分。",
+    "惰性生产不保证消费者也按常量空间处理。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "Python 迭代器与生成器",
+      "url": "https://docs.python.org/3/howto/functional.html"
+    }
+  ]
+}
