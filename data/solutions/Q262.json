@@ -1,0 +1,26 @@
+{
+  "question_id": "Q262",
+  "title": "Hash 路由与 History 路由如何驱动单页应用？为什么站内跳转正常，刷新深层路径却出现 404？",
+  "updated": "2026-12-31",
+  "assumptions": "假设应用部署在站点根路径，采用客户端渲染。以订单详情 /orders/42 为例，API 和静态资源单独处理。",
+  "analysis": [
+    "区分浏览器向服务器请求的路径和客户端路由器用来匹配组件的位置。",
+    "区分应用主动导航、浏览器前进后退和首次直接打开链接，这三条路径不会自动触发同一个事件。"
+  ],
+  "answer": "Hash 模式把路径写在 /#/orders/42 的片段中。浏览器向服务器请求的是 /，启动后路由器读取 location.hash，并可监听 hashchange 更新页面。部署简单，但片段与文档锚点共享，服务器也无法直接从请求路径辨别详情页。\n\nHistory 模式用 /orders/42。客户端拦截合适的同源链接点击，调用 history.pushState 增加记录或 replaceState 替换当前记录，然后主动匹配路由、加载数据并渲染。调用这两个方法本身不会触发 popstate。用户前进后退时监听 popstate，再根据当前位置渲染。\n\n刷新会向服务器请求完整路径。若服务器只认识静态文件就可能返回 404。对属于单页应用的页面导航回退到入口 HTML，由客户端匹配路径和处理未知页面。验证直接打开、刷新、后退、缺失脚本、未知 API 五种情况，后两种应保留原来的错误响应。",
+  "pitfalls": [
+    "把所有 404 都改成入口 HTML 会使接口收到 HTML 或导致脚本解析失败。",
+    "只监听 popstate 会漏掉应用主动 pushState 的导航。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "Vue Router 历史模式与回退",
+      "url": "https://router.vuejs.org/guide/essentials/history-mode.html"
+    },
+    {
+      "title": "HTML 导航与历史接口",
+      "url": "https://html.spec.whatwg.org/multipage/nav-history-apis.html"
+    }
+  ]
+}

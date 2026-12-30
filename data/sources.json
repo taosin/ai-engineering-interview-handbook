@@ -3777,5 +3777,275 @@
     "published_at": "2026-09-21T16:03:14+08:00",
     "edited_at": "2026-09-21T16:03:14+08:00",
     "interview_date": "2026-09-21"
+  },
+  {
+    "id": "S138",
+    "title": "华为后训练算法一二面面经",
+    "platform": "牛客",
+    "company": "华为",
+    "url": "https://www.nowcoder.com/feed/main/detail/5bf848011c444d0c9ae1f2c2dbdb54cf",
+    "date_label": "2026-12-28",
+    "date_kind": "公开主帖创建时间",
+    "notes": "一面第 8、9 项与手写因果注意力，二面第 3 项及层序遍历手写题。相隔约一分钟的同文只取较早一篇。",
+    "last_checked": "2026-12-31",
+    "evidence": "公开面经，未经企业独立确认。",
+    "date_caveat": "未单独核实面试日期。",
+    "verification": {
+      "status": "original",
+      "checked_on": "2026-12-31",
+      "evidence_url": "https://www.nowcoder.com/feed/main/detail/5bf848011c444d0c9ae1f2c2dbdb54cf",
+      "note": "核对主帖可见问题及时间戳，排除评论与推荐。"
+    },
+    "date_evidence": {
+      "raw_label": "createdAt=1798461743000, editTime=1798461743000",
+      "year_basis": "北京时间创建 2026-12-28T20:42:23+08:00，编辑 2026-12-28T20:42:23+08:00。",
+      "precision": "day"
+    },
+    "published_at": "2026-12-28T20:42:23+08:00",
+    "edited_at": "2026-12-28T20:42:23+08:00",
+    "interview_date": null
+  },
+  {
+    "id": "S139",
+    "title": "腾讯AI全栈一面",
+    "platform": "牛客",
+    "company": "腾讯",
+    "url": "https://www.nowcoder.com/feed/main/detail/5f08a2b54559471aac95ea8009d38403",
+    "date_label": "2026-09-10",
+    "date_kind": "公开主帖创建时间",
+    "notes": "项目第 4–8 项，RAG 基线与各阶段模型选型。排除候选人反问。",
+    "last_checked": "2026-12-31",
+    "evidence": "公开面经，未经企业独立确认。",
+    "date_caveat": "未单独核实面试日期。",
+    "verification": {
+      "status": "original",
+      "checked_on": "2026-12-31",
+      "evidence_url": "https://www.nowcoder.com/feed/main/detail/5f08a2b54559471aac95ea8009d38403",
+      "note": "核对主帖可见问题及时间戳，排除评论与推荐。"
+    },
+    "date_evidence": {
+      "raw_label": "createdAt=1789041401000, editTime=1789041401000",
+      "year_basis": "北京时间创建 2026-09-10T19:56:41+08:00，编辑 2026-09-10T19:56:41+08:00。",
+      "precision": "day"
+    },
+    "published_at": "2026-09-10T19:56:41+08:00",
+    "edited_at": "2026-09-10T19:56:41+08:00",
+    "interview_date": null
+  },
+  {
+    "id": "S140",
+    "title": "腾讯混元AI Infra部门一面面经",
+    "platform": "牛客",
+    "company": "腾讯",
+    "url": "https://www.nowcoder.com/feed/main/detail/d9f0d9a86bf34559a918e5446c84c6fc",
+    "date_label": "2026-11-09",
+    "date_kind": "公开主帖创建时间",
+    "notes": "混元推理团队，第一节张量并行、第二节集合通信。主帖标为衍生追问的内容仅用于解释题意。",
+    "last_checked": "2026-12-31",
+    "evidence": "公开面经，未经企业独立确认。",
+    "date_caveat": "未单独核实面试日期。",
+    "verification": {
+      "status": "original",
+      "checked_on": "2026-12-31",
+      "evidence_url": "https://www.nowcoder.com/feed/main/detail/d9f0d9a86bf34559a918e5446c84c6fc",
+      "note": "核对主帖可见问题及时间戳，排除评论与推荐。"
+    },
+    "date_evidence": {
+      "raw_label": "createdAt=1794235056000, editTime=1794235056000",
+      "year_basis": "北京时间创建 2026-11-09T22:37:36+08:00，编辑 2026-11-09T22:37:36+08:00。",
+      "precision": "day"
+    },
+    "published_at": "2026-11-09T22:37:36+08:00",
+    "edited_at": "2026-11-09T22:37:36+08:00",
+    "interview_date": null
+  },
+  {
+    "id": "S141",
+    "title": "百度秋招Agent一面二面三面面经(三面挂)",
+    "platform": "牛客",
+    "company": "百度",
+    "url": "https://www.nowcoder.com/feed/main/detail/b9521e2b51e04afeac0a3a32e13f4da9",
+    "date_label": "2026-08-28 发布，2026-09-02 编辑",
+    "date_kind": "公开主帖创建和编辑时间",
+    "notes": "Coding Agent 一面第 13、21–22 项，二面第 4–6、14、23 项。主帖列出三轮日期，面试日期字段取首轮。",
+    "last_checked": "2026-12-31",
+    "evidence": "公开面经，未经企业独立确认。",
+    "date_caveat": "正文依次列出 2026-08-18、08-21 和 08-24 三轮日期。",
+    "verification": {
+      "status": "original",
+      "checked_on": "2026-12-31",
+      "evidence_url": "https://www.nowcoder.com/feed/main/detail/b9521e2b51e04afeac0a3a32e13f4da9",
+      "note": "核对主帖可见问题及时间戳，排除评论与推荐。"
+    },
+    "date_evidence": {
+      "raw_label": "createdAt=1787846949000, editTime=1788316824000",
+      "year_basis": "北京时间创建 2026-08-28T00:09:09+08:00，编辑 2026-09-02T10:40:24+08:00。",
+      "precision": "day"
+    },
+    "published_at": "2026-08-28T00:09:09+08:00",
+    "edited_at": "2026-09-02T10:40:24+08:00",
+    "interview_date": "2026-08-18"
+  },
+  {
+    "id": "S142",
+    "title": "百度AI Infra提前批一面面经",
+    "platform": "牛客",
+    "company": "百度",
+    "url": "https://www.nowcoder.com/feed/main/detail/09c161adbf1f459f8e2799d908321420",
+    "date_label": "2026-08-13",
+    "date_kind": "公开主帖创建时间",
+    "notes": "AI Infra 提前批，第 3 项 QKV、第 12–13 项推理资源、第 25 项数组。",
+    "last_checked": "2026-12-31",
+    "evidence": "公开面经，未经企业独立确认。",
+    "date_caveat": "按发帖日期和正文“昨天”推算为 2026-08-12。",
+    "verification": {
+      "status": "original",
+      "checked_on": "2026-12-31",
+      "evidence_url": "https://www.nowcoder.com/feed/main/detail/09c161adbf1f459f8e2799d908321420",
+      "note": "核对主帖可见问题及时间戳，排除评论与推荐。"
+    },
+    "date_evidence": {
+      "raw_label": "createdAt=1786611872000, editTime=1786611872000",
+      "year_basis": "北京时间创建 2026-08-13T17:04:32+08:00，编辑 2026-08-13T17:04:32+08:00。",
+      "precision": "day"
+    },
+    "published_at": "2026-08-13T17:04:32+08:00",
+    "edited_at": "2026-08-13T17:04:32+08:00",
+    "interview_date": "2026-08-12"
+  },
+  {
+    "id": "S143",
+    "title": "美团大模型应用一面凉经😭",
+    "platform": "牛客",
+    "company": "美团",
+    "url": "https://www.nowcoder.com/feed/main/detail/af713b7855694811aa35b1d49f696df3",
+    "date_label": "2026-08-10",
+    "date_kind": "公开主帖创建时间",
+    "notes": "大模型应用实习，第 3、4、6、8 项涉及归一化、对齐、FlashAttention 和两道手写题。",
+    "last_checked": "2026-12-31",
+    "evidence": "公开面经，未经企业独立确认。",
+    "date_caveat": "未单独核实面试日期。",
+    "verification": {
+      "status": "original",
+      "checked_on": "2026-12-31",
+      "evidence_url": "https://www.nowcoder.com/feed/main/detail/af713b7855694811aa35b1d49f696df3",
+      "note": "核对主帖可见问题及时间戳，排除评论与推荐。"
+    },
+    "date_evidence": {
+      "raw_label": "createdAt=1786354472000, editTime=1786354472000",
+      "year_basis": "北京时间创建 2026-08-10T17:34:32+08:00，编辑 2026-08-10T17:34:32+08:00。",
+      "precision": "day"
+    },
+    "published_at": "2026-08-10T17:34:32+08:00",
+    "edited_at": "2026-08-10T17:34:32+08:00",
+    "interview_date": null
+  },
+  {
+    "id": "S144",
+    "title": "美团 - AI 全栈 / Agent 开发（一面）",
+    "platform": "牛客",
+    "company": "美团",
+    "url": "https://www.nowcoder.com/discuss/925163415465635840",
+    "date_label": "2026-09-03",
+    "date_kind": "公开主帖创建时间",
+    "notes": "开头的切分问题及公开段行程规划与澄清题。JSON 提问后续截断，剩余 60% 受限。",
+    "last_checked": "2026-12-31",
+    "evidence": "公开面经，未经企业独立确认。",
+    "date_caveat": "未单独核实面试日期。",
+    "verification": {
+      "status": "original",
+      "checked_on": "2026-12-31",
+      "evidence_url": "https://www.nowcoder.com/discuss/925163415465635840",
+      "note": "核对主帖可见问题及时间戳，排除评论与推荐。"
+    },
+    "date_evidence": {
+      "raw_label": "createTime=1788448147000, editTime=1788448147000",
+      "year_basis": "北京时间创建 2026-09-03T23:09:07+08:00，编辑 2026-09-03T23:09:07+08:00。",
+      "precision": "day"
+    },
+    "published_at": "2026-09-03T23:09:07+08:00",
+    "edited_at": "2026-09-03T23:09:07+08:00",
+    "interview_date": null
+  },
+  {
+    "id": "S145",
+    "title": "快手AI全栈一面",
+    "platform": "牛客",
+    "company": "快手",
+    "url": "https://www.nowcoder.com/feed/main/detail/a30242712e8d456c839ff4223470f491",
+    "date_label": "2026-08-31 发布，2026-09-11 编辑",
+    "date_kind": "公开主帖创建和编辑时间",
+    "notes": "音视频方向。第二节讨论 Skill 验收和停止条件，第三节要求用多种方法找缺失值。",
+    "last_checked": "2026-12-31",
+    "evidence": "公开面经，未经企业独立确认。",
+    "date_caveat": "2026-08-31，月日取自主帖，年份按发帖年份推定。",
+    "verification": {
+      "status": "original",
+      "checked_on": "2026-12-31",
+      "evidence_url": "https://www.nowcoder.com/feed/main/detail/a30242712e8d456c839ff4223470f491",
+      "note": "核对主帖可见问题及时间戳，排除评论与推荐。"
+    },
+    "date_evidence": {
+      "raw_label": "createdAt=1788167491000, editTime=1789095153000",
+      "year_basis": "北京时间创建 2026-08-31T17:11:31+08:00，编辑 2026-09-11T10:52:33+08:00。",
+      "precision": "day"
+    },
+    "published_at": "2026-08-31T17:11:31+08:00",
+    "edited_at": "2026-09-11T10:52:33+08:00",
+    "interview_date": "2026-08-31"
+  },
+  {
+    "id": "S146",
+    "title": "快手AI全栈开发工程师一面",
+    "platform": "牛客",
+    "company": "快手",
+    "url": "https://www.nowcoder.com/feed/main/detail/3f34ddb74b254e36a65515dbc4ebde08",
+    "date_label": "2026-11-06",
+    "date_kind": "公开主帖创建时间",
+    "notes": "AI 全栈前端方向，第 3–11 项跨域与路由，第 15、17 项编码规范与最长子串。",
+    "last_checked": "2026-12-31",
+    "evidence": "公开面经，未经企业独立确认。",
+    "date_caveat": "2026-10-30，月日取自主帖，年份按发帖年份推定。",
+    "verification": {
+      "status": "original",
+      "checked_on": "2026-12-31",
+      "evidence_url": "https://www.nowcoder.com/feed/main/detail/3f34ddb74b254e36a65515dbc4ebde08",
+      "note": "核对主帖可见问题及时间戳，排除评论与推荐。"
+    },
+    "date_evidence": {
+      "raw_label": "createdAt=1793978184000, editTime=1793978184000",
+      "year_basis": "北京时间创建 2026-11-06T23:16:24+08:00，编辑 2026-11-06T23:16:24+08:00。",
+      "precision": "day"
+    },
+    "published_at": "2026-11-06T23:16:24+08:00",
+    "edited_at": "2026-11-06T23:16:24+08:00",
+    "interview_date": "2026-10-30"
+  },
+  {
+    "id": "S147",
+    "title": "快手AI Agent开发一面面经",
+    "platform": "牛客",
+    "company": "快手",
+    "url": "https://www.nowcoder.com/feed/main/detail/8ef62dcdde1340f987507d2d1e1433a8",
+    "date_label": "2026-07-30",
+    "date_kind": "公开主帖创建时间",
+    "notes": "Agent 开发，第 1、3–4、9、11–14 项涉及父子索引、重排、注入防护与限流。",
+    "last_checked": "2026-12-31",
+    "evidence": "公开面经，未经企业独立确认。",
+    "date_caveat": "2026-07-20，月日取自主帖，年份按发帖年份推定。",
+    "verification": {
+      "status": "original",
+      "checked_on": "2026-12-31",
+      "evidence_url": "https://www.nowcoder.com/feed/main/detail/8ef62dcdde1340f987507d2d1e1433a8",
+      "note": "核对主帖可见问题及时间戳，排除评论与推荐。"
+    },
+    "date_evidence": {
+      "raw_label": "createdAt=1785394339000, editTime=1785394339000",
+      "year_basis": "北京时间创建 2026-07-30T14:52:19+08:00，编辑 2026-07-30T14:52:19+08:00。",
+      "precision": "day"
+    },
+    "published_at": "2026-07-30T14:52:19+08:00",
+    "edited_at": "2026-07-30T14:52:19+08:00",
+    "interview_date": "2026-07-20"
   }
 ]

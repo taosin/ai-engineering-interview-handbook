@@ -1,0 +1,22 @@
+{
+  "question_id": "Q258",
+  "title": "只含左右圆括号的字符串中，最长连续合法括号子串的长度是多少？",
+  "updated": "2026-12-31",
+  "assumptions": "合法指每个前缀中右括号数不超过左括号数，且最终左右数量相等。只返回长度，允许空串。",
+  "analysis": [
+    "栈底存最近一次无法配对的右括号下标，起始用 −1。上层存尚未配对的左括号下标。",
+    "每遇右括号就弹栈。若仍有栈顶，它是当前合法后缀之前最近的障碍，当前下标减去它就是长度。"
+  ],
+  "answer": "输入 )()()) 的结果为 4。开头的右括号使边界更新为 0，随后两对相邻括号可以连在一起。\n\n```python\ndef longest_parentheses(s):\n    stack = [-1]\n    best = 0\n    for i, ch in enumerate(s):\n        if ch == '(':\n            stack.append(i)\n        else:\n            stack.pop()\n            if not stack:\n                stack.append(i)\n            else:\n                best = max(best, i - stack[-1])\n    return best\n```\n\n空串、全左或全右都返回 0，(() 返回 2，(())() 返回 6。每个下标最多入栈和出栈各一次，时间 O(n)，最坏辅助空间 O(n)。",
+  "pitfalls": [
+    "只数成功匹配的对数会跨过无法匹配的右括号。",
+    "用弹出的下标算长度会遗漏相邻的合法段。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "Python 栈",
+      "url": "https://docs.python.org/3/tutorial/datastructures.html"
+    }
+  ]
+}

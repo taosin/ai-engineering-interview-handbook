@@ -1,0 +1,22 @@
+{
+  "question_id": "Q260",
+  "title": "升序数组原本恰好包含 1 到 N，删除一个数后怎样找出缺失值？请给出多种解法。",
+  "updated": "2026-12-31",
+  "assumptions": "假设输入严格递增、只删除一项且没有重复，N 等于当前长度加一，支持常数时间随机访问。",
+  "analysis": [
+    "缺口前 a[i] 等于 i+1，缺口后 a[i] 等于 i+2。第一次不相等的位置具有单调性。",
+    "可以线性扫描、求和作差，也可以二分寻找第一个错位下标。若整个数组都匹配，缺失值就是 N。"
+  ],
+  "answer": "例如 [1, 2, 4, 5] 在下标 2 首次错位，所以缺 3。\n\n```python\ndef missing(a):\n    lo, hi = 0, len(a)\n    while lo < hi:\n        mid = (lo + hi) // 2\n        if a[mid] == mid + 1:\n            lo = mid + 1\n        else:\n            hi = mid\n    return lo + 1\n\ndef missing_by_sum(a):\n    n = len(a) + 1\n    return n * (n + 1) // 2 - sum(a)\n```\n\n二分使用左闭右开区间，时间 O(log N)。线性扫描遇到首个错位就返回，否则返回 N。扫描与求和均为 O(N)，这些解法都只用常数个额外变量。空数组表示原来只有 1，返回 1。[2,3] 返回 1，[1,2] 返回 3。",
+  "pitfalls": [
+    "二分右边界若设为最后下标，可能遗漏末尾缺失。",
+    "定宽整数求和可能溢出，且重复值会破坏所有解法的假设。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "Python 二分查找",
+      "url": "https://docs.python.org/3/library/bisect.html"
+    }
+  ]
+}

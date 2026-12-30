@@ -1,0 +1,26 @@
+{
+  "question_id": "Q255",
+  "title": "All-Reduce、Reduce-Scatter 和 All-Gather 分别做什么？如何按张量形状估算通信量？",
+  "updated": "2026-12-31",
+  "assumptions": "采用理想等分环形算法。p 张卡，完整张量大小记为 M 字节。按每卡发送量计算，不含接收量、协议开销和填充。",
+  "analysis": [
+    "先确定完整张量的形状与元素字节数，再判断每卡初始输入是整张还是分片。",
+    "环上每阶段有 p−1 步，每步发送 M/p 字节。把每卡与全集群、发送与双向统计分开。"
+  ],
+  "answer": "Reduce-Scatter 把各卡等形张量按位置求和等归约，再让每卡只保留一个分片。All-Gather 把各卡持有的不同分片拼成完整结果，无需加法。两者各发送 M(p−1)/p 字节。先归约分散再收集即可实现 All-Reduce，每卡得到完整归约结果，发送量为 2M(p−1)/p。\n\n设完整激活是 [B,S,H]，则 M=B×S×H×每元素字节数。B=2、S=1024、H=4096，BF16 每元素 2 字节，共 16 MiB。环形 All-Reduce 在两卡上每卡发送 16 MiB，四卡上每卡发送 24 MiB。若要算所有卡的总发送量，再乘卡数。\n\n小消息可能受启动延迟支配。用同拓扑和相同消息尺寸做通信基准，在推理时间线上检查归约等待、慢卡及重叠区间。真实实现可能选树形算法，公式只能用于约定模型下的估算。",
+  "pitfalls": [
+    "不能把 All-Gather 的单卡输入分片大小直接代入完整张量公式。",
+    "仅看通信总时长会把已被计算覆盖的部分也算成额外延迟。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "NCCL 集合通信",
+      "url": "https://docs.nvidia.com/deeplearning/nccl/user-guide/docs/usage/collectives.html"
+    },
+    {
+      "title": "NCCL Tests 带宽口径",
+      "url": "https://github.com/NVIDIA/nccl-tests/blob/master/doc/PERFORMANCE.md"
+    }
+  ]
+}

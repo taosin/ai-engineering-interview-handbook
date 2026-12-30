@@ -1,7 +1,7 @@
 {
   "question_id": "Q049",
   "title": "如何写出 Self-Attention 的计算过程，并说明 Q、K、V 的含义？",
-  "updated": "2026-12-08",
+  "updated": "2026-12-31",
   "assumptions": "使用单头自注意力，X 形状为 n×d_model，忽略 batch 维。",
   "analysis": [
     "Q 表示当前位置要找什么，K 表示各位置用于匹配的索引，V 表示汇总内容。",
@@ -12,11 +12,24 @@
     "沿 query 维 softmax，改变了权重含义。",
     "把因果 mask 方向写反，训练时泄露未来 token。"
   ],
-  "follow_up_answers": [],
+  "follow_up_answers": [
+    {
+      "question": "只能用 Python 的 math 库时，怎样实现缩放点积因果注意力？",
+      "answer": "约定已投影的 Q、K、V 都有 n 行，Q、K 每行 d 个元素，V 每行 m 个元素，d 和 m 为正。假设点积有限。第 i 行只计算位置 0 到 i 的权重，包含自己。每行先减最大分数再取指数，至少有一项为 1。\n\n```python\nimport math\n\ndef causal(q, k, v):\n    if not q:\n        return []\n    scale = math.sqrt(len(q[0]))\n    out = []\n    for i, row in enumerate(q):\n        scores = [sum(a*b for a, b in zip(row, k[j])) / scale\n                  for j in range(i + 1)]\n        peak = max(scores)\n        weights = [math.exp(s - peak) for s in scores]\n        total = sum(weights)\n        out.append([sum((w / total) * v[j][t]\n                        for j, w in enumerate(weights))\n                    for t in range(len(v[0]))])\n    return out\n```\n\n时间 O(n²(d+m))，除输出外辅助空间 O(n)。空序列返回空列表，第一行只能等于第一个 V。取两个零查询和 V=[[2],[6]]，应得到 [[2],[4]]。改变第二个 V 不得影响第一行。若将未来分数置零后一起做 softmax，未来位置仍可能得到正权重。"
+    },
+    {
+      "question": "自注意力能只保留 QK 或 KV 吗？",
+      "answer": "标准计算中，QK 的点积经归一化后只给出按位置分布的权重，还需要被聚合的内容。只有 KV 时可以保存历史的可检索状态，但本次要用当前输入生成 Q 才能决定从哪些位置读取。例如两个查询共用同一段历史，得到的权重仍可能不同。\n\n可以让 K 和 V 共用表示，或用固定的可学习查询，但这改变了参数化方式，查询、匹配和取值三个功能仍要有实现。推理中只缓存历史 KV，是因为生成新位置时不必重新使用历史查询。"
+    }
+  ],
   "references": [
     {
       "title": "PyTorch: scaled_dot_product_attention",
       "url": "https://docs.pytorch.org/docs/stable/generated/torch.nn.functional.scaled_dot_product_attention.html"
+    },
+    {
+      "title": "Attention Is All You Need",
+      "url": "https://arxiv.org/abs/1706.03762"
     }
   ]
 }

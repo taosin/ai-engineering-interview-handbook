@@ -1,7 +1,7 @@
 {
   "question_id": "Q246",
   "title": "给定整数数组和 k，求每个值出现次数均不超过 k 的最长连续子数组长度。",
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "assumptions": "允许空数组。示例额外约定 k ≤ 0 时返回 0，无需返回区间。",
   "analysis": [
     "右端加入一个值时，只有这个值可能超限。左端一直前移到其计数恢复合法。",
@@ -12,7 +12,12 @@
     "上限针对每个值，不能限制不同值的总数。",
     "只移走一个元素可能没删掉超限的值。"
   ],
-  "follow_up_answers": [],
+  "follow_up_answers": [
+    {
+      "question": "输入改成字符串，要求子串内字符互不重复，如何直接跳到新的左端点？",
+      "answer": "把每个 Python 字符作为一个元素，记录上一次出现的下标。遇到重复时，左端点至少移到上次位置之后，且绝不能回退。\n\n```python\ndef unique_length(s):\n    left = best = 0\n    last = {}\n    for right, ch in enumerate(s):\n        left = max(left, last.get(ch, -1) + 1)\n        last[ch] = right\n        best = max(best, right - left + 1)\n    return best\n```\n\n空串返回 0，abba 返回 2。最后一个 a 的旧位置已在窗口外，不能把左端点退回 1。字典操作按平均常数时间计，总时间 O(n)，空间 O(d)，d 为不同字符数。"
+    }
+  ],
   "references": [
     {
       "title": "Python 字典",

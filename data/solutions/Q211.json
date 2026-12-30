@@ -1,7 +1,7 @@
 {
   "question_id": "Q211",
   "title": "RMSNorm 如何归一化隐藏状态？它和 LayerNorm 的计算有什么差别？",
-  "updated": "2026-12-26",
+  "updated": "2026-12-31",
   "assumptions": "按单个 token 的最后一个隐藏维度做归一化。示例只有可学习缩放，ε 为正。",
   "analysis": [
     "识别统计量所跨的轴，避免把批次或序列内其他 token 混进来。",
@@ -12,7 +12,12 @@
     "先在低精度下平方溢出后才转 FP32。",
     "把归一化放在时间轴上，导致同一 token 的结果依赖其他位置。"
   ],
-  "follow_up_answers": [],
+  "follow_up_answers": [
+    {
+      "question": "为什么 Transformer 常用 LayerNorm？它放在残差分支之前或之后有什么区别？",
+      "answer": "对形状 [批次, 序列, 隐藏维] 的输入，常见 LayerNorm 独立计算每个位置沿隐藏维的统计量。BatchNorm 通常按通道跨样本统计，若再合并序列位置，填充和未来位置都可能影响当前统计。变长序列、在线小批次和自回归生成使这种依赖更难处理。\n\n省略 dropout，Pre-LN 写成 x + F(LN(x))，残差主路径可直接传梯度，深层模型往往更易训练。Post-LN 写成 LN(x + F(x))，归一化作用于相加后的结果，初始化和学习率预热可能更敏感。比较时保持深度、优化器与预算相同，同时看训练稳定性和验证集效果。"
+    }
+  ],
   "references": [
     {
       "title": "Root Mean Square Layer Normalization",
@@ -21,6 +26,18 @@
     {
       "title": "PyTorch RMSNorm",
       "url": "https://docs.pytorch.org/docs/stable/generated/torch.nn.RMSNorm.html"
+    },
+    {
+      "title": "Transformer 层归一化",
+      "url": "https://arxiv.org/abs/2002.04745"
+    },
+    {
+      "title": "Layer Normalization",
+      "url": "https://arxiv.org/abs/1607.06450"
+    },
+    {
+      "title": "Batch Normalization",
+      "url": "https://arxiv.org/abs/1502.03167"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "question_id": "Q042",
   "title": "修改 Skill 后，如何证明效果提高，而不是只在少数示例上变好？",
-  "updated": "2026-12-08",
+  "updated": "2026-12-31",
   "assumptions": "假设有 Skill 修改前后的可定位版本及可重复运行环境。",
   "analysis": [
     "要证明泛化提升，需要独立测试和针对触发边界的负例。",
@@ -12,11 +12,20 @@
     "只测试导致修改的一个案例。",
     "成功率上升但泄露、越权或成本大幅增加仍宣布全面优化。"
   ],
-  "follow_up_answers": [],
+  "follow_up_answers": [
+    {
+      "question": "如何以有限离线预算估算新版 Skill 上线后的转人工率变化？",
+      "answer": "先定义分母为进入目标流程的全部会话，分子为窗口内实际转人工的会话。按意图、风险和难度分层抽取脱敏历史任务，用相同初态分别回放旧版和新版。便宜的规则先查工具参数、状态和强制转人工条件，边界争议与随机对照样本交给人工复核。\n\n分别计算各层两版转人工率之差，再按线上流量权重汇总。比如常规任务占八成，下降 5 个百分点，高风险任务占两成，上升 2 个百分点，则总体预计下降 3.6 个百分点。同步检查必须转人工却未转的比例、解决率和重复求助率。历史对话无法完整模拟用户对新回答的反应，最终用小流量随机实验确认。"
+    }
+  ],
   "references": [
     {
       "title": "OpenAI: Evaluation best practices",
       "url": "https://developers.openai.com/api/docs/guides/evaluation-best-practices"
+    },
+    {
+      "title": "Agent 评测实践",
+      "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents"
     }
   ]
 }

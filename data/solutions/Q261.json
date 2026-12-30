@@ -1,0 +1,30 @@
+{
+  "question_id": "Q261",
+  "title": "为什么 Vite 代理下请求能成功，部署到不同源后却失败？怎样配置 CORS 并让浏览器携带 Cookie？",
+  "updated": "2026-12-31",
+  "assumptions": "示例为前端 https://app.example.com 请求 https://api.example.com。二者同站但跨源。假设采用会话 Cookie，接口接受 JSON 请求。",
+  "analysis": [
+    "开发时浏览器把相对路径发到前端开发服务器，再由代理转发。部署静态文件不会自动带上这条转发规则。",
+    "在浏览器网络面板区分预检失败、Cookie 没有发送、服务端拒绝和响应被浏览器拦截。跨源与跨站分别判断。"
+  ],
+  "answer": "开发时 fetch('/api/me') 命中 Vite 的 server.proxy 规则，开发服务器可按配置改写路径并请求后端。线上可以在前端域名下继续用反向代理，或由浏览器直接请求 API 域名。\n\n直连时，前端用 fetch('https://api.example.com/me', {credentials: 'include'})。服务端核对允许的 Origin，响应设置 Access-Control-Allow-Origin 为 https://app.example.com，Access-Control-Allow-Credentials 为 true。动态按来源返回时加 Vary: Origin。对 JSON POST 等触发的 OPTIONS 预检，按白名单返回允许的方法和请求头，例如 POST 和 Content-Type。预检不能要求先带会话 Cookie，实际请求仍需鉴权。\n\n若没有 Cookie，检查目标主机、路径、有效期、Secure 和 SameSite。真正跨站的情况通常需要 SameSite=None 与 Secure，仍可能受浏览器第三方 Cookie 策略限制。写操作还要做防跨站请求伪造校验。若服务器已收到写请求但页面读不到响应，先查询已有结果再决定是否重试。",
+  "pitfalls": [
+    "携带凭据时不能把允许来源设成星号，也不能无条件回显任意 Origin。",
+    "CORS 控制浏览器是否向脚本开放响应，不能替代服务端授权。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "Fetch 跨源协议",
+      "url": "https://fetch.spec.whatwg.org/"
+    },
+    {
+      "title": "Vite 开发代理",
+      "url": "https://vite.dev/config/server-options.html#server-proxy"
+    },
+    {
+      "title": "Cookie 属性",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Set-Cookie"
+    }
+  ]
+}

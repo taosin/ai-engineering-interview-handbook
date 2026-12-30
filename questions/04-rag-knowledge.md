@@ -80,6 +80,7 @@
 
 - [S08 · 小红书 Agentic 端侧推理优化实习生一面](../SOURCES.md#s08) — 端侧 RAG：父子索引与块大小。
 - [S120 · 字节跳动 AI Agent 秋招一面](../SOURCES.md#s120) — 第 8 项前半，父子索引的动机。
+- [S147 · 快手AI Agent开发一面面经](../SOURCES.md#s147) — 第 1 项，引入父子索引的原因。
 
 **原创答题指南**：[G05 · 用证据验证分块和检索的取舍](../learning/guides/rag-chunking-retrieval-evaluation.md)
 
@@ -92,6 +93,7 @@
 **本地题解**：[题面、分析、参考答案与追问解答](by-id/Q023.md)，无需登录外站。
 
 - [S08 · 小红书 Agentic 端侧推理优化实习生一面](../SOURCES.md#s08) — 医疗智能问答 RAG：重排模型、TOP K 和阈值。
+- [S147 · 快手AI Agent开发一面面经](../SOURCES.md#s147) — 第 3、4 项，重排后返回块数和截断。
 
 **原创答题指南**：[G05 · 用证据验证分块和检索的取舍](../learning/guides/rag-chunking-retrieval-evaluation.md)
 
@@ -113,6 +115,10 @@
 
 来源：[S42](../SOURCES.md#s42) — 正文第3项：查询改写、重排的独立贡献及消融。
 
+**来源支持的追问变体（不单独计题）**：怎样证明 RAG 的指标提升来自选用的意图分类、查询改写或嵌入模型？
+
+来源：[S139](../SOURCES.md#s139) — 项目第 4–8 项，效果提升的基线、意图与改写模型的定量比较、嵌入选型。
+
 **原创答题指南**：[G05 · 用证据验证分块和检索的取舍](../learning/guides/rag-chunking-retrieval-evaluation.md)
 
 ## Q056
@@ -128,6 +134,10 @@
 **来源支持的追问变体（不单独计题）**：Markdown 完全没有标题时，如何切块并保留上下文？
 
 来源：[S102](../SOURCES.md#s102) — 问题清单第 7 项，无标题 Markdown 的切块。
+
+**来源支持的追问变体（不单独计题）**：Markdown 没有标题时，如何划定可检索的片段？
+
+来源：[S144](../SOURCES.md#s144) — 开头项目追问，无标题 Markdown 的切分。
 
 **原创答题指南**：[G05 · 用证据验证分块和检索的取舍](../learning/guides/rag-chunking-retrieval-evaluation.md)
 
