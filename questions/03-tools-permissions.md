@@ -49,6 +49,7 @@
 
 - [S05 · 深信服 Agent 开发一面](../SOURCES.md#s05) — 正文：MCP 与 Skill 的边界。
 - [S73 · 字节中交广后端二面](../SOURCES.md#s73) — 第8题。
+- [S153 · 网易互娱 AI应用开发 日常实习](../SOURCES.md#s153) — 一面开头，已有 MCP 为什么还需要 Skill。
 
 ## Q015
 
@@ -127,6 +128,7 @@
 **本地题解**：[题面、分析、参考答案与追问解答](by-id/Q082.md)，无需登录外站。
 
 - [S21 · 百度 AIGC 多模态智能体算法工程师二面](../SOURCES.md#s21) — 正文5.1-5.2。
+- [S154 · 网易agent开发岗一面](../SOURCES.md#s154) — 第 11 项，MCP 与 Function Calling 的区别。
 
 **来源支持的追问变体（不单独计题）**：模型的 Function Calling 和 MCP 分别解决哪个问题？一次工具调用可以同时使用两者吗？
 
@@ -174,6 +176,7 @@ Computer Use 如何把模型决策转为电脑操作？操控本地电脑与云�
 
 - [S25 · Agent 开发面经](../SOURCES.md#s25) — 一面第8-9题合并；不据作者参考解答宣称某种防护有效。
 - [S147 · 快手AI Agent开发一面面经](../SOURCES.md#s147) — 第 9 项，Prompt 注入的防御。
+- [S152 · 小红书Agent开发二面面经](../SOURCES.md#s152) — 第 18 项，提示注入防护。
 
 **原创答题指南**：[G02 · 工具与 MCP 的授权边界](../learning/guides/tool-authorization.md)
 

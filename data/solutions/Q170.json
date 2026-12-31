@@ -1,7 +1,7 @@
 {
   "question_id": "Q170",
   "title": "任务跨越多个微服务与业务域时，怎样实现全局可观测、Trace关联与归因分析？",
-  "updated": "2026-12-08",
+  "updated": "2027-01-01",
   "assumptions": "假设任务跨HTTP、消息队列和多个业务域，各服务可接入统一遥测规范。",
   "analysis": [
     "Trace体现调用因果，业务任务ID体现长期工作身份，两者不必一一对应。",
@@ -12,11 +12,20 @@
     "异步队列没有传播上下文，链路在消费端断开。",
     "仅按时间相邻就把两个错误归为同一因果链。"
   ],
-  "follow_up_answers": [],
+  "follow_up_answers": [
+    {
+      "question": "多个 Agent 同时工作，最终任务失败，如何找到最先出错的步骤？",
+      "answer": "先按任务 ID 找回执行图，包括节点、尝试次数、输入产物版本和父子关系。把计划、工具调用、状态合并与验收都记录成可关联的事件。只记录允许留存的摘要和引用。按依赖回溯最终失败的产物，寻找最早违反输入输出约定的节点。\n\n例如汇总节点报缺字段，检索节点首次超时后已重试成功，但旧尝试迟到的空结果覆盖了新结果。核对提交版本和合并顺序才能把问题定位到写入逻辑。用固定工具返回值重放乱序事件，验证旧版本被拒绝且没有再次触发外部写操作。缺少记录时列出待验证假设。"
+    }
+  ],
   "references": [
     {
       "title": "OpenTelemetry Context propagation",
       "url": "https://opentelemetry.io/docs/concepts/context-propagation/"
+    },
+    {
+      "title": "OpenTelemetry 链路追踪",
+      "url": "https://opentelemetry.io/docs/concepts/signals/traces/"
     }
   ]
 }

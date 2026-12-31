@@ -1,0 +1,22 @@
+{
+  "question_id": "Q268",
+  "title": "两个非负整数用链表表示，如何逐位相加并返回结果链表？",
+  "updated": "2027-01-01",
+  "assumptions": "示例约定十进制、低位在前，节点有 val 和 next。每位为 0 到 9，不修改输入。空链表按零处理，零返回单个 0 节点。",
+  "analysis": [
+    "从两个头节点开始对应相同位数。短链耗尽后用零补位。",
+    "每次把两位和上次进位相加，余数作为新节点，商传给下一位。两条链都结束时仍要检查进位。"
+  ],
+  "answer": "例如 [9,9] 与 [1] 表示 99 和 1，结果是 [0,0,1]。若面试约定高位在前，可用两个栈从低位弹出计算并头插结果，额外空间变为 O(m+n)。\n\n```python\nclass Node:\n    def __init__(self, val, next=None):\n        self.val = val\n        self.next = next\n\ndef add_lists(a, b):\n    head = tail = Node(0)\n    carry = 0\n    while a or b or carry:\n        total = carry\n        if a:\n            total += a.val\n            a = a.next\n        if b:\n            total += b.val\n            b = b.next\n        carry, digit = divmod(total, 10)\n        tail.next = Node(digit)\n        tail = tail.next\n    return head.next or Node(0)\n```\n\n长度为 m、n 时耗时 O(max(m,n)+1)，不计返回链表的辅助空间 O(1)。两链都空返回 [0]。可再用 [0] 加 [7,2] 验证长度不同且无进位的情况。",
+  "pitfalls": [
+    "循环条件写成两条链均非空会截断长链。",
+    "首节点是占位节点，不能把它作为结果的一部分。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "Python divmod",
+      "url": "https://docs.python.org/3/library/functions.html#divmod"
+    }
+  ]
+}

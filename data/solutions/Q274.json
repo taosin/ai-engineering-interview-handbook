@@ -1,0 +1,22 @@
+{
+  "question_id": "Q274",
+  "title": "给定多维样本，用前 K 个点初始化中心，怎样按曼哈顿距离迭代做 K-Median 聚类？",
+  "updated": "2027-01-01",
+  "assumptions": "采用中心可取任意坐标的版本。样本为非空同维有限数值向量。以下并列选较小编号、偶数取较低中位数、空簇保留旧中心和迭代上限均为练习约定。",
+  "analysis": [
+    "先把每个点分给曼哈顿距离最小的中心。固定分组后，各坐标的绝对偏差和可以分别最小化。",
+    "在一维中把中心移向中位数会减少较多一侧的总距离，直到两侧达到平衡。因此每一维取中位数，得到的向量不必是原样本。"
+  ],
+  "answer": "下面返回中心、分组和是否达到稳定分配。若预算耗尽，返回最后一次分配及其更新后的中心，不声称已收敛。\n\n```python\nfrom statistics import median_low\n\ndef k_medians(points, k, limit=100):\n    if not 1 <= k <= len(points) or limit < 1:\n        raise ValueError(\"invalid k or limit\")\n    width = len(points[0])\n    if not width or any(len(p) != width for p in points):\n        raise ValueError(\"invalid dimensions\")\n    centers = [tuple(p) for p in points[:k]]\n    prev = None\n    for _ in range(limit):\n        groups = [[] for _ in range(k)]\n        labels = []\n        for p in points:\n            def distance(i):\n                return sum(abs(x-y) for x, y in zip(p, centers[i]))\n            j = min(range(k), key=distance)\n            labels.append(j)\n            groups[j].append(p)\n        if labels == prev:\n            return centers, labels, True\n        for j, group in enumerate(groups):\n            if group:\n                centers[j] = tuple(median_low(col) for col in zip(*group))\n        prev = labels\n    return centers, labels, False\n```\n\n对 [(0,), (2,), (100,)] 取一个中心会得到 (2,)。若前两个样本重复，第二个簇可能为空，不能对空列表取中位数。设 n 个点、d 维、迭代 I 轮，每轮分配 O(nkd)，排序取中位数至多 O(nd log n)，总时间 O(I·(nkd+nd log n))，额外空间 O(n+kd)，分组仅保存引用。",
+  "pitfalls": [
+    "取均值对应平方距离目标，可能偏离绝对距离最优点。",
+    "稳定只说明本轮分配不变，不能保证全局最优。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "Python 中位数",
+      "url": "https://docs.python.org/3/library/statistics.html#statistics.median_low"
+    }
+  ]
+}

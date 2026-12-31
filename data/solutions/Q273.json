@@ -1,0 +1,26 @@
+{
+  "question_id": "Q273",
+  "title": "线上 Java 应用突然退出，怎样区分应用自行结束、虚拟机崩溃与外部终止？",
+  "updated": "2027-01-01",
+  "assumptions": "示例部署在容器中，允许读取脱敏的运行日志、容器终止记录和资源曲线。",
+  "analysis": [
+    "先确认是请求失败、实例失去健康状态还是原进程确实退出。用实例标识、启动时间和重启次数定位故障现场。",
+    "把退出时刻、终止原因、应用日志、JVM 错误文件、系统事件和发布记录对齐，再验证假设。"
+  ],
+  "answer": "例如新副本已恢复服务，应先保留旧实例的终止状态和上一轮日志。查是否有滚动更新、健康检查失败、资源驱逐或主动停机。退出码 137 在常见环境中与 SIGKILL 相符，单凭它不能证明内存超限。结合 OOMKilled、容器内存事件和节点状态判断。\n\n若出现 Java 堆分配失败，核对堆占用、GC 趋势和错误处理配置。若堆有余量但容器总内存触顶，还要查直接缓冲、线程栈和本地库。遇到 JVM 致命错误时保留 hs_err_pid 日志，核对故障线程、问题栈帧及 JVM 和本地库版本。没有错误文件也可能是目录不可写或进程被外部直接终止。\n\n将改动与故障时间对齐，在隔离环境重放相同负载，比较修复前后的容器峰值、暂停时间、退出记录和请求失败率。堆转储可能包含业务数据，应限制访问。",
+  "pitfalls": [
+    "只查看新实例日志会丢失退出前证据。",
+    "一味扩大 Java 堆可能挤占同一容器中的本地内存。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "Oracle HotSpot 致命错误日志",
+      "url": "https://docs.oracle.com/en/java/javase/21/troubleshoot/location-fatal-error-log.html"
+    },
+    {
+      "title": "Kubernetes 容器内存限制",
+      "url": "https://kubernetes.io/docs/tasks/configure-pod-container/assign-memory-resource/"
+    }
+  ]
+}

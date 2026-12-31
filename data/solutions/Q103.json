@@ -1,7 +1,7 @@
 {
   "question_id": "Q103",
   "title": "怎样定义领域本体与Action，并在存量系统中权衡领域建模和直接用CLI加Skill开放能力？",
-  "updated": "2026-12-08",
+  "updated": "2027-01-01",
   "assumptions": "题面未给行业；以订单系统为领域建模示例。",
   "analysis": [
     "本体刻画对象和关系，Action 刻画受约束的状态变化。",
@@ -12,7 +12,12 @@
     "只给表和字段改名就宣称完成领域建模。",
     "让 Action 绕过存量服务的事务、权限和状态检查。"
   ],
-  "follow_up_answers": [],
+  "follow_up_answers": [
+    {
+      "question": "接入 Agent 时如何判断只做上层聚合就够了，还是必须改已有领域服务？",
+      "answer": "沿一次完整操作检查已有接口的授权、状态约束、幂等和结果查询。例如助手要汇总订单和配送状态，两个查询已有统一标识及权限过滤，增加适配层做字段转换和证据关联即可。\n\n若助手要取消订单，而旧接口要求调用方先查可取消再改状态，两步之间可能已经发货。把条件检查和状态变化收进领域服务的原子命令，增加操作标识和结果查询。再用旧客户端契约测试、重复请求和并发发货验证兼容性。只改无法由现有接口可靠表达的约束。"
+    }
+  ],
   "references": [
     {
       "title": "JSON Schema: Understanding JSON Schema",
@@ -23,6 +28,10 @@
       "title": "MCP: Architecture",
       "url": "https://modelcontextprotocol.io/docs/learn/architecture",
       "supports": "MCP 客户端、服务器与能力发现/调用的架构，不保证自动授权或更低延迟。"
+    },
+    {
+      "title": "领域模型与聚合",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/microservices/model/tactical-domain-driven-design"
     }
   ]
 }

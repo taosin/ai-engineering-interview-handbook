@@ -1,7 +1,7 @@
 {
   "question_id": "Q252",
   "title": "给定一棵二叉树，怎样按层从上到下、每层从左到右返回节点值？",
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "assumptions": "约定节点有 val、left、right，缺失节点用 None 表示。返回分层列表，允许节点值重复。",
   "analysis": [
     "从队首取节点，把孩子按左、右顺序放入队尾。",
@@ -12,11 +12,20 @@
     "在内层一直取到队列为空会混合不同层。",
     "不能按节点值去重，两个位置的相同值都应保留。"
   ],
-  "follow_up_answers": [],
+  "follow_up_answers": [
+    {
+      "question": "若层序遍历要求每层反转，怎样避免影响下一层的节点顺序？",
+      "answer": "先澄清是每一层都倒序，还是只反转交替层。复用本页的 levels 函数，按原顺序入队，只对输出做原地反转。示例把根记为第 0 层，交替模式下反转奇数层。\n\n```python\ndef reversed_levels(root, alternating=False):\n    rows = levels(root)\n    for depth, row in enumerate(rows):\n        if not alternating or depth % 2 == 1:\n            row.reverse()\n    return rows\n```\n\n输入正常层序 [[1],[2,3],[4,5,6]]，全部反转得到 [[1],[3,2],[6,5,4]]，交替反转时最后一层仍为 [4,5,6]。空树返回 []。总时间 O(n)，除输出外的队列占 O(w)，原地反转只用常数额外空间。"
+    }
+  ],
   "references": [
     {
       "title": "Python deque",
       "url": "https://docs.python.org/3/library/collections.html#collections.deque"
+    },
+    {
+      "title": "Python 栈",
+      "url": "https://docs.python.org/3/tutorial/datastructures.html"
     }
   ]
 }

@@ -1,0 +1,26 @@
+{
+  "question_id": "Q264",
+  "title": "服务端 Session 和浏览器 Cookie 各自保存什么？禁用 Cookie 后还能维持登录吗？",
+  "updated": "2027-01-01",
+  "assumptions": "讨论传统服务端会话。浏览器默认通过 Cookie 携带会话标识，另有可控制请求头的应用客户端。",
+  "analysis": [
+    "区分状态的存储位置与请求怎样找到状态。Cookie 可承载会话标识，也可能只保存界面偏好。",
+    "以两次独立请求验证推理。首次认证成功后，下一次请求必须能让服务端可靠地找到同一份状态。"
+  ],
+  "answer": "登录成功后，服务端创建会话记录，保存用户、到期时间等信息，并通过 Set-Cookie 下发不可预测的标识。浏览器按作用域和策略在后续请求中发送 Cookie。服务端查找记录、检查是否过期并执行资源级授权。\n\n如果只支持 Cookie，禁用后即使服务端记录仍存在，新请求也通常无法关联到它。若系统事先支持另一种载体，例如由应用客户端在授权请求头中传递短期的不透明凭据并映射到会话，仍可维持身份。普通页面导航不会自动加上应用自定义的请求头，需要逐条检查登录、跳转与刷新路径。\n\n排查时分别查看登录响应是否下发 Cookie、浏览器是否接受、下一次请求是否携带、服务端是否命中。登录和提权时轮换标识，退出后在服务端作废。不要把会话标识拼到 URL，以免进入历史记录和日志。",
+  "pitfalls": [
+    "清除浏览器 Cookie 不保证服务端记录已销毁。",
+    "不要以 IP 地址或浏览器特征代替会话凭据。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "RFC 6265 Cookie",
+      "url": "https://www.rfc-editor.org/rfc/rfc6265.html"
+    },
+    {
+      "title": "OWASP 会话管理",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html"
+    }
+  ]
+}
