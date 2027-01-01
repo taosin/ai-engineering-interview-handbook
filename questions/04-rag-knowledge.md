@@ -37,6 +37,7 @@
 - [S07 · 某中厂 AI 全栈工程师社招一面](../SOURCES.md#s07) — 第 4 项：混合检索与融合。
 - [S113 · 字节跳动 Agent 全栈开发实习一面](../SOURCES.md#s113) — 第 8 项，关键词与向量召回的融合排序。
 - [S120 · 字节跳动 AI Agent 秋招一面](../SOURCES.md#s120) — 第 8 项后半，BM25 与向量召回融合。
+- [S160 · 小米Java一面](../SOURCES.md#s160) — 第 8 项，RRF 候选规模与精度。
 
 **来源支持的追问变体（不单独计题）**：解释项目RAG的完整流程，以及RRF在其中的作用。
 
@@ -94,6 +95,7 @@
 
 - [S08 · 小红书 Agentic 端侧推理优化实习生一面](../SOURCES.md#s08) — 医疗智能问答 RAG：重排模型、TOP K 和阈值。
 - [S147 · 快手AI Agent开发一面面经](../SOURCES.md#s147) — 第 3、4 项，重排后返回块数和截断。
+- [S160 · 小米Java一面](../SOURCES.md#s160) — 第 9 项，重排模型使用。
 
 **原创答题指南**：[G05 · 用证据验证分块和检索的取舍](../learning/guides/rag-chunking-retrieval-evaluation.md)
 

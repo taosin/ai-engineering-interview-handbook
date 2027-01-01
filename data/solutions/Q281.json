@@ -1,0 +1,22 @@
+{
+  "question_id": "Q281",
+  "title": "给定非负整数网格，从左上角走到右下角，每步向右或向下，怎样求沿途元素总和的最小值？",
+  "updated": "2027-01-02",
+  "assumptions": "按题名和编号重述。起点终点都计入。示例要求非空矩形，不修改输入。",
+  "analysis": [
+    "到达一个格子的最后一步只能从上方或左方进入。最优路径的前半段也必须是到达前一格的最优路径。",
+    "按行从左到右更新。更新前 dp[j] 是上一行的值，dp[j-1] 已经是本行左边的值。"
+  ],
+  "answer": "网格 [[1,3,1],[1,5,1],[4,2,1]] 的最小和是 7。把第一行与第一列以外不存在的前驱视作不可达，只在起点前给一次零代价。\n\n```python\ndef min_path(grid):\n    if not grid or not grid[0]:\n        raise ValueError(\"empty grid\")\n    cols = len(grid[0])\n    dp = [float(\"inf\")] * cols\n    dp[0] = 0\n    for row in grid:\n        if len(row) != cols:\n            raise ValueError(\"ragged grid\")\n        for j, value in enumerate(row):\n            left = dp[j - 1] if j else float(\"inf\")\n            dp[j] = min(dp[j], left) + value\n    return dp[-1]\n```\n\n一行或一列只有一条路径，单格返回它本身。空输入或不等长行抛出异常。对 m 行 n 列，时间 O(mn)，辅助空间 O(n)。若还要输出路线，需额外保存前驱或重算部分状态。",
+  "pitfalls": [
+    "第一列直接取 dp[-1] 会把最右侧误当成前驱。",
+    "不能贪心选择眼前数值较小的邻格。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "Python 列表",
+      "url": "https://docs.python.org/3/tutorial/datastructures.html"
+    }
+  ]
+}

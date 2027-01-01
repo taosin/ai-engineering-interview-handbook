@@ -4344,5 +4344,275 @@
     "published_at": "2026-11-21T00:04:25+08:00",
     "edited_at": "2026-11-21T00:04:25+08:00",
     "interview_date": null
+  },
+  {
+    "id": "S159",
+    "title": "腾讯 WXG Agent 实习面经",
+    "platform": "牛客",
+    "company": "腾讯",
+    "url": "https://www.nowcoder.com/feed/main/detail/43a6d98d4d5a41b9b9f98b4bd1e5bd38",
+    "date_label": "2026-12-31",
+    "date_kind": "公开主帖创建时间",
+    "notes": "主帖三张公开配图分别为一、二、三面。图一第 11 项、图二第 6–8、15 项讨论 A2A、相反意图、订房与中断恢复、压缩后消息引用。按一篇来源计。",
+    "last_checked": "2027-01-02",
+    "evidence": "公开面经，未经企业独立确认。",
+    "date_caveat": "未单独核实面试日期。",
+    "verification": {
+      "status": "original",
+      "checked_on": "2027-01-02",
+      "evidence_url": "https://www.nowcoder.com/feed/main/detail/43a6d98d4d5a41b9b9f98b4bd1e5bd38",
+      "note": "逐张核对公开主帖三幅配图及发帖时间，排除评论与推荐。"
+    },
+    "date_evidence": {
+      "raw_label": "createdAt=1798708350000, editTime=1798708350000",
+      "year_basis": "北京时间创建 2026-12-31T17:12:30+08:00，编辑 2026-12-31T17:12:30+08:00。",
+      "precision": "day"
+    },
+    "published_at": "2026-12-31T17:12:30+08:00",
+    "edited_at": "2026-12-31T17:12:30+08:00",
+    "interview_date": null
+  },
+  {
+    "id": "S160",
+    "title": "小米Java一面",
+    "platform": "牛客",
+    "company": "小米",
+    "url": "https://www.nowcoder.com/feed/main/detail/b7fc01a7c946423bbc0287132d2dbf98",
+    "date_label": "2026-09-09",
+    "date_kind": "公开主帖创建时间",
+    "notes": "Java 一面含 Agent 项目。第 4、5 项讨论 SQL 条件更新及 ABA，第 8–11 项讨论 RRF、重排与缓存雪崩。",
+    "last_checked": "2027-01-02",
+    "evidence": "公开面经，未经企业独立确认。",
+    "date_caveat": "未单独核实面试日期。",
+    "verification": {
+      "status": "original",
+      "checked_on": "2027-01-02",
+      "evidence_url": "https://www.nowcoder.com/feed/main/detail/b7fc01a7c946423bbc0287132d2dbf98",
+      "note": "核对主帖可见问题及时间戳，排除评论与推荐。"
+    },
+    "date_evidence": {
+      "raw_label": "createdAt=1788961915000, editTime=1788961915000",
+      "year_basis": "北京时间创建 2026-09-09T21:51:55+08:00，编辑 2026-09-09T21:51:55+08:00。",
+      "precision": "day"
+    },
+    "published_at": "2026-09-09T21:51:55+08:00",
+    "edited_at": "2026-09-09T21:51:55+08:00",
+    "interview_date": null
+  },
+  {
+    "id": "S161",
+    "title": "9.10 小米--一面",
+    "platform": "牛客",
+    "company": "小米",
+    "url": "https://www.nowcoder.com/feed/main/detail/b3ca025c64914a259b878ede711b6aed",
+    "date_label": "2026-09-10",
+    "date_kind": "公开主帖创建时间",
+    "notes": "第 16、17 项，Skill 触发时向量匹配与模型判断的取舍。末尾手写层序遍历。",
+    "last_checked": "2027-01-02",
+    "evidence": "公开面经，未经企业独立确认。",
+    "date_caveat": "2026-09-10，月日取自主帖或标题，年份按发帖年份推定。",
+    "verification": {
+      "status": "original",
+      "checked_on": "2027-01-02",
+      "evidence_url": "https://www.nowcoder.com/feed/main/detail/b3ca025c64914a259b878ede711b6aed",
+      "note": "核对主帖可见问题及时间戳，排除评论与推荐。"
+    },
+    "date_evidence": {
+      "raw_label": "createdAt=1789035680000, editTime=1789035680000",
+      "year_basis": "北京时间创建 2026-09-10T18:21:20+08:00，编辑 2026-09-10T18:21:20+08:00。",
+      "precision": "day"
+    },
+    "published_at": "2026-09-10T18:21:20+08:00",
+    "edited_at": "2026-09-10T18:21:20+08:00",
+    "interview_date": "2026-09-10"
+  },
+  {
+    "id": "S162",
+    "title": "小米汽车大模型算法岗面经",
+    "platform": "牛客",
+    "company": "小米",
+    "url": "https://www.nowcoder.com/feed/main/detail/79f1e686a73d4e1b806c5927b6125771",
+    "date_label": "2026-09-11",
+    "date_kind": "公开主帖创建时间",
+    "notes": "小米汽车算法岗，一面第 4、6、9、10 项为奖励与偏好优化，两轮手写分别给出题号 64、704。",
+    "last_checked": "2027-01-02",
+    "evidence": "公开面经，未经企业独立确认。",
+    "date_caveat": "未单独核实面试日期。",
+    "verification": {
+      "status": "original",
+      "checked_on": "2027-01-02",
+      "evidence_url": "https://www.nowcoder.com/feed/main/detail/79f1e686a73d4e1b806c5927b6125771",
+      "note": "核对主帖可见问题及时间戳，排除评论与推荐。"
+    },
+    "date_evidence": {
+      "raw_label": "createdAt=1789135736000, editTime=1789135736000",
+      "year_basis": "北京时间创建 2026-09-11T22:08:56+08:00，编辑 2026-09-11T22:08:56+08:00。",
+      "precision": "day"
+    },
+    "published_at": "2026-09-11T22:08:56+08:00",
+    "edited_at": "2026-09-11T22:08:56+08:00",
+    "interview_date": null
+  },
+  {
+    "id": "S163",
+    "title": "小米--后端--二面",
+    "platform": "牛客",
+    "company": "小米",
+    "url": "https://www.nowcoder.com/discuss/929769764719775744",
+    "date_label": "2026-09-16",
+    "date_kind": "公开主帖创建时间",
+    "notes": "后端二面，第 2、3 项涉及 Agent 排查线上问题、Skill 结构与协作。",
+    "last_checked": "2027-01-02",
+    "evidence": "公开面经，未经企业独立确认。",
+    "date_caveat": "正文明确标注 2026-09-15。",
+    "verification": {
+      "status": "original",
+      "checked_on": "2027-01-02",
+      "evidence_url": "https://www.nowcoder.com/discuss/929769764719775744",
+      "note": "核对主帖可见问题及时间戳，排除评论与推荐。"
+    },
+    "date_evidence": {
+      "raw_label": "createTime=1789546386000, editTime=1789546386000",
+      "year_basis": "北京时间创建 2026-09-16T16:13:06+08:00，编辑 2026-09-16T16:13:06+08:00。",
+      "precision": "day"
+    },
+    "published_at": "2026-09-16T16:13:06+08:00",
+    "edited_at": "2026-09-16T16:13:06+08:00",
+    "interview_date": "2026-09-15"
+  },
+  {
+    "id": "S164",
+    "title": "MiniMax - 大模型算法岗（后训练 / SFT / RL）",
+    "platform": "牛客",
+    "company": "MiniMax",
+    "url": "https://www.nowcoder.com/discuss/926272883872075776",
+    "date_label": "2026-09-07",
+    "date_kind": "公开主帖创建时间",
+    "notes": "后训练算法岗，开头及可见清单涉及合成数据、低质筛除与岛屿数量。DPO 问句截断，后续 60% 受限。",
+    "last_checked": "2027-01-02",
+    "evidence": "公开面经，未经企业独立确认。",
+    "date_caveat": "未单独核实面试日期。",
+    "verification": {
+      "status": "original",
+      "checked_on": "2027-01-02",
+      "evidence_url": "https://www.nowcoder.com/discuss/926272883872075776",
+      "note": "核对主帖可见问题及时间戳，排除评论与推荐。"
+    },
+    "date_evidence": {
+      "raw_label": "createTime=1788712665000, editTime=1788712665000",
+      "year_basis": "北京时间创建 2026-09-07T00:37:45+08:00，编辑 2026-09-07T00:37:45+08:00。",
+      "precision": "day"
+    },
+    "published_at": "2026-09-07T00:37:45+08:00",
+    "edited_at": "2026-09-07T00:37:45+08:00",
+    "interview_date": null
+  },
+  {
+    "id": "S165",
+    "title": "月之暗面AI应用岗Agent开发一面，全程被吊打！！！",
+    "platform": "牛客",
+    "company": "月之暗面",
+    "url": "https://www.nowcoder.com/discuss/920077145584455680",
+    "date_label": "2026-08-20",
+    "date_kind": "公开主帖创建时间",
+    "notes": "AI 应用 Agent 一面，公开第 2、3 项为问答系统对比与模块数据流。排除作者事后自答，后续 60% 受限。",
+    "last_checked": "2027-01-02",
+    "evidence": "公开面经，未经企业独立确认。",
+    "date_caveat": "2026-08-16，月日取自主帖或标题，年份按发帖年份推定。",
+    "verification": {
+      "status": "original",
+      "checked_on": "2027-01-02",
+      "evidence_url": "https://www.nowcoder.com/discuss/920077145584455680",
+      "note": "核对主帖可见问题及时间戳，排除评论与推荐。"
+    },
+    "date_evidence": {
+      "raw_label": "createTime=1787235486000, editTime=1787235486000",
+      "year_basis": "北京时间创建 2026-08-20T22:18:06+08:00，编辑 2026-08-20T22:18:06+08:00。",
+      "precision": "day"
+    },
+    "published_at": "2026-08-20T22:18:06+08:00",
+    "edited_at": "2026-08-20T22:18:06+08:00",
+    "interview_date": "2026-08-16"
+  },
+  {
+    "id": "S166",
+    "title": "月之暗面 Agent开发岗，凉凉！！！",
+    "platform": "牛客",
+    "company": "月之暗面",
+    "url": "https://www.nowcoder.com/discuss/930748911277309952",
+    "date_label": "2026-09-19",
+    "date_kind": "公开主帖创建时间",
+    "notes": "公开第 2–7 项，短期记忆、触发时机和增量摘要。同日相近版本合并，后续 60% 受限。",
+    "last_checked": "2027-01-02",
+    "evidence": "公开面经，未经企业独立确认。",
+    "date_caveat": "未单独核实面试日期。",
+    "verification": {
+      "status": "original",
+      "checked_on": "2027-01-02",
+      "evidence_url": "https://www.nowcoder.com/discuss/930748911277309952",
+      "note": "核对主帖可见问题及时间戳，排除评论与推荐。"
+    },
+    "date_evidence": {
+      "raw_label": "createTime=1789779833000, editTime=1789779833000",
+      "year_basis": "北京时间创建 2026-09-19T09:03:53+08:00，编辑 2026-09-19T09:03:53+08:00。",
+      "precision": "day"
+    },
+    "published_at": "2026-09-19T09:03:53+08:00",
+    "edited_at": "2026-09-19T09:03:53+08:00",
+    "interview_date": null
+  },
+  {
+    "id": "S167",
+    "title": "字节AI全栈开发一面面经(已过)",
+    "platform": "牛客",
+    "company": "字节跳动",
+    "url": "https://www.nowcoder.com/discuss/913848724952997888",
+    "date_label": "2026-08-03",
+    "date_kind": "公开主帖创建时间",
+    "notes": "AI 全栈一面，无序列表的 Vue 成员响应、爬楼梯和项目编排问题。题目未给完整输入约束。",
+    "last_checked": "2027-01-02",
+    "evidence": "公开面经，未经企业独立确认。",
+    "date_caveat": "未单独核实面试日期。",
+    "verification": {
+      "status": "original",
+      "checked_on": "2027-01-02",
+      "evidence_url": "https://www.nowcoder.com/discuss/913848724952997888",
+      "note": "核对主帖可见问题及时间戳，排除评论与推荐。"
+    },
+    "date_evidence": {
+      "raw_label": "createTime=1785750515000, editTime=1785750515000",
+      "year_basis": "北京时间创建 2026-08-03T17:48:35+08:00，编辑 2026-08-03T17:48:35+08:00。",
+      "precision": "day"
+    },
+    "published_at": "2026-08-03T17:48:35+08:00",
+    "edited_at": "2026-08-03T17:48:35+08:00",
+    "interview_date": null
+  },
+  {
+    "id": "S168",
+    "title": "字节跳动 - Agent 研发 - 一面",
+    "platform": "牛客",
+    "company": "字节跳动",
+    "url": "https://www.nowcoder.com/feed/main/detail/0b91e9f5fbba4af4865c6fadc9a790e8",
+    "date_label": "2026-10-14",
+    "date_kind": "公开主帖创建时间",
+    "notes": "Agent 研发一面，项目第 1、3 项，八股第 8 项和算法第 1–3 项。",
+    "last_checked": "2027-01-02",
+    "evidence": "公开面经，未经企业独立确认。",
+    "date_caveat": "2026-10-13，月日取自主帖或标题，年份按发帖年份推定。",
+    "verification": {
+      "status": "original",
+      "checked_on": "2027-01-02",
+      "evidence_url": "https://www.nowcoder.com/feed/main/detail/0b91e9f5fbba4af4865c6fadc9a790e8",
+      "note": "核对主帖可见问题及时间戳，排除评论与推荐。"
+    },
+    "date_evidence": {
+      "raw_label": "createdAt=1791943874000, editTime=1791943874000",
+      "year_basis": "北京时间创建 2026-10-14T10:11:14+08:00，编辑 2026-10-14T10:11:14+08:00。",
+      "precision": "day"
+    },
+    "published_at": "2026-10-14T10:11:14+08:00",
+    "edited_at": "2026-10-14T10:11:14+08:00",
+    "interview_date": "2026-10-13"
   }
 ]

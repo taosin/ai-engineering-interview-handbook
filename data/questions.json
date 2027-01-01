@@ -16,7 +16,7 @@
     ],
     "type": "面经问题归纳",
     "temporal_scope": "检索范围内材料",
-    "last_curated": "2026-12-02",
+    "last_curated": "2027-01-02",
     "question_type": "concept",
     "source_locators": {
       "S01": "三、Agent 原理：完整请求链路",
@@ -24,7 +24,15 @@
       "S110": "实习经历中 Agent 底层部分，消息发出后如何响应。",
       "S121": "第 5 项，用户提问到获得回答的全流程。"
     },
-    "metadata_updated": "2026-12-29"
+    "metadata_updated": "2027-01-02",
+    "follow_ups": [
+      {
+        "question": "规划、记忆、工具和执行模块之间传什么数据？普通问答系统也能拥有这些模块吗？",
+        "source_id": "S165",
+        "locator": "公开第 2、3 项，哪些模块也能用于问答，以及规划、记忆、工具与执行之间的数据流。",
+        "origin": "来源支持的追问变体"
+      }
+    ]
   },
   {
     "id": "Q002",
@@ -63,7 +71,8 @@
       "S01",
       "S50",
       "S145",
-      "S154"
+      "S154",
+      "S159"
     ],
     "type": "面经问题归纳",
     "temporal_scope": "检索范围内材料",
@@ -73,9 +82,10 @@
       "S01": "三、Agent 原理：循环继续与结束",
       "S50": "正文第9—10题：Agent Loop及结束条件",
       "S145": "第二节第 4 项，Agent 判断分析结束的条件。",
-      "S154": "第 8 项，防止循环和终止条件。"
+      "S154": "第 8 项，防止循环和终止条件。",
+      "S159": "图一第 3 项，代码如何判断任务已完成。"
     },
-    "metadata_updated": "2027-01-01",
+    "metadata_updated": "2027-01-02",
     "follow_ups": [
       {
         "question": "模型不输出终止信号、达到最大轮次但任务未完成时，返回什么，如何让用户知道尚未完成？",
@@ -226,7 +236,8 @@
     ],
     "source_ids": [
       "S03",
-      "S152"
+      "S152",
+      "S159"
     ],
     "type": "面经问题归纳",
     "temporal_scope": "边界补充",
@@ -234,9 +245,10 @@
     "question_type": "design",
     "source_locators": {
       "S03": "阿里国际三面：不同 Agent 的 session 与上下文",
-      "S152": "第 15 项，多 Agent 的上下文和状态隔离。"
+      "S152": "第 15 项，多 Agent 的上下文和状态隔离。",
+      "S159": "图二第 4 项，子 Agent 上下文存储。"
     },
-    "metadata_updated": "2027-01-01",
+    "metadata_updated": "2027-01-02",
     "follow_ups": [
       {
         "question": "多用户Redis会话上下文怎样选择结构、过期与淘汰策略，并保持隔离？",
@@ -295,7 +307,7 @@
     ],
     "type": "面经问题归纳",
     "temporal_scope": "检索范围内材料",
-    "last_curated": "2026-12-06",
+    "last_curated": "2027-01-02",
     "question_type": "design",
     "source_locators": {
       "S04": "八股第 5 项：轮次增加时的上下文处理",
@@ -304,7 +316,7 @@
       "S131": "项目追问中关于长上下文处理的问题。",
       "S149": "第 16、18 项，长上下文处理与节省 token。"
     },
-    "metadata_updated": "2027-01-01",
+    "metadata_updated": "2027-01-02",
     "follow_ups": [
       {
         "question": "压缩上下文时，工具调用仍在执行，或压缩位置落在调用与返回之间，应怎样处理？",
@@ -334,6 +346,12 @@
         "question": "怎样区分长短期记忆，记忆压缩有哪些方法？",
         "source_id": "S69",
         "locator": "第7—8题",
+        "origin": "来源支持的追问变体"
+      },
+      {
+        "question": "前十轮已有摘要，第十一轮开始时是重算全部历史，还是在原摘要上增量更新？",
+        "source_id": "S166",
+        "locator": "公开第 5–7 项，总结触发时机及已有十轮摘要后如何处理新一轮。",
         "origin": "来源支持的追问变体"
       }
     ]
@@ -537,7 +555,8 @@
     "source_ids": [
       "S07",
       "S113",
-      "S120"
+      "S120",
+      "S160"
     ],
     "type": "面经问题归纳",
     "temporal_scope": "检索范围内材料",
@@ -546,9 +565,10 @@
     "source_locators": {
       "S07": "第 4 项：混合检索与融合",
       "S113": "第 8 项，关键词与向量召回的融合排序。",
-      "S120": "第 8 项后半，BM25 与向量召回融合。"
+      "S120": "第 8 项后半，BM25 与向量召回融合。",
+      "S160": "第 8 项，RRF 候选规模与精度。"
     },
-    "metadata_updated": "2026-12-28",
+    "metadata_updated": "2027-01-02",
     "follow_ups": [
       {
         "question": "解释项目RAG的完整流程，以及RRF在其中的作用。",
@@ -644,7 +664,8 @@
     ],
     "source_ids": [
       "S08",
-      "S147"
+      "S147",
+      "S160"
     ],
     "type": "面经问题归纳",
     "temporal_scope": "检索范围内材料",
@@ -652,9 +673,10 @@
     "question_type": "design",
     "source_locators": {
       "S08": "医疗智能问答 RAG：重排模型、TOP K 和阈值",
-      "S147": "第 3、4 项，重排后返回块数和截断。"
+      "S147": "第 3、4 项，重排后返回块数和截断。",
+      "S160": "第 9 项，重排模型使用。"
     },
-    "metadata_updated": "2026-12-31"
+    "metadata_updated": "2027-01-02"
   },
   {
     "id": "Q024",
@@ -908,16 +930,18 @@
       "LLM 应用开发"
     ],
     "source_ids": [
-      "S10"
+      "S10",
+      "S168"
     ],
     "type": "面经问题归纳",
     "temporal_scope": "检索范围内材料",
     "last_curated": "2026-12-05",
     "question_type": "concept",
     "source_locators": {
-      "S10": "第 4 项：SSE 与 WebSocket"
+      "S10": "第 4 项：SSE 与 WebSocket",
+      "S168": "项目第 1 项，SSE 和 WebSocket 取舍。"
     },
-    "metadata_updated": "2026-12-05",
+    "metadata_updated": "2027-01-02",
     "follow_ups": [
       {
         "question": "实时弹幕如何传播给其他用户，WebSocket在这条链路中怎样工作？",
@@ -1117,7 +1141,9 @@
       "S73",
       "S125",
       "S132",
-      "S153"
+      "S153",
+      "S159",
+      "S167"
     ],
     "type": "面经问题归纳",
     "temporal_scope": "检索范围内材料",
@@ -1128,9 +1154,11 @@
       "S73": "第12题",
       "S125": "第 5 项，AI 生成代码的比例与质量保障。",
       "S132": "第 9、10 项，AI 生成代码的质量保障与验证。",
-      "S153": "二面第 3–5 项，面对大量生成代码如何安排人工审查。"
+      "S153": "二面第 3–5 项，面对大量生成代码如何安排人工审查。",
+      "S159": "图三第 4、6 项，验证生成代码符合预期和用户需求。",
+      "S167": "开发工具与 AI 生成代码排错段，询问工具使用和验证方式。"
     },
-    "metadata_updated": "2027-01-01",
+    "metadata_updated": "2027-01-02",
     "follow_ups": [
       {
         "question": "AI生成代码很多时，人实际审查哪些内容，怎样控制实现边界并确认正确性？",
@@ -1248,17 +1276,19 @@
     ],
     "source_ids": [
       "S11",
-      "S155"
+      "S155",
+      "S160"
     ],
     "type": "面经问题归纳",
     "temporal_scope": "检索范围内材料",
-    "last_curated": "2026-12-30",
+    "last_curated": "2027-01-02",
     "question_type": "coding",
     "source_locators": {
       "S11": "二面（一个小时 8 分钟）段：LRU、过期与并发追问",
-      "S155": "二面第 11 项，仅要求实现 LRU 并说明常数时间原理。"
+      "S155": "二面第 11 项，仅要求实现 LRU 并说明常数时间原理。",
+      "S160": "第 13 项后手写并发安全 LRU，不含过期约束。"
     },
-    "metadata_updated": "2027-01-01",
+    "metadata_updated": "2027-01-02",
     "follow_ups": [
       {
         "question": "LRU示例输出与预期不一致时如何定位并复测？自己的Code Review工具能否识别现场代码中的错误？",
@@ -1276,6 +1306,12 @@
         "question": "把 LRU 改成泛型缓存时，怎样同时保证过期语义和线程安全？",
         "source_id": "S131",
         "locator": "末尾 LRU 手写段，泛型、过期时间与并发安全。",
+        "origin": "来源支持的追问变体"
+      },
+      {
+        "question": "并发访问下如何扩展 LRU？与 LFU 的淘汰结果有什么区别？",
+        "source_id": "S168",
+        "locator": "算法部分第 1–3 项，LRU 并发扩展及与 LFU 的差别。",
         "origin": "来源支持的追问变体"
       }
     ]
@@ -1537,16 +1573,18 @@
       "AI 全栈"
     ],
     "source_ids": [
-      "S14"
+      "S14",
+      "S162"
     ],
     "source_locators": {
-      "S14": "AI 相关第 6 项"
+      "S14": "AI 相关第 6 项",
+      "S162": "一面第 7 项，Top-k 与 Top-p 采样。"
     },
     "type": "面经问题归纳",
     "question_type": "concept",
     "temporal_scope": "检索范围内材料",
     "last_curated": "2026-12-30",
-    "metadata_updated": "2026-12-30",
+    "metadata_updated": "2027-01-02",
     "follow_ups": [
       {
         "question": "Top-p 如何选择候选词？为什么温度设为 0 也可能得到不同输出？",
@@ -2010,8 +2048,8 @@
     "type": "面经问题归纳",
     "question_type": "evaluation",
     "temporal_scope": "检索范围内材料",
-    "last_curated": "2026-12-27",
-    "metadata_updated": "2026-12-31",
+    "last_curated": "2027-01-02",
+    "metadata_updated": "2027-01-02",
     "follow_ups": [
       {
         "question": "路由 Agent 把应转人工的请求误判为自动处理时，如何发现错误、评估后果并兜底？",
@@ -2029,6 +2067,12 @@
         "question": "如何判断用户的请求足够明确，可以直接分流，还是必须先澄清？",
         "source_id": "S107",
         "locator": "第 8、9 项，分流和用户请求是否清晰。",
+        "origin": "来源支持的追问变体"
+      },
+      {
+        "question": "“取消预订”和“不要取消预订”的向量相似度很高，如何避免执行相反的操作？",
+        "source_id": "S159",
+        "locator": "第二张配图二面第 6 项，向量分数相近而用户意图相反。",
         "origin": "来源支持的追问变体"
       }
     ]
@@ -2319,18 +2363,22 @@
     "source_ids": [
       "S22",
       "S134",
-      "S135"
+      "S135",
+      "S167",
+      "S168"
     ],
     "source_locators": {
       "S22": "第6-8题",
       "S134": "第 4 项，项目选择 Workflow 而非 ReAct 的原因。",
-      "S135": "第 6 项，采用 Agent Teams 而非 Workflow 的原因。"
+      "S135": "第 6 项，采用 Agent Teams 而非 Workflow 的原因。",
+      "S167": "项目段，多模块实现与多 Agent 协商开销的取舍。",
+      "S168": "项目第 3 项，Multi-Agent 与 Sub-Agent 的选择。"
     },
     "type": "面经问题归纳",
     "question_type": "concept",
     "temporal_scope": "检索范围内材料",
     "last_curated": "2026-12-08",
-    "metadata_updated": "2026-12-30",
+    "metadata_updated": "2027-01-02",
     "follow_ups": [
       {
         "question": "面对保险咨询、理赔、退保与条款解释，若不用自由规划的 Agent，你会怎样设计流程？",
@@ -2389,18 +2437,20 @@
     "source_ids": [
       "S22",
       "S107",
-      "S134"
+      "S134",
+      "S163"
     ],
     "source_locators": {
       "S22": "第27题",
       "S107": "第 11 项询问 Skill 的定位和获取阶段。",
-      "S134": "第 9 项，Skill 渐进式加载及设计动机。"
+      "S134": "第 9 项，Skill 渐进式加载及设计动机。",
+      "S163": "第 3 项中关于 Skill 结构和格式的提问。"
     },
     "type": "面经问题归纳",
     "question_type": "design",
     "temporal_scope": "检索范围内材料",
     "last_curated": "2026-12-29",
-    "metadata_updated": "2026-12-30",
+    "metadata_updated": "2027-01-02",
     "follow_ups": [
       {
         "question": "Skill的说明、脚本与参考资料怎样组织？如果流水线每次都要读取几份reference，仍要与SKILL.md分开吗？",
@@ -2632,18 +2682,20 @@
     "source_ids": [
       "S25",
       "S147",
-      "S152"
+      "S152",
+      "S160"
     ],
     "source_locators": {
       "S25": "一面第8-9题合并；不据作者参考解答宣称某种防护有效",
       "S147": "第 9 项，Prompt 注入的防御。",
-      "S152": "第 18 项，提示注入防护。"
+      "S152": "第 18 项，提示注入防护。",
+      "S160": "第 13 项，大模型提示注入防护。"
     },
     "type": "面经问题归纳",
     "question_type": "design",
     "temporal_scope": "检索范围内材料",
     "last_curated": "2026-10-11",
-    "metadata_updated": "2027-01-01"
+    "metadata_updated": "2027-01-02"
   },
   {
     "id": "Q095",
@@ -4104,16 +4156,18 @@
       "Agent Infra"
     ],
     "source_ids": [
-      "S55"
+      "S55",
+      "S161"
     ],
     "source_locators": {
-      "S55": "实习部分：线程池工作流程及参数设计提问"
+      "S55": "实习部分：线程池工作流程及参数设计提问",
+      "S161": "第 1–3 项，线程池执行与满载处理。"
     },
     "type": "面经问题归纳",
     "question_type": "design",
     "temporal_scope": "检索范围内材料",
     "last_curated": "2026-12-17",
-    "metadata_updated": "2026-12-17",
+    "metadata_updated": "2027-01-02",
     "follow_ups": [
       {
         "question": "核心线程、队列和最大线程数都满后，新任务如何处理，默认拒绝策略是什么？",
@@ -4828,17 +4882,23 @@
     ],
     "type": "面经问题归纳",
     "temporal_scope": "检索范围内材料",
-    "last_curated": "2026-12-30",
+    "last_curated": "2027-01-02",
     "question_type": "design",
     "source_locators": {
       "S74": "主帖第6、10项：任务拆分、奖励及长程信用分配"
     },
-    "metadata_updated": "2026-12-30",
+    "metadata_updated": "2027-01-02",
     "follow_ups": [
       {
         "question": "多轮任务的过程奖励从哪来，如何避免它和最终结果相冲突？",
         "source_id": "S133",
         "locator": "交流环节，过程奖励、结果奖励、过程信号来源与偏差。",
+        "origin": "来源支持的追问变体"
+      },
+      {
+        "question": "规则奖励与奖励模型怎样分工？怎样发现策略只学会了提高分数？",
+        "source_id": "S162",
+        "locator": "一面第 4、6 项，规则奖励、奖励模型与奖励投机。",
         "origin": "来源支持的追问变体"
       }
     ]
@@ -5308,16 +5368,18 @@
     ],
     "source_ids": [
       "S94",
-      "S104"
+      "S104",
+      "S168"
     ],
     "source_locators": {
       "S94": "第三节 MySQL 的最后两问，索引和联合索引在什么情况下失效。",
-      "S104": "第 4 项要求按联合索引和最左匹配判断索引使用情况。原帖未给出具体 SQL，本题中的 SQL 和执行计划排查均为练习扩展。"
+      "S104": "第 4 项要求按联合索引和最左匹配判断索引使用情况。原帖未给出具体 SQL，本题中的 SQL 和执行计划排查均为练习扩展。",
+      "S168": "八股第 2 项，联合索引及失效条件。"
     },
     "type": "面经问题归纳",
     "temporal_scope": "检索范围内材料",
     "last_curated": "2026-12-29",
-    "metadata_updated": "2026-12-29",
+    "metadata_updated": "2027-01-02",
     "question_type": "debugging",
     "follow_ups": [
       {
@@ -5866,15 +5928,17 @@
       "LLM 应用开发"
     ],
     "source_ids": [
-      "S121"
+      "S121",
+      "S165"
     ],
     "source_locators": {
-      "S121": "第 6 项，区分问答机器人、Workflow 和 Agent。"
+      "S121": "第 6 项，区分问答机器人、Workflow 和 Agent。",
+      "S165": "公开第 2 项，Agent 与问答机器人的区别。"
     },
     "type": "面经问题归纳",
     "temporal_scope": "检索范围内材料",
     "last_curated": "2026-12-29",
-    "metadata_updated": "2026-12-29",
+    "metadata_updated": "2027-01-02",
     "question_type": "concept"
   },
   {
@@ -6297,16 +6361,18 @@
     ],
     "source_ids": [
       "S138",
-      "S143"
+      "S143",
+      "S161"
     ],
     "source_locators": {
       "S138": "二面手写题，二叉树层序遍历。",
-      "S143": "第 8 项第二道手写题，二叉树层序遍历。"
+      "S143": "第 8 项第二道手写题，二叉树层序遍历。",
+      "S161": "末尾手写，二叉树层序遍历。"
     },
     "type": "面经问题归纳",
     "temporal_scope": "检索范围内材料",
     "last_curated": "2027-01-01",
-    "metadata_updated": "2027-01-01",
+    "metadata_updated": "2027-01-02",
     "question_type": "coding",
     "follow_ups": [
       {
@@ -6326,21 +6392,29 @@
       "Agent Infra"
     ],
     "source_ids": [
-      "S138"
+      "S138",
+      "S164"
     ],
     "source_locators": {
-      "S138": "二面第 2、3 项，多模态后训练及 DPO 后效果下降的分析和改进。"
+      "S138": "二面第 2、3 项，多模态后训练及 DPO 后效果下降的分析和改进。",
+      "S164": "公开段仅问 SFT 的作用与为何先做 SFT 再做 RL，未采用截断的 DPO 问句。"
     },
     "type": "面经问题归纳",
     "temporal_scope": "检索范围内材料",
-    "last_curated": "2026-12-31",
-    "metadata_updated": "2026-12-31",
+    "last_curated": "2027-01-02",
+    "metadata_updated": "2027-01-02",
     "question_type": "debugging",
     "follow_ups": [
       {
         "question": "已有监督微调，什么时候还值得做偏好对齐？",
         "source_id": "S143",
         "locator": "第 4 项，监督微调之后为何继续做 RLHF 或 DPO。",
+        "origin": "来源支持的追问变体"
+      },
+      {
+        "question": "DPO 如何用优选和拒选回答构造损失？为什么要保留参考模型？",
+        "source_id": "S162",
+        "locator": "一面第 9、10 项，DPO 损失及参考模型的作用。",
         "origin": "来源支持的追问变体"
       }
     ]
@@ -6461,9 +6535,17 @@
     },
     "type": "面经问题归纳",
     "temporal_scope": "检索范围内材料",
-    "last_curated": "2026-12-31",
-    "metadata_updated": "2026-12-31",
-    "question_type": "design"
+    "last_curated": "2027-01-02",
+    "metadata_updated": "2027-01-02",
+    "question_type": "design",
+    "follow_ups": [
+      {
+        "question": "若允许对接预订系统，酒店售罄或连接中断后，怎样安全地继续行程任务？",
+        "source_id": "S159",
+        "locator": "第二张配图二面第 7、8 项，外部订房售罄与行程任务中断续办。",
+        "origin": "来源支持的追问变体"
+      }
+    ]
   },
   {
     "id": "Q260",
@@ -6677,15 +6759,17 @@
       "Agent Infra"
     ],
     "source_ids": [
-      "S153"
+      "S153",
+      "S163"
     ],
     "source_locators": {
-      "S153": "二面第 2 项，线上错误接入、分析分类、自动修复和创建合并请求。"
+      "S153": "二面第 2 项，线上错误接入、分析分类、自动修复和创建合并请求。",
+      "S163": "第 2、3 项，Agent 排查和修复线上问题，未指定合并请求平台。"
     },
     "type": "面经问题归纳",
     "temporal_scope": "检索范围内材料",
     "last_curated": "2027-01-01",
-    "metadata_updated": "2027-01-01",
+    "metadata_updated": "2027-01-02",
     "question_type": "design"
   },
   {
@@ -6777,15 +6861,238 @@
       "Agent 工程师"
     ],
     "source_ids": [
-      "S158"
+      "S158",
+      "S164"
     ],
     "source_locators": {
-      "S158": "第六节及完整问题清单第 18、19 项，四邻接岛屿数量、边界及原地标记。"
+      "S158": "第六节及完整问题清单第 18、19 项，四邻接岛屿数量、边界及原地标记。",
+      "S164": "开头只给出手写题名“岛屿数量”，邻接条件由 S158 支持。"
     },
     "type": "面经问题归纳",
     "temporal_scope": "检索范围内材料",
     "last_curated": "2027-01-01",
-    "metadata_updated": "2027-01-01",
+    "metadata_updated": "2027-01-02",
     "question_type": "coding"
+  },
+  {
+    "id": "Q276",
+    "topic": "tools-permissions",
+    "question": "两个 Agent 通过 A2A 协作时，如何确认调用方身份，并限制它能代用户做哪些事？",
+    "roles": [
+      "Agent 工程师",
+      "Agent Infra",
+      "AI 全栈"
+    ],
+    "source_ids": [
+      "S159"
+    ],
+    "source_locators": {
+      "S159": "第一张配图一面第 9–11 项，Agent 间通信与 A2A 身份认证。"
+    },
+    "type": "面经问题归纳",
+    "temporal_scope": "检索范围内材料",
+    "last_curated": "2027-01-02",
+    "metadata_updated": "2027-01-02",
+    "question_type": "design"
+  },
+  {
+    "id": "Q277",
+    "topic": "memory-context",
+    "question": "上下文压缩后只留下部分消息的 UUID，怎样让模型知道何时、如何找回原文？",
+    "roles": [
+      "Agent 工程师",
+      "LLM 应用开发",
+      "Agent Infra"
+    ],
+    "source_ids": [
+      "S159"
+    ],
+    "source_locators": {
+      "S159": "第二张配图二面第 13–15 项，压缩后保留的消息 UUID 怎样提供给模型。"
+    },
+    "type": "面经问题归纳",
+    "temporal_scope": "检索范围内材料",
+    "last_curated": "2027-01-02",
+    "metadata_updated": "2027-01-02",
+    "question_type": "design"
+  },
+  {
+    "id": "Q278",
+    "topic": "fullstack",
+    "question": "怎样用 SQL 做比较并交换（CAS）？如果状态从 A 变成 B 又回到 A，为什么还需要版本号？MVCC 能代替它吗？",
+    "roles": [
+      "AI 全栈",
+      "Agent Infra"
+    ],
+    "source_ids": [
+      "S160"
+    ],
+    "source_locators": {
+      "S160": "第 4、5 项，手写 SQL 实现 CAS、ABA 问题和 MVCC 的关系。"
+    },
+    "type": "面经问题归纳",
+    "temporal_scope": "检索范围内材料",
+    "last_curated": "2027-01-02",
+    "metadata_updated": "2027-01-02",
+    "question_type": "coding"
+  },
+  {
+    "id": "Q279",
+    "topic": "reliability",
+    "question": "除了给过期时间加随机抖动，怎样防止缓存雪崩？Redis 整体不可用时如何保护数据库？",
+    "roles": [
+      "AI 全栈",
+      "Agent Infra"
+    ],
+    "source_ids": [
+      "S160"
+    ],
+    "source_locators": {
+      "S160": "第 10、11 项，随机过期之外的保护以及 Redis 整体不可用时的处理。"
+    },
+    "type": "面经问题归纳",
+    "temporal_scope": "检索范围内材料",
+    "last_curated": "2027-01-02",
+    "metadata_updated": "2027-01-02",
+    "question_type": "design"
+  },
+  {
+    "id": "Q280",
+    "topic": "tools-permissions",
+    "question": "触发 Skill 时，什么时候适合向量匹配，什么时候让模型判断？怎样证明选择合理？",
+    "roles": [
+      "Agent 工程师",
+      "LLM 应用开发"
+    ],
+    "source_ids": [
+      "S161"
+    ],
+    "source_locators": {
+      "S161": "第 16、17 项，Skill 的使用以及为何选择向量匹配而非模型直接判断。"
+    },
+    "type": "面经问题归纳",
+    "temporal_scope": "检索范围内材料",
+    "last_curated": "2027-01-02",
+    "metadata_updated": "2027-01-02",
+    "question_type": "design"
+  },
+  {
+    "id": "Q281",
+    "topic": "coding",
+    "question": "给定非负整数网格，从左上角走到右下角，每步向右或向下，怎样求沿途元素总和的最小值？",
+    "roles": [
+      "AI 全栈",
+      "Agent 工程师"
+    ],
+    "source_ids": [
+      "S162"
+    ],
+    "source_locators": {
+      "S162": "一面手写，题号 64，最小路径和。"
+    },
+    "type": "面经问题归纳",
+    "temporal_scope": "检索范围内材料",
+    "last_curated": "2027-01-02",
+    "metadata_updated": "2027-01-02",
+    "question_type": "coding"
+  },
+  {
+    "id": "Q282",
+    "topic": "coding",
+    "question": "在升序且元素互异的整数数组中查找目标值，如何返回它的下标，并在不存在时返回 −1？",
+    "roles": [
+      "AI 全栈",
+      "LLM 应用开发"
+    ],
+    "source_ids": [
+      "S162"
+    ],
+    "source_locators": {
+      "S162": "二面手写，题号 704，二分查找。"
+    },
+    "type": "面经问题归纳",
+    "temporal_scope": "检索范围内材料",
+    "last_curated": "2027-01-02",
+    "metadata_updated": "2027-01-02",
+    "question_type": "coding"
+  },
+  {
+    "id": "Q283",
+    "topic": "evaluation",
+    "question": "怎样设计后训练数据合成流程？哪些低质量样本能用规则过滤，哪些需要模型和人工判断？",
+    "roles": [
+      "LLM 应用开发",
+      "Agent 工程师"
+    ],
+    "source_ids": [
+      "S164"
+    ],
+    "source_locators": {
+      "S164": "开头及可见问题前两项，数据合成流程与低质量样本过滤。"
+    },
+    "type": "面经问题归纳",
+    "temporal_scope": "检索范围内材料",
+    "last_curated": "2027-01-02",
+    "metadata_updated": "2027-01-02",
+    "question_type": "design"
+  },
+  {
+    "id": "Q284",
+    "topic": "fullstack",
+    "question": "在 Vue 中修改对象的嵌套成员，视图一定会更新吗？怎样区分深层响应、浅层响应和解构造成的差异？",
+    "roles": [
+      "AI 全栈"
+    ],
+    "source_ids": [
+      "S167"
+    ],
+    "source_locators": {
+      "S167": "前端段，Vue 响应式数据能否感知成员变化。"
+    },
+    "type": "面经问题归纳",
+    "temporal_scope": "检索范围内材料",
+    "last_curated": "2027-01-02",
+    "metadata_updated": "2027-01-02",
+    "question_type": "concept"
+  },
+  {
+    "id": "Q285",
+    "topic": "coding",
+    "question": "爬到第 n 级台阶有多少种走法？怎样从动态规划数组优化到只保留两个状态？",
+    "roles": [
+      "AI 全栈",
+      "Agent 工程师"
+    ],
+    "source_ids": [
+      "S167"
+    ],
+    "source_locators": {
+      "S167": "末尾爬楼梯方法数，要求解释时空复杂度及空间优化。"
+    },
+    "type": "面经问题归纳",
+    "temporal_scope": "检索范围内材料",
+    "last_curated": "2027-01-02",
+    "metadata_updated": "2027-01-02",
+    "question_type": "coding"
+  },
+  {
+    "id": "Q286",
+    "topic": "memory-context",
+    "question": "模型已支持超长上下文，为什么还要区分短期记忆、长期记忆和 RAG？什么时候可以简化？",
+    "roles": [
+      "Agent 工程师",
+      "LLM 应用开发"
+    ],
+    "source_ids": [
+      "S168"
+    ],
+    "source_locators": {
+      "S168": "八股第 8 项，超长上下文模型下长短期记忆与 RAG 是否仍需区分。"
+    },
+    "type": "面经问题归纳",
+    "temporal_scope": "检索范围内材料",
+    "last_curated": "2027-01-02",
+    "metadata_updated": "2027-01-02",
+    "question_type": "design"
   }
 ]

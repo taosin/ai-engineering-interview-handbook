@@ -1,0 +1,26 @@
+{
+  "question_id": "Q284",
+  "title": "在 Vue 中修改对象的嵌套成员，视图一定会更新吗？怎样区分深层响应、浅层响应和解构造成的差异？",
+  "updated": "2027-01-02",
+  "assumptions": "示例为 Vue 3 组合式 API 和普通对象。假设模板实际读取了对应字段，操作发生在组件挂载后。",
+  "analysis": [
+    "先确认写入经过代理还是原始对象，再看渲染时读取的是代理字段、ref 还是一次复制出来的值。",
+    "依赖触发和 DOM 更新存在时序差别。必须读取更新后的 DOM 时等待 nextTick。"
+  ],
+  "answer": "reactive 包装的对象默认支持深层响应，普通 ref 持有对象时也会对其进行深层转换。初始状态下三个读数均为 0。\n\n```vue\n<script setup>\nimport { reactive, shallowRef } from 'vue'\nconst state = reactive({ task: { count: 0 } })\nconst { count } = state.task\nconst raw = shallowRef({ count: 0 })\nfunction update() {\n  state.task.count++\n}\n</script>\n\n<template>\n  <button @click=\"update\">\n    {{ state.task.count }} / {{ count }} / {{ raw.count }}\n  </button>\n</template>\n```\n\n点击一次后显示 1 / 0 / 0。解构得到的数字是取值时的副本。若要跟踪整个 task 被替换后的新值，可用 computed(() => state.task.count)。示例的 raw 只跟踪 value 引用。单独执行 raw.value.count++ 不触发依赖更新，但别的变化引发重新渲染时仍可能读到新值。要主动更新可以替换 raw.value 为新对象。",
+  "pitfalls": [
+    "不能把普通对象原始引用上的修改与通过代理修改混为一谈。",
+    "观察到一次重渲染后数字改变，并不能证明那次写入触发了渲染。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "Vue 响应式基础",
+      "url": "https://vuejs.org/guide/essentials/reactivity-fundamentals.html"
+    },
+    {
+      "title": "Vue 深入响应式",
+      "url": "https://vuejs.org/guide/extras/reactivity-in-depth.html"
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 
 # 按公司查面经与题目
 
-整理日期：2027-01-01。先列重点检索公司，再列其他已收录公司。此列表是编辑维护范围，不是热度排名。
+整理日期：2027-01-02。先列重点检索公司，再列其他已收录公司。此列表是编辑维护范围，不是热度排名。
 
 同一考点跨公司复用稳定题号；“追问”只表示该来源支持题目下的追问，不表示整道主问题都在该公司出现。日期与阅读状态沿用各来源记录，历史来源不会因进入索引而变成本轮复核。
 
@@ -10,10 +10,10 @@
 
 | 公司 | 来源条目 | 关联练习单元 | 状态 |
 | --- | --- | --- | --- |
-| 字节跳动 | 23 | 66 | 已收录，详见下方来源 |
+| 字节跳动 | 25 | 70 | 已收录，详见下方来源 |
 | 阿里巴巴 | 9 | 21 | 已收录，详见下方来源 |
 | 蚂蚁集团 | 6 | 15 | 已收录，详见下方来源 |
-| 腾讯 | 7 | 21 | 已收录，详见下方来源 |
+| 腾讯 | 8 | 28 | 已收录，详见下方来源 |
 | 百度 | 7 | 25 | 已收录，详见下方来源 |
 | 美团 | 9 | 19 | 已收录，详见下方来源 |
 | 快手 | 12 | 31 | 已收录，详见下方来源 |
@@ -23,9 +23,9 @@
 | 拼多多 | 4 | 9 | 已收录，详见下方来源 |
 | 滴滴 | 7 | 20 | 已收录，详见下方来源 |
 | 华为 | 4 | 11 | 已收录，详见下方来源 |
-| 小米 | 6 | 18 | 已收录，详见下方来源 |
-| MiniMax | 4 | 6 | 已收录，详见下方来源 |
-| 月之暗面 | 2 | 9 | 已收录，详见下方来源 |
+| 小米 | 10 | 32 | 已收录，详见下方来源 |
+| MiniMax | 5 | 9 | 已收录，详见下方来源 |
+| 月之暗面 | 4 | 12 | 已收录，详见下方来源 |
 | 智谱 | 1 | 2 | 已收录，详见下方来源 |
 | DeepSeek | 2 | 4 | 已收录，详见下方来源 |
 | 大疆 | 5 | 13 | 已收录，详见下方来源 |
@@ -90,6 +90,10 @@
   - 关联：[Q002](../questions/by-id/Q002.md) · [Q019](../questions/by-id/Q019.md) · [Q022](../questions/by-id/Q022.md) · [Q208](../questions/by-id/Q208.md)（追问）
 - [S150 · 字节后端实习 TikTok内容安全 一面 12.31](../SOURCES.md#s150)：2026-12-31（公开主帖创建时间）；核实于 2027-01-01。
   - 关联：[Q173](../questions/by-id/Q173.md)（追问） · [Q266](../questions/by-id/Q266.md)
+- [S167 · 字节AI全栈开发一面面经(已过)](../SOURCES.md#s167)：2026-08-03（公开主帖创建时间）；核实于 2027-01-02。
+  - 关联：[Q039](../questions/by-id/Q039.md) · [Q084](../questions/by-id/Q084.md) · [Q284](../questions/by-id/Q284.md) · [Q285](../questions/by-id/Q285.md)
+- [S168 · 字节跳动 - Agent 研发 - 一面](../SOURCES.md#s168)：2026-10-14（公开主帖创建时间）；核实于 2027-01-02。
+  - 关联：[Q031](../questions/by-id/Q031.md) · [Q044](../questions/by-id/Q044.md)（追问） · [Q084](../questions/by-id/Q084.md) · [Q208](../questions/by-id/Q208.md) · [Q286](../questions/by-id/Q286.md)
 
 ## 阿里巴巴
 
@@ -143,6 +147,8 @@
   - 关联：[Q024](../questions/by-id/Q024.md)（追问）
 - [S140 · 腾讯混元AI Infra部门一面面经](../SOURCES.md#s140)：2026-11-09（公开主帖创建时间）；核实于 2026-12-31。
   - 关联：[Q254](../questions/by-id/Q254.md) · [Q255](../questions/by-id/Q255.md)
+- [S159 · 腾讯 WXG Agent 实习面经](../SOURCES.md#s159)：2026-12-31（公开主帖创建时间）；核实于 2027-01-02。
+  - 关联：[Q003](../questions/by-id/Q003.md) · [Q009](../questions/by-id/Q009.md) · [Q039](../questions/by-id/Q039.md) · [Q071](../questions/by-id/Q071.md)（追问） · [Q259](../questions/by-id/Q259.md)（追问） · [Q276](../questions/by-id/Q276.md) · [Q277](../questions/by-id/Q277.md)
 
 ## 百度
 
@@ -315,6 +321,14 @@
   - 关联：[Q001](../questions/by-id/Q001.md) · [Q086](../questions/by-id/Q086.md)（追问） · [Q232](../questions/by-id/Q232.md)
 - [S148 · xiaomi-java软件开发二面](../SOURCES.md#s148)：2026-12-31（公开主帖创建时间）；核实于 2027-01-01。
   - 关联：[Q261](../questions/by-id/Q261.md) · [Q264](../questions/by-id/Q264.md) · [Q265](../questions/by-id/Q265.md)
+- [S160 · 小米Java一面](../SOURCES.md#s160)：2026-09-09（公开主帖创建时间）；核实于 2027-01-02。
+  - 关联：[Q019](../questions/by-id/Q019.md) · [Q023](../questions/by-id/Q023.md) · [Q044](../questions/by-id/Q044.md) · [Q094](../questions/by-id/Q094.md) · [Q278](../questions/by-id/Q278.md) · [Q279](../questions/by-id/Q279.md)
+- [S161 · 9.10 小米--一面](../SOURCES.md#s161)：2026-09-10（公开主帖创建时间）；核实于 2027-01-02。
+  - 关联：[Q156](../questions/by-id/Q156.md) · [Q252](../questions/by-id/Q252.md) · [Q280](../questions/by-id/Q280.md)
+- [S162 · 小米汽车大模型算法岗面经](../SOURCES.md#s162)：2026-09-11（公开主帖创建时间）；核实于 2027-01-02。
+  - 关联：[Q055](../questions/by-id/Q055.md) · [Q187](../questions/by-id/Q187.md)（追问） · [Q253](../questions/by-id/Q253.md)（追问） · [Q281](../questions/by-id/Q281.md) · [Q282](../questions/by-id/Q282.md)
+- [S163 · 小米--后端--二面](../SOURCES.md#s163)：2026-09-16（公开主帖创建时间）；核实于 2027-01-02。
+  - 关联：[Q086](../questions/by-id/Q086.md) · [Q270](../questions/by-id/Q270.md)
 
 ## MiniMax
 
@@ -326,6 +340,8 @@
   - 关联：[Q228](../questions/by-id/Q228.md)
 - [S117 · 8.19 minimax 平台研发工程师秋招二面](../SOURCES.md#s117)：2026-08-25（公开主帖创建时间）；核实于 2026-12-28。
   - 关联：[Q228](../questions/by-id/Q228.md)
+- [S164 · MiniMax - 大模型算法岗（后训练 / SFT / RL）](../SOURCES.md#s164)：2026-09-07（公开主帖创建时间）；核实于 2027-01-02。
+  - 关联：[Q253](../questions/by-id/Q253.md) · [Q275](../questions/by-id/Q275.md) · [Q283](../questions/by-id/Q283.md)
 
 ## 月之暗面
 
@@ -333,6 +349,10 @@
   - 关联：[Q018](../questions/by-id/Q018.md)（追问） · [Q139](../questions/by-id/Q139.md) · [Q140](../questions/by-id/Q140.md) · [Q141](../questions/by-id/Q141.md) · [Q142](../questions/by-id/Q142.md) · [Q143](../questions/by-id/Q143.md)
 - [S118 · 月之暗面 AI Agent 开发 二面](../SOURCES.md#s118)：2026-10-15（公开主帖创建时间）；核实于 2026-12-28。
   - 关联：[Q072](../questions/by-id/Q072.md)（追问） · [Q087](../questions/by-id/Q087.md) · [Q229](../questions/by-id/Q229.md)
+- [S165 · 月之暗面AI应用岗Agent开发一面，全程被吊打！！！](../SOURCES.md#s165)：2026-08-20（公开主帖创建时间）；核实于 2027-01-02。
+  - 关联：[Q001](../questions/by-id/Q001.md)（追问） · [Q232](../questions/by-id/Q232.md)
+- [S166 · 月之暗面 Agent开发岗，凉凉！！！](../SOURCES.md#s166)：2026-09-19（公开主帖创建时间）；核实于 2027-01-02。
+  - 关联：[Q011](../questions/by-id/Q011.md)（追问）
 
 ## 智谱
 
@@ -447,4 +467,4 @@
 - [S37 · 27届 AI Agent 面经：被上下文压缩和记忆机制问穿了](../SOURCES.md#s37)
 - [S76 · 京东零售商品审核 Agent 两面：他第一句就问我 92.3% 怎么算的](../SOURCES.md#s76)
 
-[本轮筛选与缺口](../docs/source-review-2027-01-01.md) · [全部题目](../questions/README.md) · [返回首页](../README.md)
+[本轮筛选与缺口](../docs/source-review-2027-01-02.md) · [全部题目](../questions/README.md) · [返回首页](../README.md)

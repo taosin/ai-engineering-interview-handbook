@@ -1,0 +1,22 @@
+{
+  "question_id": "Q285",
+  "title": "爬到第 n 级台阶有多少种走法？怎样从动态规划数组优化到只保留两个状态？",
+  "updated": "2027-01-02",
+  "assumptions": "原帖只给题型。练习约定每次上 1 或 2 级，顺序不同算不同走法。n 为非负整数，0 级有一种空走法。",
+  "analysis": [
+    "最后一步只能从 n−1 或 n−2 到达，两组走法互斥且覆盖全部情况。",
+    "设 f(0)=1、f(1)=1。计算新值只要前两个结果，更新时不能提前覆盖仍需使用的旧值。"
+  ],
+  "answer": "例如 n=3 时有 1+1+1、1+2 和 2+1 三种走法。\n\n```python\ndef climb(n):\n    if n < 0:\n        raise ValueError(\"negative step count\")\n    a, b = 1, 1\n    for _ in range(2, n + 1):\n        a, b = b, a + b\n    return b\n```\n\nn 为 0 或 1 时循环不执行，结果均为 1，n 为 2 时结果为 2。按一次加法为常数时间的约定，数组法耗时 O(n)、占 O(n) 个状态，滚动法耗时 O(n)、只保留 O(1) 个状态。若按 Python 精确整数的位数计，结果长度为 Θ(n) 位，滚动法需要 O(n) 位存储，逐次大整数相加共需 O(n²) 位操作。",
+  "pitfalls": [
+    "如果题目允许的步长不同，递推式也必须改变。",
+    "直接递归且不缓存子问题会重复计算。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "Python 整数",
+      "url": "https://docs.python.org/3/library/stdtypes.html#numeric-types-int-float-complex"
+    }
+  ]
+}

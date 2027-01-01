@@ -1,0 +1,22 @@
+{
+  "question_id": "Q282",
+  "title": "在升序且元素互异的整数数组中查找目标值，如何返回它的下标，并在不存在时返回 −1？",
+  "updated": "2027-01-02",
+  "assumptions": "按题名和编号重述。数组支持常数时间随机访问，下标从零开始。",
+  "analysis": [
+    "维护左闭右开区间 [lo, hi)，若目标存在，它始终在这个区间里。",
+    "中点偏小时舍弃中点及其左侧，偏大时把中点作为新的排除上界。每一步都必须缩小区间。"
+  ],
+  "answer": "例如在 [2,5,9,12] 中查 5，首次比较 9，保留 [0,2)，随后命中下标 1。\n\n```python\ndef search(nums, target):\n    lo, hi = 0, len(nums)\n    while lo < hi:\n        mid = lo + (hi - lo) // 2\n        if nums[mid] < target:\n            lo = mid + 1\n        elif nums[mid] > target:\n            hi = mid\n        else:\n            return mid\n    return -1\n```\n\n空数组和目标落在相邻元素之间时返回 −1，单元素命中返回 0。每轮待查长度至多减为原来的一半，时间 O(log(n+1))，辅助空间 O(1)。如果允许重复且要求首个匹配，可以改为寻找第一个不小于目标的下标，再检查越界与相等。",
+  "pitfalls": [
+    "左闭右开时不能把 hi 初始化成最后一个元素的下标。",
+    "把 lo 更新成 mid 可能在单元素区间停滞。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "Python 二分查找",
+      "url": "https://docs.python.org/3/library/bisect.html"
+    }
+  ]
+}

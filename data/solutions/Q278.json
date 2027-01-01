@@ -1,0 +1,30 @@
+{
+  "question_id": "Q278",
+  "title": "怎样用 SQL 做比较并交换（CAS）？如果状态从 A 变成 B 又回到 A，为什么还需要版本号？MVCC 能代替它吗？",
+  "updated": "2027-01-02",
+  "assumptions": "以 MySQL InnoDB 单行任务表为例。id 是主键，version 非空且递增，所有修改都增加版本号。假设 ID 不复用。",
+  "analysis": [
+    "只比较当前值，无法看出中途曾被改过。应把读取时看到的版本与预期状态一起放进写入条件。",
+    "MVCC 支持一致性读等机制。普通快照读不会自动把应用读到的版本变成后续写操作的业务条件。"
+  ],
+  "answer": "工作线程读到任务 42 处于 ready，版本为 7。另一个线程将它改成 running 又退回 ready，版本已是 9。旧线程只判断 ready 就会错误领取已发生变化的任务。\n\n```sql\nUPDATE tasks\nSET state = 'running', version = version + 1\nWHERE id = 42 AND state = 'ready' AND version = 7;\n```\n\n影响一行且事务成功提交，才说明本次领取生效。影响零行可能是记录不存在、状态不符或版本已变。重新读取当前状态，必要时开启新事务并重新检查业务前提。若连接在提交时中断，按领取请求标识对账，不能直接重复外部动作。\n\n在主键 B+ 树上定位一行的索引查找约为 O(log n)，客户端只保留常数个字段，辅助空间 O(1)。实际时间还包括锁等待和日志写入。测试两个线程都拿到版本 7、状态往返、记录不存在及版本即将溢出的情形。",
+  "pitfalls": [
+    "先 SELECT 做比较，再无条件 UPDATE，会在两条语句之间暴露并发窗口。",
+    "若有写路径不增加版本，旧请求仍可能通过校验。"
+  ],
+  "follow_up_answers": [],
+  "references": [
+    {
+      "title": "MySQL 一致性读",
+      "url": "https://dev.mysql.com/doc/refman/8.4/en/innodb-consistent-read.html"
+    },
+    {
+      "title": "MySQL UPDATE",
+      "url": "https://dev.mysql.com/doc/refman/8.4/en/update.html"
+    },
+    {
+      "title": "Java AtomicStampedReference",
+      "url": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/concurrent/atomic/AtomicStampedReference.html"
+    }
+  ]
+}

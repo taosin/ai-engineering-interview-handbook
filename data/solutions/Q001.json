@@ -1,7 +1,7 @@
 {
   "question_id": "Q001",
   "title": "用户提交任务之后，到 Agent 返回最终结果，中间经过哪些模块？",
-  "updated": "2026-12-08",
+  "updated": "2027-01-02",
   "assumptions": "题面未指定框架；以下以可调用外部工具的服务端 Agent 为例。",
   "analysis": [
     "先区分请求接入、模型决策和真实执行，模型输出调用意图不代表执行成功。",
@@ -12,11 +12,20 @@
     "把所有业务逻辑塞进提示词，实际权限没有执行层约束。",
     "只保存最终文本，无法判断中途哪次工具调用产生了副作用。"
   ],
-  "follow_up_answers": [],
+  "follow_up_answers": [
+    {
+      "question": "规划、记忆、工具和执行模块之间传什么数据？普通问答系统也能拥有这些模块吗？",
+      "answer": "以报销助手为例。记忆模块提供当前用户已确认的出差日期和政策版本，规划器生成“查询报销状态”和“核对标准”两个步骤，写明依赖和完成条件。工具适配层声明可用参数，执行器检查权限、调用服务并保存返回值、时间和证据引用。规划器看见缺少城市信息就先澄清，得到有效证据后再结束任务。\n\n普通问答也可用会话记忆、检索或固定工具链。判断是否存在自主决策，要看下一步能否由观察结果动态决定。即使模型可以更换步骤，执行器仍要约束授权范围、预算和停止条件。"
+    }
+  ],
   "references": [
     {
       "title": "LangGraph: Workflows and agents",
       "url": "https://docs.langchain.com/oss/python/langgraph/workflows-agents"
+    },
+    {
+      "title": "构建有效的 Agent",
+      "url": "https://www.anthropic.com/engineering/building-effective-agents"
     }
   ]
 }
